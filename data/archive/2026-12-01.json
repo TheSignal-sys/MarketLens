@@ -1,0 +1,1114 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "dateLabel": "Tuesday, 1 December 2026",
+  "generatedAt": "2026-12-01T23:44:10.738Z",
+  "model": "openai/gpt-4o",
+  "marketRead": {
+    "headline": "AI and Fed decisions drive market sentiment",
+    "body": "The continued strength in AI is boosting US equities, suggesting a persistent shift towards tech-driven growth. The Federal Reserve's new rule on instant payments could reshape the banking landscape, impacting rates and credit markets. Warren Buffett's passing may cause short-term volatility, but his investment philosophy remains influential.",
+    "regime": "tech optimism with monetary policy focus"
+  },
+  "snapshot": {
+    "quotes": [],
+    "report": [
+      {
+        "provider": "stooq",
+        "ok": false,
+        "count": 0,
+        "ms": 441,
+        "error": "Error: HTTP 404"
+      },
+      {
+        "provider": "yahoo",
+        "ok": false,
+        "count": 0,
+        "ms": 191,
+        "error": "no rows"
+      },
+      {
+        "provider": "fred",
+        "ok": false,
+        "count": 0,
+        "ms": 1,
+        "error": "no rows"
+      }
+    ],
+    "fetchedAt": "2026-12-01T23:43:50.959Z"
+  },
+  "stories": [
+    {
+      "id": "2026-12-01-u-s-stocks-rise-on-continued-ai-strength",
+      "rank": 1,
+      "editorNote": "AI's influence on equities is significant and suggests a lasting shift in market dynamics.",
+      "materiality": {
+        "score": 71.3,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 18,
+          "salience": 17.8,
+          "recency": 9.5
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "treasury",
+          "volatility",
+          "oil"
+        ]
+      },
+      "sources": [
+        "WSJ Markets"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-on-continued-ai-strength-3035cd33?mod=rss_markets_main",
+          "title": "U.S. Stocks Rise on Continued AI Strength"
+        },
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d?mod=rss_markets_main",
+          "title": "U.S. Stocks Rise as AI Rebound Continues"
+        }
+      ],
+      "headlines": [
+        "U.S. Stocks Rise on Continued AI Strength",
+        "U.S. Stocks Rise as AI Rebound Continues"
+      ],
+      "newestAt": "2026-12-01T21:55:00.000Z",
+      "headline": "AI Resurgence Boosts US Stocks Amid Rising Oil Prices",
+      "standfirst": "US stocks rise as investors rotate back into AI, despite higher oil prices.",
+      "classification": {
+        "eventType": "flows",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some rotation into AI, but the extent of the move was not fully expected.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "US stocks increased as investors shifted their focus back to artificial intelligence investments. This was despite a rise in oil prices and Treasury yields.",
+        "whyItMatters": "The renewed interest in AI signals a significant shift in market sentiment, indicating potential long-term changes in investment strategies.",
+        "detail": "The rotation back into AI suggests investors are prioritizing growth sectors despite headwinds from higher oil prices and yields."
+      },
+      "chains": [
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "AI companies see higher demand for their products.",
+              "detail": "Increased investor interest in AI boosts demand for AI-related products and services, raising company revenues."
+            },
+            {
+              "plain": "Higher revenues lead to increased profits for AI companies.",
+              "detail": "The boost in demand translates into higher sales, improving the bottom line for AI firms."
+            }
+          ],
+          "endpoint": "AI companies",
+          "strength": "strong"
+        },
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Rising Treasury yields increase the cost of borrowing.",
+              "detail": "Higher yields make it more expensive for companies to issue debt, impacting their financing costs."
+            },
+            {
+              "plain": "Companies with high debt face increased financial pressure.",
+              "detail": "Firms with significant leverage may struggle with higher interest expenses, affecting their profitability."
+            }
+          ],
+          "endpoint": "highly leveraged companies",
+          "strength": "moderate"
+        },
+        {
+          "channel": "positioning",
+          "links": [
+            {
+              "plain": "Investors reposition portfolios towards AI stocks.",
+              "detail": "The shift in sentiment leads to a reallocation of capital into AI-focused equities."
+            },
+            {
+              "plain": "Non-AI sectors may see reduced investment flows.",
+              "detail": "As capital moves into AI, other sectors could experience outflows, impacting their valuations."
+            }
+          ],
+          "endpoint": "non-AI sectors",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "equities",
+          "instrument": "US AI sector stocks",
+          "direction": "up",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "AI stocks are likely to rise as investor interest grows.",
+          "detail": "Increased capital flows into AI stocks are expected to drive their prices higher over the coming weeks."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 1,
+          "plain": "The US 10-year yield is expected to rise due to higher Treasury yields.",
+          "detail": "As Treasury yields increase, the 10-year yield will likely climb, reflecting higher borrowing costs."
+        },
+        {
+          "assetClass": "credit",
+          "instrument": "highly leveraged corporate bonds",
+          "direction": "wider",
+          "magnitude": "10 to 15 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Credit spreads for highly leveraged companies may widen as borrowing costs rise.",
+          "detail": "With rising yields, spreads on bonds issued by companies with high leverage are expected to widen, reflecting increased credit risk."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the long-term impact of AI on traditional sectors. While AI stocks are in focus, the integration of AI across industries could reshape entire business models, affecting valuations beyond the tech sector.",
+        "detail": "The pervasive influence of AI may lead to structural changes in various industries, which could alter competitive dynamics and valuations in sectors not currently in the spotlight."
+      },
+      "falsifiers": [
+        "A significant drop in oil prices could shift focus away from AI.",
+        "Unexpected regulatory hurdles for AI could dampen investor enthusiasm.",
+        "A sudden rise in interest rates could curtail investment in growth sectors."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long AI stocks",
+          "plain": "Buy AI sector stocks to benefit from increased investor interest.",
+          "instrument": "Cash equities or sector ETFs",
+          "risk": "A shift in market sentiment away from growth stocks."
+        }
+      ],
+      "watchNext": [
+        "Upcoming Federal Reserve meeting for interest rate guidance.",
+        "Quarterly earnings reports from major AI companies.",
+        "Developments in oil market dynamics."
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-01-federal-reserve-board-finalizes-rule-that-will-allow-u-s-ban",
+      "rank": 2,
+      "editorNote": "The Fed's rule change on instant payments is a structural shift for financial institutions.",
+      "materiality": {
+        "score": 71.2,
+        "components": {
+          "corroboration": 13,
+          "authority": 20,
+          "breadth": 9,
+          "salience": 20,
+          "recency": 9.2
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "federal reserve",
+          "credit"
+        ]
+      },
+      "sources": [
+        "Federal Reserve"
+      ],
+      "links": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+          "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure"
+        }
+      ],
+      "headlines": [
+        "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure"
+      ],
+      "newestAt": "2026-12-01T21:00:00.000Z",
+      "headline": "Fed's New Rule Boosts Instant Payment Systems for Banks",
+      "standfirst": "The Federal Reserve allows banks to use intermediaries for instant payments.",
+      "classification": {
+        "eventType": "regulatory",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market anticipated some regulatory changes to FedNow, but the specific allowance for intermediaries was not fully expected.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The Federal Reserve has finalized a rule that lets U.S. banks and credit unions use intermediaries to transfer funds through the FedNow Service, an instant payments system.",
+        "whyItMatters": "This change could accelerate the adoption of instant payments, impacting transaction costs and banking operations.",
+        "detail": "The rule enables financial institutions to leverage third-party services for instant payments, potentially increasing FedNow's reach and efficiency."
+      },
+      "chains": [
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Banks can offer faster payment services.",
+              "detail": "Banks will use intermediaries to provide instant payment services, enhancing customer offerings."
+            },
+            {
+              "plain": "Banks may see increased fee revenue.",
+              "detail": "The ability to process instant payments could lead to higher transaction volumes and associated fees."
+            }
+          ],
+          "endpoint": "U.S. banks",
+          "strength": "moderate"
+        },
+        {
+          "channel": "credit",
+          "links": [
+            {
+              "plain": "Instant payments reduce cash flow delays.",
+              "detail": "Faster payments improve liquidity management for businesses, potentially lowering borrowing needs."
+            },
+            {
+              "plain": "Lower borrowing needs could reduce credit demand.",
+              "detail": "Improved liquidity from instant payments might decrease short-term credit demand from businesses."
+            }
+          ],
+          "endpoint": "business borrowers",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "equities",
+          "instrument": "U.S. regional banks",
+          "direction": "up",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Regional banks might benefit from increased transaction volumes and fee income.",
+          "detail": "The adoption of FedNow via intermediaries could enhance regional banks' service offerings, boosting fee-based revenue."
+        },
+        {
+          "assetClass": "credit",
+          "instrument": "corporate bonds",
+          "direction": "tighter",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Improved liquidity from instant payments might slightly lower corporate borrowing costs.",
+          "detail": "Faster payments could reduce liquidity constraints, leading to marginally tighter spreads on corporate bonds."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may not fully appreciate how the increased use of intermediaries could lead to a faster rollout and adoption of instant payments, potentially reshaping competitive dynamics in the banking sector.",
+        "detail": "The intermediary model might accelerate FedNow adoption, intensifying competition among banks to offer enhanced payment services."
+      },
+      "falsifiers": [
+        "If banks do not adopt intermediaries at scale",
+        "If transaction fees do not increase as expected",
+        "If liquidity improvements do not materialize"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long U.S. regional banks",
+          "plain": "Buy shares in U.S. regional banks to benefit from increased transaction revenues.",
+          "instrument": "Equities, direct purchase of regional bank stocks",
+          "risk": "The main risk is slower-than-expected adoption of FedNow by banks."
+        }
+      ],
+      "watchNext": [
+        "FedNow adoption rates",
+        "Quarterly earnings reports from regional banks",
+        "Changes in corporate borrowing patterns"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "FedNow",
+          "plain": "The Federal Reserve's instant payments infrastructure allowing real-time fund transfers."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-01-warren-buffett-the-x2018-oracle-of-omaha-dies-at-96",
+      "rank": 3,
+      "editorNote": "Warren Buffett's death could lead to short-term market volatility and sentiment shifts.",
+      "materiality": {
+        "score": 59.7,
+        "components": {
+          "corroboration": 21,
+          "authority": 13,
+          "breadth": 9,
+          "salience": 6.8,
+          "recency": 9.9
+        },
+        "distinctSources": 2,
+        "salienceTerms": [
+          "war"
+        ]
+      },
+      "sources": [
+        "WSJ Markets",
+        "Financial Times"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_markets_main",
+          "title": "Warren Buffett, the &#x2018;Oracle of Omaha,’ Dies at 96"
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+          "title": "Warren Buffett dies at 96"
+        }
+      ],
+      "headlines": [
+        "Warren Buffett, the &#x2018;Oracle of Omaha,’ Dies at 96",
+        "Warren Buffett dies at 96"
+      ],
+      "newestAt": "2026-12-01T23:20:23.000Z",
+      "headline": "Warren Buffett's Death Triggers Market Sentiment Shifts",
+      "standfirst": "Warren Buffett, the legendary investor, has died at the age of 96.",
+      "classification": {
+        "eventType": "corporate",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market anticipated Buffett's passing given his age, but the timing and immediate emotional impact were not fully priced in.",
+        "persistence": "days",
+        "regionFocus": [
+          "US",
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Warren Buffett, one of the most influential investors of the last century, has passed away at 96. His investment philosophy and leadership at Berkshire Hathaway significantly shaped markets and investor behaviour.",
+        "whyItMatters": "Buffett's death may lead to short-term volatility as investors reassess the future of Berkshire Hathaway and his investment principles.",
+        "detail": "Buffett's passing removes a significant figure in value investing, potentially causing immediate sentiment-driven market moves as investors speculate on Berkshire Hathaway's strategic direction."
+      },
+      "chains": [
+        {
+          "channel": "positioning",
+          "links": [
+            {
+              "plain": "Investors may sell Berkshire Hathaway shares.",
+              "detail": "The passing of Buffett could trigger portfolio rebalancing, leading to selling pressure on Berkshire Hathaway stock."
+            },
+            {
+              "plain": "This selling may cause broader market volatility.",
+              "detail": "Selling in Berkshire Hathaway, a major index component, could lead to wider market volatility as index funds adjust."
+            }
+          ],
+          "endpoint": "US equities",
+          "strength": "moderate"
+        },
+        {
+          "channel": "substitution",
+          "links": [
+            {
+              "plain": "Investors may look for other value investment opportunities.",
+              "detail": "With uncertainty over Berkshire's future strategy, investors might shift to other value stocks or funds."
+            },
+            {
+              "plain": "This could increase demand for similar value-oriented funds.",
+              "detail": "Funds with a similar investment philosophy to Buffett's may see inflows as investors seek alternatives."
+            }
+          ],
+          "endpoint": "value equities",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "equities",
+          "instrument": "Berkshire Hathaway stock",
+          "direction": "down",
+          "magnitude": "2 to 5%",
+          "horizon": "intraday",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Berkshire Hathaway shares may fall as investors react to Buffett's death.",
+          "detail": "The initial market reaction could see a sell-off in Berkshire Hathaway shares due to uncertainty about leadership and strategy."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US stock indices",
+          "direction": "down",
+          "magnitude": "0.5 to 1.5%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "US stock indices might decline slightly due to Berkshire's influence.",
+          "detail": "As Berkshire Hathaway is a significant component of major indices, its stock movement could impact broader market indices."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "value-oriented funds",
+          "direction": "up",
+          "magnitude": "1 to 3%",
+          "horizon": "weeks",
+          "conviction": 2,
+          "order": 2,
+          "plain": "Value-oriented funds may see increased interest and inflows.",
+          "detail": "Investors seeking alternatives to Berkshire Hathaway may increase allocations to other value-focused funds."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "The market may underestimate the long-term impact on Berkshire Hathaway's strategic direction and the potential shift in its investment approach.",
+        "detail": "While immediate sentiment impacts are clear, the market might not fully price in the strategic uncertainty facing Berkshire Hathaway over the long term."
+      },
+      "falsifiers": [
+        "Berkshire Hathaway announces a clear succession plan that reassures investors.",
+        "Market volatility remains low despite initial reactions.",
+        "Value-oriented funds do not see significant inflows."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short Berkshire Hathaway",
+          "plain": "Sell Berkshire Hathaway shares to profit from the expected short-term decline.",
+          "instrument": "cash",
+          "risk": "If Berkshire Hathaway quickly stabilizes or announces a reassuring plan, the stock could rebound."
+        }
+      ],
+      "watchNext": [
+        "Berkshire Hathaway's official statements regarding leadership succession.",
+        "Market reactions in the upcoming trading sessions.",
+        "Flows into value-oriented funds and ETFs."
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-01-gold-settles-lower-as-yields-u-s-dollar-rise",
+      "rank": 4,
+      "editorNote": "Rising yields and a stronger dollar impacting gold prices indicate broader market movements.",
+      "materiality": {
+        "score": 68.2,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 13.5,
+          "salience": 20,
+          "recency": 8.7
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "interest rate",
+          "hawkish",
+          "gold",
+          "dollar"
+        ]
+      },
+      "sources": [
+        "WSJ Markets"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
+          "title": "Gold Settles Lower As Yields, U.S. Dollar Rise"
+        }
+      ],
+      "headlines": [
+        "Gold Settles Lower As Yields, U.S. Dollar Rise"
+      ],
+      "newestAt": "2026-12-01T19:13:00.000Z",
+      "headline": "Gold Prices Drop as Rising Yields and Dollar Strength Weigh",
+      "standfirst": "Gold futures fell due to higher interest rates and a stronger US dollar.",
+      "classification": {
+        "eventType": "macro-data",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some impact from rising yields, but the extent of the dollar's strength was less expected.",
+        "persistence": "days",
+        "regionFocus": [
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Gold prices fell as US bond yields rose and the dollar strengthened. This made gold less attractive as an investment.",
+        "whyItMatters": "Gold is often seen as a safe haven, so its price drop indicates shifting investor sentiment towards riskier assets.",
+        "detail": "Higher real interest rates and a stronger dollar reduced gold's appeal, as it offers no yield and is priced in dollars."
+      },
+      "chains": [
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Higher bond yields make gold less attractive.",
+              "detail": "Rising US Treasury yields increase the opportunity cost of holding non-yielding assets like gold."
+            },
+            {
+              "plain": "Investors shift from gold to higher-yielding assets.",
+              "detail": "As yields rise, investors reallocate portfolios towards assets with better returns, reducing demand for gold."
+            }
+          ],
+          "endpoint": "Gold investors",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "A stronger dollar makes gold more expensive for foreign buyers.",
+              "detail": "As the dollar strengthens, gold becomes pricier in other currencies, dampening international demand."
+            },
+            {
+              "plain": "Reduced demand from international buyers pressures gold prices.",
+              "detail": "With fewer buyers able to afford gold at higher dollar prices, global demand weakens, pushing prices down."
+            }
+          ],
+          "endpoint": "Global gold market",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "commodities",
+          "instrument": "Gold futures",
+          "direction": "down",
+          "magnitude": "1.5 to 3%",
+          "horizon": "intraday",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Gold prices are likely to fall as investors move to higher-yielding assets.",
+          "detail": "The opportunity cost of holding gold increases with rising yields, prompting a shift away from gold."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "US Dollar Index",
+          "direction": "up",
+          "magnitude": "0.5 to 1%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The dollar is expected to strengthen further, affecting commodities priced in dollars.",
+          "detail": "Dollar strength typically pressures commodities like gold by making them more expensive for non-dollar buyers."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Bond yields may rise further, impacting fixed-income assets.",
+          "detail": "Continued upward pressure on yields reflects expectations of tighter monetary policy and stronger economic data."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors might underestimate the impact of sustained dollar strength on emerging markets, which could see capital outflows and currency depreciation.",
+        "detail": "Persistent dollar appreciation could lead to tighter financial conditions in emerging markets, increasing their vulnerability to external shocks."
+      },
+      "falsifiers": [
+        "A sudden reversal in US Treasury yields",
+        "A weakening of the US dollar",
+        "Unexpected dovish signals from the Federal Reserve"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short Gold Futures",
+          "plain": "Sell gold futures to profit from expected price declines due to rising yields and a strong dollar.",
+          "instrument": "Futures",
+          "risk": "A reversal in yields or dollar strength could lead to losses."
+        }
+      ],
+      "watchNext": [
+        "Upcoming Federal Reserve meeting",
+        "US non-farm payroll data release",
+        "Emerging market central bank responses"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "real interest rate",
+          "plain": "The interest rate adjusted for inflation, reflecting the true cost of borrowing."
+        },
+        {
+          "term": "safe haven",
+          "plain": "An investment expected to retain or increase in value during market turbulence."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-01-u-s-treasury-yields-rise-on-wall-street-optimism-eurozone-yi",
+      "rank": 5,
+      "editorNote": "US Treasury and Eurozone yield movements reflect broader economic sentiment and potential policy shifts.",
+      "materiality": {
+        "score": 64,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 9,
+          "salience": 20,
+          "recency": 9
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "federal reserve",
+          "interest rate",
+          "inflation",
+          "treasury",
+          "euro"
+        ]
+      },
+      "sources": [
+        "WSJ Markets"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
+          "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data"
+        }
+      ],
+      "headlines": [
+        "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data"
+      ],
+      "newestAt": "2026-12-01T20:03:00.000Z",
+      "headline": "Rising US Treasury Yields Signal Fed Rate Hike Expectations",
+      "standfirst": "US Treasury yields rose as economic data pointed to a possible Fed rate hike.",
+      "classification": {
+        "eventType": "monetary-policy",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some rate hike potential, but the yield rise suggests further adjustment.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US",
+          "Europe"
+        ]
+      },
+      "whatHappened": {
+        "plain": "US Treasury yields increased as recent economic data suggested the Federal Reserve might raise interest rates soon. Eurozone yields remained stable despite lower inflation data.",
+        "whyItMatters": "This matters because rising yields can affect borrowing costs and investment returns, influencing economic activity.",
+        "detail": "The 10-year Treasury yield surpassed 5% as strong US economic indicators reinforced expectations of a Federal Reserve rate hike."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Higher Treasury yields suggest the Fed might raise rates.",
+              "detail": "The rise in Treasury yields reflects market anticipation of a tighter monetary policy by the Federal Reserve."
+            },
+            {
+              "plain": "A Fed rate hike could increase borrowing costs for businesses.",
+              "detail": "If the Fed raises rates, it would elevate the cost of borrowing for companies, impacting their financial strategies."
+            }
+          ],
+          "endpoint": "US businesses",
+          "strength": "strong"
+        },
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Higher yields increase the cost of money.",
+              "detail": "The rise in Treasury yields sets a higher baseline for the cost of capital, affecting all asset valuations."
+            },
+            {
+              "plain": "This could lead to repricing in equity markets.",
+              "detail": "Higher discount rates reduce the present value of future cash flows, potentially leading to a correction in stock prices."
+            }
+          ],
+          "endpoint": "US equity markets",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "10 to 20 basis points",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "US 10-year Treasury yields are likely to rise further as rate hike expectations solidify.",
+          "detail": "Continued strong economic data could push the 10-year yield higher as markets price in a more aggressive Fed stance."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US stock market",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "US stocks may decline as higher yields increase the cost of capital.",
+          "detail": "Rising yields could pressure equity valuations by increasing discount rates applied to future earnings."
+        },
+        {
+          "assetClass": "credit",
+          "instrument": "US corporate bonds",
+          "direction": "wider",
+          "magnitude": "15 to 25 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Corporate bond spreads may widen as borrowing costs rise.",
+          "detail": "Higher Treasury yields could lead to wider credit spreads as investors demand more compensation for increased risk."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the impact of rising yields on corporate earnings, as higher borrowing costs could squeeze profit margins.",
+        "detail": "The market might be overlooking how increased discount rates and borrowing costs could compress corporate profit margins, affecting earnings."
+      },
+      "falsifiers": [
+        "If the Fed signals no rate hike, yields could fall.",
+        "A significant downturn in US economic data could reverse yield increases.",
+        "Unexpected geopolitical events could shift focus away from monetary policy."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short US Equities",
+          "plain": "Sell US stocks as rising yields could lead to lower equity valuations.",
+          "instrument": "Sell S&P 500 futures",
+          "risk": "If the Fed does not raise rates, equities could rebound."
+        }
+      ],
+      "watchNext": [
+        "Federal Reserve meeting next week",
+        "Upcoming US economic data releases",
+        "Eurozone inflation reports"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "yield",
+          "plain": "The income return on an investment, such as the interest or dividends received from holding a particular security."
+        },
+        {
+          "term": "discount rate",
+          "plain": "The interest rate used to determine the present value of future cash flows."
+        }
+      ],
+      "confidence": 3
+    }
+  ],
+  "diagnostics": {
+    "articlesIngested": 181,
+    "clustersConsidered": 25,
+    "feeds": [
+      {
+        "id": "fed",
+        "name": "Federal Reserve",
+        "ok": true,
+        "parsed": 20,
+        "fresh": 1,
+        "ms": 135,
+        "error": null
+      },
+      {
+        "id": "fed-fomc",
+        "name": "Federal Reserve (Monetary)",
+        "ok": true,
+        "parsed": 15,
+        "fresh": 0,
+        "ms": 90,
+        "error": null
+      },
+      {
+        "id": "ecb",
+        "name": "European Central Bank",
+        "ok": true,
+        "parsed": 15,
+        "fresh": 2,
+        "ms": 348,
+        "error": null
+      },
+      {
+        "id": "boe",
+        "name": "Bank of England",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 412,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "imf",
+        "name": "IMF",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 278,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "bls",
+        "name": "US Bureau of Labor Statistics",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 172,
+        "error": "HTTP 403"
+      },
+      {
+        "id": "eia",
+        "name": "US EIA",
+        "ok": true,
+        "parsed": 13,
+        "fresh": 2,
+        "ms": 215,
+        "error": null
+      },
+      {
+        "id": "mw-top",
+        "name": "MarketWatch",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 191,
+        "error": null
+      },
+      {
+        "id": "mw-pulse",
+        "name": "MarketWatch Market Pulse",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 0,
+        "ms": 220,
+        "error": null
+      },
+      {
+        "id": "mw-rt",
+        "name": "MarketWatch Real-time",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 0,
+        "ms": 246,
+        "error": null
+      },
+      {
+        "id": "wsj-markets",
+        "name": "WSJ Markets",
+        "ok": true,
+        "parsed": 61,
+        "fresh": 33,
+        "ms": 245,
+        "error": null
+      },
+      {
+        "id": "wsj-world",
+        "name": "WSJ World",
+        "ok": true,
+        "parsed": 70,
+        "fresh": 28,
+        "ms": 254,
+        "error": null
+      },
+      {
+        "id": "yahoo-fin",
+        "name": "Yahoo Finance",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 278,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "cnbc-top",
+        "name": "CNBC",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 30,
+        "ms": 360,
+        "error": null
+      },
+      {
+        "id": "cnbc-econ",
+        "name": "CNBC Economy",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 5,
+        "ms": 513,
+        "error": null
+      },
+      {
+        "id": "ft",
+        "name": "Financial Times",
+        "ok": true,
+        "parsed": 11,
+        "fresh": 11,
+        "ms": 734,
+        "error": null
+      },
+      {
+        "id": "bbc-biz",
+        "name": "BBC Business",
+        "ok": true,
+        "parsed": 55,
+        "fresh": 19,
+        "ms": 460,
+        "error": null
+      },
+      {
+        "id": "guardian-biz",
+        "name": "Guardian Business",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 322,
+        "error": "HTTP 403"
+      },
+      {
+        "id": "inv-fx",
+        "name": "Investing.com FX",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 393,
+        "error": null
+      },
+      {
+        "id": "inv-cmdty",
+        "name": "Investing.com Commodities",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 388,
+        "error": null
+      },
+      {
+        "id": "inv-econ",
+        "name": "Investing.com Economy",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 382,
+        "error": null
+      },
+      {
+        "id": "inv-bonds",
+        "name": "Investing.com Bonds",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 817,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "inv-stock",
+        "name": "Investing.com Equities",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 381,
+        "error": null
+      }
+    ],
+    "marketProviders": [
+      {
+        "provider": "stooq",
+        "ok": false,
+        "count": 0,
+        "ms": 441,
+        "error": "Error: HTTP 404"
+      },
+      {
+        "provider": "yahoo",
+        "ok": false,
+        "count": 0,
+        "ms": 191,
+        "error": "no rows"
+      },
+      {
+        "provider": "fred",
+        "ok": false,
+        "count": 0,
+        "ms": 1,
+        "error": "no rows"
+      }
+    ],
+    "usage": {
+      "calls": 6,
+      "inputTokens": 12551,
+      "outputTokens": 5781,
+      "estimatedCostUsd": 0.0892
+    },
+    "runtimeMs": 21358
+  },
+  "scorecardSummary": {
+    "total": 52,
+    "open": 24,
+    "flat": 2,
+    "hits": 11,
+    "misses": 15,
+    "settled": 26,
+    "hitRate": 42.3,
+    "byClass": {
+      "rates": {
+        "hits": 4,
+        "total": 10,
+        "rate": 40
+      },
+      "commodities": {
+        "hits": 1,
+        "total": 3,
+        "rate": 33.3
+      },
+      "fx": {
+        "hits": 0,
+        "total": 1,
+        "rate": 0
+      },
+      "vol": {
+        "hits": 4,
+        "total": 4,
+        "rate": 100
+      },
+      "credit": {
+        "hits": 1,
+        "total": 1,
+        "rate": 100
+      },
+      "equities": {
+        "hits": 1,
+        "total": 7,
+        "rate": 14.3
+      }
+    },
+    "byConviction": {
+      "3": {
+        "hits": 9,
+        "total": 18,
+        "rate": 50
+      },
+      "4": {
+        "hits": 2,
+        "total": 8,
+        "rate": 25
+      }
+    }
+  }
+}
