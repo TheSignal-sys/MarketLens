@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:44:10.737Z",
+  "updatedAt": "2026-12-03T04:51:02.352Z",
   "calls": [
     {
       "id": "demo-1",
@@ -1002,7 +1002,12 @@
       "entryValue": 32.21,
       "entryDisplay": "32.21",
       "openedAt": "2026-11-25T15:30:26.216Z",
-      "status": "open"
+      "status": "open",
+      "markValue": 18.38,
+      "markDisplay": "18.38",
+      "moveAbs": -13.830000000000002,
+      "movePct": -42.93697609438063,
+      "moveDisplay": "-42.94%"
     },
     {
       "id": "2026-11-25-treasury-yields-extend-fall-after-u-s-data-flurry:us10y",
@@ -1053,7 +1058,14 @@
       "entryValue": 32.21,
       "entryDisplay": "32.21",
       "openedAt": "2026-11-25T15:30:26.216Z",
-      "status": "open"
+      "status": "miss",
+      "markValue": 18.38,
+      "markDisplay": "18.38",
+      "moveAbs": -13.830000000000002,
+      "movePct": -42.93697609438063,
+      "moveDisplay": "-42.94%",
+      "outcome": "VIX down -42.94% vs called up",
+      "settledAt": "2026-12-03T04:51:02.352Z"
     },
     {
       "id": "2026-11-25-the-morning-risk-report-china-s-huawei-convicted-of-fraud-in:ndx",
@@ -1087,7 +1099,12 @@
       "entryValue": 32.21,
       "entryDisplay": "32.21",
       "openedAt": "2026-11-25T15:30:26.216Z",
-      "status": "open"
+      "status": "open",
+      "markValue": 18.38,
+      "markDisplay": "18.38",
+      "moveAbs": -13.830000000000002,
+      "movePct": -42.93697609438063,
+      "moveDisplay": "-42.94%"
     },
     {
       "id": "2026-11-25-sterling-today-pound-slips-as-risk-unwind-lifts-dollar-befor:us10y",

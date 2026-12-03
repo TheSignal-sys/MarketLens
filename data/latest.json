@@ -1,30 +1,44 @@
 {
   "version": 1,
-  "date": "2026-12-01",
-  "dateLabel": "Tuesday, 1 December 2026",
-  "generatedAt": "2026-12-01T23:44:10.738Z",
+  "date": "2026-12-03",
+  "dateLabel": "Thursday, 3 December 2026",
+  "generatedAt": "2026-12-03T04:51:02.354Z",
   "model": "openai/gpt-4o",
   "marketRead": {
-    "headline": "AI and Fed decisions drive market sentiment",
-    "body": "The continued strength in AI is boosting US equities, suggesting a persistent shift towards tech-driven growth. The Federal Reserve's new rule on instant payments could reshape the banking landscape, impacting rates and credit markets. Warren Buffett's passing may cause short-term volatility, but his investment philosophy remains influential.",
-    "regime": "tech optimism with monetary policy focus"
+    "headline": "Dollar Strength and Fed Expectations Dominate",
+    "body": "The dollar's rise to a 21-month high reflects increased bets on Fed rate hikes, pressuring commodities like gold. The ECB's digital euro progress report signals potential shifts in the European financial landscape, but its immediate market impact is limited. Persistent yen weakness raises intervention risks, which could affect global FX markets and investor strategies.",
+    "regime": "rate hike expectations driving currency moves"
   },
   "snapshot": {
-    "quotes": [],
+    "quotes": [
+      {
+        "key": "vix",
+        "label": "VIX",
+        "group": "vol",
+        "unit": "index",
+        "value": 18.38,
+        "display": "18.38",
+        "change": -8.420000000000002,
+        "changePct": -31.417910447761198,
+        "changeDisplay": "-31.42%",
+        "asOf": "2026-12-02",
+        "provider": "yahoo"
+      }
+    ],
     "report": [
       {
         "provider": "stooq",
         "ok": false,
         "count": 0,
-        "ms": 441,
+        "ms": 457,
         "error": "Error: HTTP 404"
       },
       {
         "provider": "yahoo",
-        "ok": false,
-        "count": 0,
-        "ms": 191,
-        "error": "no rows"
+        "ok": true,
+        "count": 1,
+        "ms": 190,
+        "error": null
       },
       {
         "provider": "fred",
@@ -34,27 +48,28 @@
         "error": "no rows"
       }
     ],
-    "fetchedAt": "2026-12-01T23:43:50.959Z"
+    "fetchedAt": "2026-12-03T04:50:47.550Z"
   },
   "stories": [
     {
-      "id": "2026-12-01-u-s-stocks-rise-on-continued-ai-strength",
+      "id": "2026-12-03-dollar-rises-to-21-month-high-as-fed-rate-rise-bets-ramp-up",
       "rank": 1,
-      "editorNote": "AI's influence on equities is significant and suggests a lasting shift in market dynamics.",
+      "editorNote": "The dollar's rise impacts multiple asset classes and reflects significant market sentiment on Fed policy.",
       "materiality": {
-        "score": 71.3,
+        "score": 62.7,
         "components": {
           "corroboration": 13,
           "authority": 13,
-          "breadth": 18,
-          "salience": 17.8,
-          "recency": 9.5
+          "breadth": 9,
+          "salience": 20,
+          "recency": 7.7
         },
         "distinctSources": 1,
         "salienceTerms": [
-          "treasury",
-          "volatility",
-          "oil"
+          "fed",
+          "federal reserve",
+          "rate hike",
+          "dollar"
         ]
       },
       "sources": [
@@ -63,94 +78,414 @@
       "links": [
         {
           "name": "WSJ Markets",
-          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-on-continued-ai-strength-3035cd33?mod=rss_markets_main",
-          "title": "U.S. Stocks Rise on Continued AI Strength"
-        },
-        {
-          "name": "WSJ Markets",
-          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d?mod=rss_markets_main",
-          "title": "U.S. Stocks Rise as AI Rebound Continues"
+          "url": "https://www.wsj.com/finance/currencies/japan-may-opt-to-save-firepower-despite-yen-slide-eff1467d?mod=rss_markets_main",
+          "title": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up"
         }
       ],
       "headlines": [
-        "U.S. Stocks Rise on Continued AI Strength",
-        "U.S. Stocks Rise as AI Rebound Continues"
+        "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up"
       ],
-      "newestAt": "2026-12-01T21:55:00.000Z",
-      "headline": "AI Resurgence Boosts US Stocks Amid Rising Oil Prices",
-      "standfirst": "US stocks rise as investors rotate back into AI, despite higher oil prices.",
+      "newestAt": "2026-12-02T20:33:00.000Z",
+      "headline": "Dollar Surge Signals More Fed Rate Hikes, Pressures Global Markets",
+      "standfirst": "The dollar hit a 21-month high due to expectations of faster Fed rate hikes.",
       "classification": {
-        "eventType": "flows",
+        "eventType": "monetary-policy",
         "pricedIn": "partly-priced",
-        "pricedInRationale": "The market had anticipated some rotation into AI, but the extent of the move was not fully expected.",
+        "pricedInRationale": "The market had anticipated some rate hikes, but the speed and extent of hikes are not fully priced in.",
         "persistence": "weeks",
         "regionFocus": [
-          "US"
+          "Global",
+          "US",
+          "Europe"
         ]
       },
       "whatHappened": {
-        "plain": "US stocks increased as investors shifted their focus back to artificial intelligence investments. This was despite a rise in oil prices and Treasury yields.",
-        "whyItMatters": "The renewed interest in AI signals a significant shift in market sentiment, indicating potential long-term changes in investment strategies.",
-        "detail": "The rotation back into AI suggests investors are prioritizing growth sectors despite headwinds from higher oil prices and yields."
+        "plain": "The US dollar rose to its highest level since March 2025, driven by expectations that the Federal Reserve will raise interest rates more quickly. This reflects investor sentiment that the Fed will act aggressively to combat inflation.",
+        "whyItMatters": "A stronger dollar impacts global trade, borrowing costs, and investment flows, affecting economies and markets worldwide.",
+        "detail": "The dollar's rise is a reaction to anticipated tighter monetary policy from the Fed, as investors adjust their portfolios to account for higher future interest rates."
       },
       "chains": [
         {
-          "channel": "earnings",
+          "channel": "fx-terms-of-trade",
           "links": [
             {
-              "plain": "AI companies see higher demand for their products.",
-              "detail": "Increased investor interest in AI boosts demand for AI-related products and services, raising company revenues."
+              "plain": "A stronger dollar makes US exports more expensive.",
+              "detail": "The appreciation of the dollar increases the cost of US goods abroad, potentially reducing demand."
             },
             {
-              "plain": "Higher revenues lead to increased profits for AI companies.",
-              "detail": "The boost in demand translates into higher sales, improving the bottom line for AI firms."
+              "plain": "US exporters may see reduced sales.",
+              "detail": "Companies reliant on foreign sales could face revenue declines due to less competitive pricing."
             }
           ],
-          "endpoint": "AI companies",
+          "endpoint": "US exporters",
           "strength": "strong"
         },
         {
           "channel": "discount-rate",
           "links": [
             {
-              "plain": "Rising Treasury yields increase the cost of borrowing.",
-              "detail": "Higher yields make it more expensive for companies to issue debt, impacting their financing costs."
+              "plain": "Higher Fed rate expectations push US Treasury yields up.",
+              "detail": "Anticipation of rate hikes leads to selling of Treasuries, increasing yields as prices fall."
             },
             {
-              "plain": "Companies with high debt face increased financial pressure.",
-              "detail": "Firms with significant leverage may struggle with higher interest expenses, affecting their profitability."
+              "plain": "Higher yields increase borrowing costs for companies.",
+              "detail": "As Treasury yields rise, corporate borrowing rates also increase, impacting profitability."
             }
           ],
-          "endpoint": "highly leveraged companies",
+          "endpoint": "Corporate borrowers",
           "strength": "moderate"
         },
         {
           "channel": "positioning",
           "links": [
             {
-              "plain": "Investors reposition portfolios towards AI stocks.",
-              "detail": "The shift in sentiment leads to a reallocation of capital into AI-focused equities."
+              "plain": "Investors adjust portfolios to reduce risk exposure.",
+              "detail": "Portfolio rebalancing occurs as investors react to the currency and rate shifts, potentially leading to volatility."
             },
             {
-              "plain": "Non-AI sectors may see reduced investment flows.",
-              "detail": "As capital moves into AI, other sectors could experience outflows, impacting their valuations."
+              "plain": "Emerging market assets may see outflows.",
+              "detail": "Higher US rates and a stronger dollar could trigger capital flight from riskier emerging markets."
             }
           ],
-          "endpoint": "non-AI sectors",
+          "endpoint": "Emerging market assets",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "fx",
+          "instrument": "US Dollar Index",
+          "direction": "up",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "The dollar is likely to continue strengthening as rate hike expectations firm.",
+          "detail": "With the Fed's hawkish stance, the dollar index could rise further as investors seek dollar-denominated assets."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "10 to 20 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Treasury yields are expected to rise as the market prices in more aggressive Fed hikes.",
+          "detail": "The expectation of tighter monetary policy will lead to higher yields as investors demand greater compensation for holding longer-term debt."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US Export-Heavy Companies",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Companies relying on exports may see stock declines due to reduced competitiveness abroad.",
+          "detail": "A stronger dollar could hurt earnings for firms with significant foreign sales, pressuring their stock prices."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the potential for emerging market instability due to capital outflows as US rates rise. This could lead to more pronounced volatility in those markets.",
+        "detail": "The risk of capital flight from emerging markets could be greater than anticipated, especially if US rate hikes are more aggressive than currently expected."
+      },
+      "falsifiers": [
+        "The Fed signals a more dovish stance in upcoming meetings.",
+        "Emerging market currencies strengthen despite the dollar's rise.",
+        "US inflation data shows significant cooling, reducing rate hike expectations."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long USD",
+          "plain": "Buy the US Dollar Index to profit from continued dollar strength.",
+          "instrument": "Futures on the US Dollar Index",
+          "risk": "The trade loses if the Fed signals a slower pace of rate hikes."
+        }
+      ],
+      "watchNext": [
+        "Next Federal Reserve meeting and statement",
+        "US inflation data releases",
+        "Emerging market capital flow reports"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "Federal Reserve",
+          "plain": "The central bank of the United States, which sets monetary policy including interest rates."
+        },
+        {
+          "term": "US Dollar Index",
+          "plain": "A measure of the value of the US dollar relative to a basket of foreign currencies."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-03-yen-crumbles-past-160-putting-markets-on-intervention-watch",
+      "rank": 2,
+      "editorNote": "Yen's weakness and potential intervention have broad implications for FX markets and investor positioning.",
+      "materiality": {
+        "score": 59.7,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 9,
+          "salience": 20,
+          "recency": 4.7
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "federal reserve",
+          "interest rate",
+          "dollar",
+          "yen",
+          "intervention"
+        ]
+      },
+      "sources": [
+        "WSJ Markets"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/currencies/yens-weakness-past-160-fuels-intervention-rate-hike-bets-23aaa925?mod=rss_markets_main",
+          "title": "Yen Crumbles Past 160, Putting Markets on Intervention Watch"
+        }
+      ],
+      "headlines": [
+        "Yen Crumbles Past 160, Putting Markets on Intervention Watch"
+      ],
+      "newestAt": "2026-12-02T09:56:00.000Z",
+      "headline": "Yen Weakness Spurs Intervention Speculation Amid Fed Rate Hike Expectations",
+      "standfirst": "The yen fell sharply against the dollar as strong U.S. data boosted Fed rate hike expectations.",
+      "classification": {
+        "eventType": "macro-data",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The yen's decline reflects some anticipation of Fed action, but intervention risks are not fully priced.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "Japan",
+          "US",
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The yen weakened significantly against the dollar, dropping to its lowest level in four months. This happened after strong U.S. economic data increased expectations that the Federal Reserve will raise interest rates soon.",
+        "whyItMatters": "A weaker yen could prompt the Bank of Japan to intervene in currency markets, affecting global trade dynamics and financial markets.",
+        "detail": "The yen's decline past 160 against the dollar reflects heightened expectations for a Fed rate hike, with markets now pricing in a higher probability of intervention by Japanese authorities."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "The Fed is more likely to raise rates due to strong U.S. data.",
+              "detail": "Robust U.S. economic indicators increase the likelihood of a Fed rate hike, as the central bank aims to manage inflation."
+            },
+            {
+              "plain": "Higher U.S. rates make the dollar more attractive, weakening the yen further.",
+              "detail": "Rising U.S. interest rates enhance the dollar's yield advantage, increasing demand for the dollar and putting downward pressure on the yen."
+            }
+          ],
+          "endpoint": "Japanese authorities and potential currency intervention",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "A weaker yen makes Japanese exports cheaper and imports more expensive.",
+              "detail": "The yen's depreciation improves the competitiveness of Japanese exports while raising the cost of imports, impacting Japan's trade balance."
+            }
+          ],
+          "endpoint": "Japanese exporters and importers",
+          "strength": "moderate"
+        },
+        {
+          "channel": "positioning",
+          "links": [
+            {
+              "plain": "Investors may adjust their positions in anticipation of intervention.",
+              "detail": "Speculative positions in yen could be unwound as traders anticipate potential intervention by the Bank of Japan to stabilise the currency."
+            }
+          ],
+          "endpoint": "FX traders and speculators",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "fx",
+          "instrument": "USD/JPY exchange rate",
+          "direction": "up",
+          "magnitude": "1.5 to 2%",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "The yen is likely to weaken further against the dollar as rate hike expectations grow.",
+          "detail": "With the Fed expected to raise rates, the USD/JPY pair could see further upside as interest rate differentials widen."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "Japanese exporters",
+          "direction": "up",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Japanese exporters could benefit from a weaker yen, boosting their stock prices.",
+          "detail": "A depreciating yen enhances the competitiveness of Japanese exporters, potentially leading to higher earnings and stock performance."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "Japanese government bonds",
+          "direction": "mixed",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
+          "conviction": 2,
+          "order": 2,
+          "plain": "Japanese bond yields may fluctuate as intervention risks and inflation dynamics evolve.",
+          "detail": "Potential currency intervention and inflationary pressures could lead to volatility in Japanese government bond yields."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the potential for coordinated intervention by global central banks if the yen's weakness becomes destabilising.",
+        "detail": "Markets might not fully appreciate the risk of coordinated intervention by major central banks to stabilise the yen, should its depreciation threaten global financial stability."
+      },
+      "falsifiers": [
+        "The yen strengthens significantly without intervention.",
+        "The Federal Reserve decides not to raise interest rates.",
+        "Japanese authorities explicitly rule out intervention."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long USD/JPY",
+          "plain": "Buy USD/JPY to benefit from expected yen weakness as the Fed raises rates.",
+          "instrument": "FX spot or futures",
+          "risk": "The main risk is unexpected intervention by Japanese authorities, which could strengthen the yen."
+        }
+      ],
+      "watchNext": [
+        "Upcoming Federal Reserve meeting and rate decision",
+        "Statements from the Bank of Japan regarding currency intervention",
+        "Japanese trade balance data release"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "carry trade",
+          "plain": "An investment strategy where investors borrow in a low-interest-rate currency and invest in a higher-yielding currency."
+        },
+        {
+          "term": "yield curve",
+          "plain": "A graph showing the relationship between interest rates and bonds of equal credit quality but different maturity dates."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-03-gold-stays-under-pressure-from-firm-dollar-higher-oil",
+      "rank": 3,
+      "editorNote": "Gold's pressure from a strong dollar and higher oil prices affects commodities and inflation expectations.",
+      "materiality": {
+        "score": 68.6,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 13.5,
+          "salience": 20,
+          "recency": 9.1
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "oil",
+          "gold",
+          "dollar"
+        ]
+      },
+      "sources": [
+        "WSJ Markets"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c?mod=rss_markets_main",
+          "title": "Gold Stays Under Pressure From Firm Dollar, Higher Oil"
+        }
+      ],
+      "headlines": [
+        "Gold Stays Under Pressure From Firm Dollar, Higher Oil"
+      ],
+      "newestAt": "2026-12-03T01:31:00.000Z",
+      "headline": "Gold Drops as Strong Dollar and Oil Prices Pressure Commodities",
+      "standfirst": "Gold prices fell due to a strong US dollar and rising oil prices.",
+      "classification": {
+        "eventType": "macro-data",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some pressure on gold from economic data, but the extent of the dollar's strength was underestimated.",
+        "persistence": "days",
+        "regionFocus": [
+          "Global",
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Gold prices fell in early Asian trading as the US dollar strengthened and oil prices rose. This was due to signs of strong US economic data, which increased expectations of further interest rate hikes by the Federal Reserve.",
+        "whyItMatters": "Investors holding gold as a safe-haven asset might see reduced returns, while those in other commodities could face higher costs due to rising oil prices.",
+        "detail": "The strengthening US dollar, driven by solid economic indicators, has reduced the appeal of gold, a non-yielding asset, while higher oil prices have added inflationary pressures."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "The strong US economy suggests more interest rate hikes.",
+              "detail": "Robust economic data increases the likelihood of the Fed raising rates to control inflation."
+            },
+            {
+              "plain": "Higher rates make gold less attractive compared to interest-bearing assets.",
+              "detail": "As interest rates rise, the opportunity cost of holding gold increases, reducing its appeal."
+            }
+          ],
+          "endpoint": "gold investors",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "A stronger US dollar makes imports cheaper for the US.",
+              "detail": "The appreciation of the dollar improves the US terms of trade by lowering the cost of imported goods."
+            },
+            {
+              "plain": "Cheaper imports could reduce inflationary pressures in the US.",
+              "detail": "Lower import costs can dampen domestic inflation, potentially influencing the Fed's rate decisions."
+            }
+          ],
+          "endpoint": "US consumers",
           "strength": "moderate"
         }
       ],
       "assetImpacts": [
         {
-          "assetClass": "equities",
-          "instrument": "US AI sector stocks",
-          "direction": "up",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
+          "assetClass": "commodities",
+          "instrument": "Gold",
+          "direction": "down",
+          "magnitude": "1 to 2%",
+          "horizon": "days",
           "conviction": 4,
           "order": 1,
-          "plain": "AI stocks are likely to rise as investor interest grows.",
-          "detail": "Increased capital flows into AI stocks are expected to drive their prices higher over the coming weeks."
+          "plain": "Gold prices are likely to fall as the dollar strengthens and interest rates rise.",
+          "detail": "The stronger dollar and rising rate expectations decrease gold's attractiveness, leading to a price decline."
         },
         {
           "assetClass": "rates",
@@ -159,43 +494,213 @@
           "magnitude": "5 to 10 basis points",
           "horizon": "days",
           "conviction": 3,
-          "order": 1,
-          "plain": "The US 10-year yield is expected to rise due to higher Treasury yields.",
-          "detail": "As Treasury yields increase, the 10-year yield will likely climb, reflecting higher borrowing costs."
+          "order": 2,
+          "plain": "US Treasury yields may rise as the Fed is expected to hike rates.",
+          "detail": "Expectations of further rate hikes increase the yields on US Treasuries as investors demand higher returns."
         },
         {
-          "assetClass": "credit",
-          "instrument": "highly leveraged corporate bonds",
-          "direction": "wider",
-          "magnitude": "10 to 15 basis points",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Credit spreads for highly leveraged companies may widen as borrowing costs rise.",
-          "detail": "With rising yields, spreads on bonds issued by companies with high leverage are expected to widen, reflecting increased credit risk."
+          "assetClass": "fx",
+          "instrument": "US Dollar Index",
+          "direction": "up",
+          "magnitude": "0.5 to 1%",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "The US dollar is likely to strengthen further with strong economic data.",
+          "detail": "The dollar appreciates as strong US data supports higher interest rates, attracting more capital inflows."
         }
       ],
       "whatMarketMisses": {
-        "plain": "Investors may underestimate the long-term impact of AI on traditional sectors. While AI stocks are in focus, the integration of AI across industries could reshape entire business models, affecting valuations beyond the tech sector.",
-        "detail": "The pervasive influence of AI may lead to structural changes in various industries, which could alter competitive dynamics and valuations in sectors not currently in the spotlight."
+        "plain": "Investors may underestimate the impact of rising oil prices on inflation, which could lead to more aggressive Fed actions than currently anticipated.",
+        "detail": "The market might not fully price in the inflationary effects of higher oil, potentially leading to a more hawkish Fed stance."
       },
       "falsifiers": [
-        "A significant drop in oil prices could shift focus away from AI.",
-        "Unexpected regulatory hurdles for AI could dampen investor enthusiasm.",
-        "A sudden rise in interest rates could curtail investment in growth sectors."
+        "US economic data showing weakness",
+        "A sudden drop in oil prices",
+        "Fed signalling a pause in rate hikes"
       ],
       "tradeExpression": [
         {
-          "idea": "Long AI stocks",
-          "plain": "Buy AI sector stocks to benefit from increased investor interest.",
-          "instrument": "Cash equities or sector ETFs",
-          "risk": "A shift in market sentiment away from growth stocks."
+          "idea": "Short Gold Futures",
+          "plain": "Sell gold futures to profit from expected price declines due to a strong dollar and rising rates.",
+          "instrument": "Gold futures",
+          "risk": "Gold prices could rise if geopolitical tensions increase demand for safe-haven assets."
         }
       ],
       "watchNext": [
-        "Upcoming Federal Reserve meeting for interest rate guidance.",
-        "Quarterly earnings reports from major AI companies.",
-        "Developments in oil market dynamics."
+        "Upcoming US economic data releases",
+        "Federal Reserve's next policy meeting",
+        "Trends in global oil prices"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "yield",
+          "plain": "The income return on an investment, such as the interest or dividends received."
+        },
+        {
+          "term": "opportunity cost",
+          "plain": "The loss of potential gain from other alternatives when one alternative is chosen."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-03-ecb-publishes-new-digital-euro-progress-report",
+      "rank": 4,
+      "editorNote": "The ECB's digital euro report indicates long-term changes in the European financial system.",
+      "materiality": {
+        "score": 65.2,
+        "components": {
+          "corroboration": 13,
+          "authority": 20,
+          "breadth": 9,
+          "salience": 18.7,
+          "recency": 4.5
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "ecb",
+          "repo",
+          "euro"
+        ]
+      },
+      "sources": [
+        "European Central Bank"
+      ],
+      "links": [
+        {
+          "name": "European Central Bank",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+          "title": "ECB publishes new digital euro progress report"
+        }
+      ],
+      "headlines": [
+        "ECB publishes new digital euro progress report"
+      ],
+      "newestAt": "2026-12-02T09:00:00.000Z",
+      "headline": "ECB's Digital Euro Report Signals Long-term Financial Shift",
+      "standfirst": "The ECB released a new report on the progress of the digital euro.",
+      "classification": {
+        "eventType": "regulatory",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market has anticipated some movement towards digital currencies, but details on implementation and impact remain unclear.",
+        "persistence": "lasting",
+        "regionFocus": [
+          "Europe"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The European Central Bank (ECB) published a report detailing the progress on the development of a digital euro. This report outlines the potential features, benefits, and challenges of implementing a digital currency in the Eurozone.",
+        "whyItMatters": "A digital euro could transform the European financial system, affecting everything from monetary policy to banking operations.",
+        "detail": "The report provides insights into the ECB's approach to a digital euro, highlighting its potential to enhance payment efficiency while posing challenges to traditional banking structures."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "The ECB may adjust monetary policy to accommodate digital currency.",
+              "detail": "The digital euro's introduction could prompt the ECB to modify interest rate policies to manage liquidity and inflation."
+            },
+            {
+              "plain": "Changes in ECB policy could influence eurozone interest rates.",
+              "detail": "Monetary policy adjustments might lead to shifts in the ECB's interest rate targets, affecting borrowing costs across the eurozone."
+            }
+          ],
+          "endpoint": "Eurozone interest rates",
+          "strength": "strong"
+        },
+        {
+          "channel": "credit",
+          "links": [
+            {
+              "plain": "Banks may face higher costs to adapt to digital euro technology.",
+              "detail": "Implementing the digital euro could require banks to invest in new infrastructure, increasing their operational expenses."
+            },
+            {
+              "plain": "Higher costs could lead to tighter credit conditions.",
+              "detail": "As banks incur additional expenses, they might restrict lending to maintain profitability, tightening credit availability."
+            }
+          ],
+          "endpoint": "Eurozone credit conditions",
+          "strength": "moderate"
+        },
+        {
+          "channel": "substitution",
+          "links": [
+            {
+              "plain": "Investors might shift from traditional currencies to digital euros.",
+              "detail": "The appeal of a digital euro could lead investors to reallocate funds from other currencies, impacting foreign exchange markets."
+            },
+            {
+              "plain": "This shift could affect the value of the euro.",
+              "detail": "Increased demand for digital euros might appreciate the euro's value against other currencies."
+            }
+          ],
+          "endpoint": "Euro exchange rates",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "rates",
+          "instrument": "Eurozone government bond yields",
+          "direction": "up",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 2,
+          "plain": "Eurozone bond yields may rise as the ECB adjusts policy for the digital euro.",
+          "detail": "Anticipated ECB policy changes to manage digital euro impacts could lead to higher yields as monetary conditions tighten."
+        },
+        {
+          "assetClass": "credit",
+          "instrument": "Eurozone bank credit spreads",
+          "direction": "wider",
+          "magnitude": "10 to 20 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Credit spreads for eurozone banks could widen due to increased costs.",
+          "detail": "Banks facing higher operational costs from digital euro adaptation may see credit spreads widen as investors demand more compensation for risk."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "EUR/USD exchange rate",
+          "direction": "up",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 2,
+          "order": 2,
+          "plain": "The euro might strengthen against the dollar as demand for digital euros grows.",
+          "detail": "Increased investor interest in the digital euro could lead to euro appreciation against the US dollar."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "The market may underestimate the speed at which the digital euro could disrupt traditional banking models, potentially leading to quicker shifts in credit conditions and monetary policy than currently anticipated.",
+        "detail": "Investors might not fully appreciate how rapidly the digital euro could necessitate changes in banking operations and ECB policy, leading to unforeseen impacts on credit and interest rates."
+      },
+      "falsifiers": [
+        "The ECB delays the digital euro implementation significantly.",
+        "Eurozone banks report minimal impact from digital euro preparations.",
+        "The euro does not appreciate as expected in the coming weeks."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long Eurozone bond yields",
+          "plain": "Buy Eurozone government bonds expecting yields to rise as the ECB adjusts policy.",
+          "instrument": "Buy Eurozone government bond futures",
+          "risk": "If the ECB delays policy changes, yields may not rise as expected."
+        }
+      ],
+      "watchNext": [
+        "ECB policy meetings for updates on digital euro plans",
+        "Eurozone bank earnings reports for impact assessments",
+        "Currency market trends for euro movements"
       ],
       "glossary": [
         {
@@ -206,17 +711,17 @@
       "confidence": 3
     },
     {
-      "id": "2026-12-01-federal-reserve-board-finalizes-rule-that-will-allow-u-s-ban",
-      "rank": 2,
-      "editorNote": "The Fed's rule change on instant payments is a structural shift for financial institutions.",
+      "id": "2026-12-03-federal-reserve-board-finalizes-rule-that-will-allow-u-s-ban",
+      "rank": 5,
+      "editorNote": "The Fed's rule on instant payments infrastructure could have lasting effects on financial transactions and liquidity.",
       "materiality": {
-        "score": 71.2,
+        "score": 63.2,
         "components": {
           "corroboration": 13,
           "authority": 20,
           "breadth": 9,
           "salience": 20,
-          "recency": 9.2
+          "recency": 1.2
         },
         "distinctSources": 1,
         "salienceTerms": [
@@ -239,584 +744,109 @@
         "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure"
       ],
       "newestAt": "2026-12-01T21:00:00.000Z",
-      "headline": "Fed's New Rule Boosts Instant Payment Systems for Banks",
+      "headline": "Fed's FedNow Rule Boosts Instant Payments, Alters Liquidity Dynamics",
       "standfirst": "The Federal Reserve allows banks to use intermediaries for instant payments.",
       "classification": {
         "eventType": "regulatory",
         "pricedIn": "partly-priced",
-        "pricedInRationale": "The market anticipated some regulatory changes to FedNow, but the specific allowance for intermediaries was not fully expected.",
-        "persistence": "weeks",
+        "pricedInRationale": "The market had anticipated some changes in instant payment infrastructure, but not the specific use of intermediaries.",
+        "persistence": "lasting",
         "regionFocus": [
           "US"
         ]
       },
       "whatHappened": {
-        "plain": "The Federal Reserve has finalized a rule that lets U.S. banks and credit unions use intermediaries to transfer funds through the FedNow Service, an instant payments system.",
-        "whyItMatters": "This change could accelerate the adoption of instant payments, impacting transaction costs and banking operations.",
-        "detail": "The rule enables financial institutions to leverage third-party services for instant payments, potentially increasing FedNow's reach and efficiency."
+        "plain": "The Federal Reserve has finalized a rule permitting U.S. banks and credit unions to use intermediaries for transferring funds through the FedNow Service, an instant payments system.",
+        "whyItMatters": "This change could significantly impact how quickly and efficiently payments are processed, affecting liquidity and financial transactions.",
+        "detail": "The Fed's rule allows financial institutions to leverage intermediaries, which could streamline operations and enhance the speed of fund transfers, potentially altering liquidity management strategies."
       },
       "chains": [
         {
           "channel": "earnings",
           "links": [
             {
-              "plain": "Banks can offer faster payment services.",
-              "detail": "Banks will use intermediaries to provide instant payment services, enhancing customer offerings."
+              "plain": "Banks may see increased transaction volumes.",
+              "detail": "With intermediaries facilitating faster payments, banks could handle more transactions, boosting fee income."
             },
             {
-              "plain": "Banks may see increased fee revenue.",
-              "detail": "The ability to process instant payments could lead to higher transaction volumes and associated fees."
+              "plain": "Higher volumes could lead to increased profits for banks.",
+              "detail": "The increased transaction flow might enhance banks' non-interest income, positively impacting their earnings."
             }
           ],
-          "endpoint": "U.S. banks",
-          "strength": "moderate"
+          "endpoint": "US banks",
+          "strength": "strong"
         },
         {
           "channel": "credit",
           "links": [
             {
-              "plain": "Instant payments reduce cash flow delays.",
-              "detail": "Faster payments improve liquidity management for businesses, potentially lowering borrowing needs."
+              "plain": "Easier fund transfers may reduce borrowing needs.",
+              "detail": "With instant payments, businesses might manage cash flows more efficiently, decreasing their reliance on short-term credit."
             },
             {
-              "plain": "Lower borrowing needs could reduce credit demand.",
-              "detail": "Improved liquidity from instant payments might decrease short-term credit demand from businesses."
+              "plain": "Reduced borrowing could lead to lower credit spreads.",
+              "detail": "As demand for short-term credit diminishes, the cost of borrowing might decrease, tightening credit spreads."
             }
           ],
-          "endpoint": "business borrowers",
+          "endpoint": "corporate borrowers",
           "strength": "moderate"
         }
       ],
       "assetImpacts": [
         {
           "assetClass": "equities",
-          "instrument": "U.S. regional banks",
+          "instrument": "US bank stocks",
           "direction": "up",
           "magnitude": "2 to 4%",
           "horizon": "weeks",
-          "conviction": 3,
+          "conviction": 4,
           "order": 2,
-          "plain": "Regional banks might benefit from increased transaction volumes and fee income.",
-          "detail": "The adoption of FedNow via intermediaries could enhance regional banks' service offerings, boosting fee-based revenue."
+          "plain": "US bank stocks may rise as they benefit from increased transaction volumes and profits.",
+          "detail": "The potential for higher non-interest income from increased transaction volumes is likely to drive a positive re-rating of US bank equities."
         },
         {
           "assetClass": "credit",
-          "instrument": "corporate bonds",
+          "instrument": "US corporate credit spreads",
           "direction": "tighter",
           "magnitude": "5 to 10 basis points",
           "horizon": "weeks",
           "conviction": 3,
           "order": 2,
-          "plain": "Improved liquidity from instant payments might slightly lower corporate borrowing costs.",
-          "detail": "Faster payments could reduce liquidity constraints, leading to marginally tighter spreads on corporate bonds."
+          "plain": "Corporate credit spreads might tighten as businesses rely less on short-term borrowing.",
+          "detail": "Improved cash flow management from instant payments could reduce demand for short-term credit, leading to tighter spreads."
         }
       ],
       "whatMarketMisses": {
-        "plain": "Investors may not fully appreciate how the increased use of intermediaries could lead to a faster rollout and adoption of instant payments, potentially reshaping competitive dynamics in the banking sector.",
-        "detail": "The intermediary model might accelerate FedNow adoption, intensifying competition among banks to offer enhanced payment services."
+        "plain": "The market may not fully appreciate how the use of intermediaries could enhance the operational efficiency of smaller banks and credit unions, potentially leveling the playing field with larger institutions.",
+        "detail": "Intermediaries could provide smaller financial institutions with access to technology and networks that enhance their competitive positioning, which is not yet fully priced in."
       },
       "falsifiers": [
-        "If banks do not adopt intermediaries at scale",
-        "If transaction fees do not increase as expected",
-        "If liquidity improvements do not materialize"
+        "If transaction volumes at banks do not increase as expected.",
+        "If credit spreads do not tighten despite reduced borrowing needs."
       ],
       "tradeExpression": [
         {
-          "idea": "Long U.S. regional banks",
-          "plain": "Buy shares in U.S. regional banks to benefit from increased transaction revenues.",
-          "instrument": "Equities, direct purchase of regional bank stocks",
-          "risk": "The main risk is slower-than-expected adoption of FedNow by banks."
+          "idea": "Long US bank stocks",
+          "plain": "Buy US bank stocks to benefit from increased transaction volumes and profits.",
+          "instrument": "Cash equity or equity futures",
+          "risk": "If transaction volumes do not increase, bank stocks may not rise as expected."
         }
       ],
       "watchNext": [
-        "FedNow adoption rates",
-        "Quarterly earnings reports from regional banks",
-        "Changes in corporate borrowing patterns"
+        "The next Federal Reserve meeting for further regulatory updates.",
+        "Quarterly earnings reports from major US banks."
       ],
       "glossary": [
         {
           "term": "basis point",
           "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        },
-        {
-          "term": "FedNow",
-          "plain": "The Federal Reserve's instant payments infrastructure allowing real-time fund transfers."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-01-warren-buffett-the-x2018-oracle-of-omaha-dies-at-96",
-      "rank": 3,
-      "editorNote": "Warren Buffett's death could lead to short-term market volatility and sentiment shifts.",
-      "materiality": {
-        "score": 59.7,
-        "components": {
-          "corroboration": 21,
-          "authority": 13,
-          "breadth": 9,
-          "salience": 6.8,
-          "recency": 9.9
-        },
-        "distinctSources": 2,
-        "salienceTerms": [
-          "war"
-        ]
-      },
-      "sources": [
-        "WSJ Markets",
-        "Financial Times"
-      ],
-      "links": [
-        {
-          "name": "WSJ Markets",
-          "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_markets_main",
-          "title": "Warren Buffett, the &#x2018;Oracle of Omaha,’ Dies at 96"
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-          "title": "Warren Buffett dies at 96"
-        }
-      ],
-      "headlines": [
-        "Warren Buffett, the &#x2018;Oracle of Omaha,’ Dies at 96",
-        "Warren Buffett dies at 96"
-      ],
-      "newestAt": "2026-12-01T23:20:23.000Z",
-      "headline": "Warren Buffett's Death Triggers Market Sentiment Shifts",
-      "standfirst": "Warren Buffett, the legendary investor, has died at the age of 96.",
-      "classification": {
-        "eventType": "corporate",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The market anticipated Buffett's passing given his age, but the timing and immediate emotional impact were not fully priced in.",
-        "persistence": "days",
-        "regionFocus": [
-          "US",
-          "Global"
-        ]
-      },
-      "whatHappened": {
-        "plain": "Warren Buffett, one of the most influential investors of the last century, has passed away at 96. His investment philosophy and leadership at Berkshire Hathaway significantly shaped markets and investor behaviour.",
-        "whyItMatters": "Buffett's death may lead to short-term volatility as investors reassess the future of Berkshire Hathaway and his investment principles.",
-        "detail": "Buffett's passing removes a significant figure in value investing, potentially causing immediate sentiment-driven market moves as investors speculate on Berkshire Hathaway's strategic direction."
-      },
-      "chains": [
-        {
-          "channel": "positioning",
-          "links": [
-            {
-              "plain": "Investors may sell Berkshire Hathaway shares.",
-              "detail": "The passing of Buffett could trigger portfolio rebalancing, leading to selling pressure on Berkshire Hathaway stock."
-            },
-            {
-              "plain": "This selling may cause broader market volatility.",
-              "detail": "Selling in Berkshire Hathaway, a major index component, could lead to wider market volatility as index funds adjust."
-            }
-          ],
-          "endpoint": "US equities",
-          "strength": "moderate"
-        },
-        {
-          "channel": "substitution",
-          "links": [
-            {
-              "plain": "Investors may look for other value investment opportunities.",
-              "detail": "With uncertainty over Berkshire's future strategy, investors might shift to other value stocks or funds."
-            },
-            {
-              "plain": "This could increase demand for similar value-oriented funds.",
-              "detail": "Funds with a similar investment philosophy to Buffett's may see inflows as investors seek alternatives."
-            }
-          ],
-          "endpoint": "value equities",
-          "strength": "speculative"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "equities",
-          "instrument": "Berkshire Hathaway stock",
-          "direction": "down",
-          "magnitude": "2 to 5%",
-          "horizon": "intraday",
-          "conviction": 4,
-          "order": 1,
-          "plain": "Berkshire Hathaway shares may fall as investors react to Buffett's death.",
-          "detail": "The initial market reaction could see a sell-off in Berkshire Hathaway shares due to uncertainty about leadership and strategy."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "US stock indices",
-          "direction": "down",
-          "magnitude": "0.5 to 1.5%",
-          "horizon": "days",
-          "conviction": 3,
-          "order": 2,
-          "plain": "US stock indices might decline slightly due to Berkshire's influence.",
-          "detail": "As Berkshire Hathaway is a significant component of major indices, its stock movement could impact broader market indices."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "value-oriented funds",
-          "direction": "up",
-          "magnitude": "1 to 3%",
-          "horizon": "weeks",
-          "conviction": 2,
-          "order": 2,
-          "plain": "Value-oriented funds may see increased interest and inflows.",
-          "detail": "Investors seeking alternatives to Berkshire Hathaway may increase allocations to other value-focused funds."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "The market may underestimate the long-term impact on Berkshire Hathaway's strategic direction and the potential shift in its investment approach.",
-        "detail": "While immediate sentiment impacts are clear, the market might not fully price in the strategic uncertainty facing Berkshire Hathaway over the long term."
-      },
-      "falsifiers": [
-        "Berkshire Hathaway announces a clear succession plan that reassures investors.",
-        "Market volatility remains low despite initial reactions.",
-        "Value-oriented funds do not see significant inflows."
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Short Berkshire Hathaway",
-          "plain": "Sell Berkshire Hathaway shares to profit from the expected short-term decline.",
-          "instrument": "cash",
-          "risk": "If Berkshire Hathaway quickly stabilizes or announces a reassuring plan, the stock could rebound."
-        }
-      ],
-      "watchNext": [
-        "Berkshire Hathaway's official statements regarding leadership succession.",
-        "Market reactions in the upcoming trading sessions.",
-        "Flows into value-oriented funds and ETFs."
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-01-gold-settles-lower-as-yields-u-s-dollar-rise",
-      "rank": 4,
-      "editorNote": "Rising yields and a stronger dollar impacting gold prices indicate broader market movements.",
-      "materiality": {
-        "score": 68.2,
-        "components": {
-          "corroboration": 13,
-          "authority": 13,
-          "breadth": 13.5,
-          "salience": 20,
-          "recency": 8.7
-        },
-        "distinctSources": 1,
-        "salienceTerms": [
-          "fed",
-          "interest rate",
-          "hawkish",
-          "gold",
-          "dollar"
-        ]
-      },
-      "sources": [
-        "WSJ Markets"
-      ],
-      "links": [
-        {
-          "name": "WSJ Markets",
-          "url": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
-          "title": "Gold Settles Lower As Yields, U.S. Dollar Rise"
-        }
-      ],
-      "headlines": [
-        "Gold Settles Lower As Yields, U.S. Dollar Rise"
-      ],
-      "newestAt": "2026-12-01T19:13:00.000Z",
-      "headline": "Gold Prices Drop as Rising Yields and Dollar Strength Weigh",
-      "standfirst": "Gold futures fell due to higher interest rates and a stronger US dollar.",
-      "classification": {
-        "eventType": "macro-data",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The market had anticipated some impact from rising yields, but the extent of the dollar's strength was less expected.",
-        "persistence": "days",
-        "regionFocus": [
-          "Global"
-        ]
-      },
-      "whatHappened": {
-        "plain": "Gold prices fell as US bond yields rose and the dollar strengthened. This made gold less attractive as an investment.",
-        "whyItMatters": "Gold is often seen as a safe haven, so its price drop indicates shifting investor sentiment towards riskier assets.",
-        "detail": "Higher real interest rates and a stronger dollar reduced gold's appeal, as it offers no yield and is priced in dollars."
-      },
-      "chains": [
-        {
-          "channel": "discount-rate",
-          "links": [
-            {
-              "plain": "Higher bond yields make gold less attractive.",
-              "detail": "Rising US Treasury yields increase the opportunity cost of holding non-yielding assets like gold."
-            },
-            {
-              "plain": "Investors shift from gold to higher-yielding assets.",
-              "detail": "As yields rise, investors reallocate portfolios towards assets with better returns, reducing demand for gold."
-            }
-          ],
-          "endpoint": "Gold investors",
-          "strength": "strong"
-        },
-        {
-          "channel": "fx-terms-of-trade",
-          "links": [
-            {
-              "plain": "A stronger dollar makes gold more expensive for foreign buyers.",
-              "detail": "As the dollar strengthens, gold becomes pricier in other currencies, dampening international demand."
-            },
-            {
-              "plain": "Reduced demand from international buyers pressures gold prices.",
-              "detail": "With fewer buyers able to afford gold at higher dollar prices, global demand weakens, pushing prices down."
-            }
-          ],
-          "endpoint": "Global gold market",
-          "strength": "moderate"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "commodities",
-          "instrument": "Gold futures",
-          "direction": "down",
-          "magnitude": "1.5 to 3%",
-          "horizon": "intraday",
-          "conviction": 4,
-          "order": 1,
-          "plain": "Gold prices are likely to fall as investors move to higher-yielding assets.",
-          "detail": "The opportunity cost of holding gold increases with rising yields, prompting a shift away from gold."
-        },
-        {
-          "assetClass": "fx",
-          "instrument": "US Dollar Index",
-          "direction": "up",
-          "magnitude": "0.5 to 1%",
-          "horizon": "days",
-          "conviction": 3,
-          "order": 2,
-          "plain": "The dollar is expected to strengthen further, affecting commodities priced in dollars.",
-          "detail": "Dollar strength typically pressures commodities like gold by making them more expensive for non-dollar buyers."
-        },
-        {
-          "assetClass": "rates",
-          "instrument": "US 10-year Treasury yield",
-          "direction": "up",
-          "magnitude": "5 to 10 basis points",
-          "horizon": "days",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Bond yields may rise further, impacting fixed-income assets.",
-          "detail": "Continued upward pressure on yields reflects expectations of tighter monetary policy and stronger economic data."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "Investors might underestimate the impact of sustained dollar strength on emerging markets, which could see capital outflows and currency depreciation.",
-        "detail": "Persistent dollar appreciation could lead to tighter financial conditions in emerging markets, increasing their vulnerability to external shocks."
-      },
-      "falsifiers": [
-        "A sudden reversal in US Treasury yields",
-        "A weakening of the US dollar",
-        "Unexpected dovish signals from the Federal Reserve"
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Short Gold Futures",
-          "plain": "Sell gold futures to profit from expected price declines due to rising yields and a strong dollar.",
-          "instrument": "Futures",
-          "risk": "A reversal in yields or dollar strength could lead to losses."
-        }
-      ],
-      "watchNext": [
-        "Upcoming Federal Reserve meeting",
-        "US non-farm payroll data release",
-        "Emerging market central bank responses"
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        },
-        {
-          "term": "real interest rate",
-          "plain": "The interest rate adjusted for inflation, reflecting the true cost of borrowing."
-        },
-        {
-          "term": "safe haven",
-          "plain": "An investment expected to retain or increase in value during market turbulence."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-01-u-s-treasury-yields-rise-on-wall-street-optimism-eurozone-yi",
-      "rank": 5,
-      "editorNote": "US Treasury and Eurozone yield movements reflect broader economic sentiment and potential policy shifts.",
-      "materiality": {
-        "score": 64,
-        "components": {
-          "corroboration": 13,
-          "authority": 13,
-          "breadth": 9,
-          "salience": 20,
-          "recency": 9
-        },
-        "distinctSources": 1,
-        "salienceTerms": [
-          "fed",
-          "federal reserve",
-          "interest rate",
-          "inflation",
-          "treasury",
-          "euro"
-        ]
-      },
-      "sources": [
-        "WSJ Markets"
-      ],
-      "links": [
-        {
-          "name": "WSJ Markets",
-          "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
-          "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data"
-        }
-      ],
-      "headlines": [
-        "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data"
-      ],
-      "newestAt": "2026-12-01T20:03:00.000Z",
-      "headline": "Rising US Treasury Yields Signal Fed Rate Hike Expectations",
-      "standfirst": "US Treasury yields rose as economic data pointed to a possible Fed rate hike.",
-      "classification": {
-        "eventType": "monetary-policy",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The market had anticipated some rate hike potential, but the yield rise suggests further adjustment.",
-        "persistence": "weeks",
-        "regionFocus": [
-          "US",
-          "Europe"
-        ]
-      },
-      "whatHappened": {
-        "plain": "US Treasury yields increased as recent economic data suggested the Federal Reserve might raise interest rates soon. Eurozone yields remained stable despite lower inflation data.",
-        "whyItMatters": "This matters because rising yields can affect borrowing costs and investment returns, influencing economic activity.",
-        "detail": "The 10-year Treasury yield surpassed 5% as strong US economic indicators reinforced expectations of a Federal Reserve rate hike."
-      },
-      "chains": [
-        {
-          "channel": "policy-reaction",
-          "links": [
-            {
-              "plain": "Higher Treasury yields suggest the Fed might raise rates.",
-              "detail": "The rise in Treasury yields reflects market anticipation of a tighter monetary policy by the Federal Reserve."
-            },
-            {
-              "plain": "A Fed rate hike could increase borrowing costs for businesses.",
-              "detail": "If the Fed raises rates, it would elevate the cost of borrowing for companies, impacting their financial strategies."
-            }
-          ],
-          "endpoint": "US businesses",
-          "strength": "strong"
-        },
-        {
-          "channel": "discount-rate",
-          "links": [
-            {
-              "plain": "Higher yields increase the cost of money.",
-              "detail": "The rise in Treasury yields sets a higher baseline for the cost of capital, affecting all asset valuations."
-            },
-            {
-              "plain": "This could lead to repricing in equity markets.",
-              "detail": "Higher discount rates reduce the present value of future cash flows, potentially leading to a correction in stock prices."
-            }
-          ],
-          "endpoint": "US equity markets",
-          "strength": "moderate"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "rates",
-          "instrument": "US 10-year Treasury yield",
-          "direction": "up",
-          "magnitude": "10 to 20 basis points",
-          "horizon": "days",
-          "conviction": 4,
-          "order": 1,
-          "plain": "US 10-year Treasury yields are likely to rise further as rate hike expectations solidify.",
-          "detail": "Continued strong economic data could push the 10-year yield higher as markets price in a more aggressive Fed stance."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "US stock market",
-          "direction": "down",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "US stocks may decline as higher yields increase the cost of capital.",
-          "detail": "Rising yields could pressure equity valuations by increasing discount rates applied to future earnings."
-        },
-        {
-          "assetClass": "credit",
-          "instrument": "US corporate bonds",
-          "direction": "wider",
-          "magnitude": "15 to 25 basis points",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Corporate bond spreads may widen as borrowing costs rise.",
-          "detail": "Higher Treasury yields could lead to wider credit spreads as investors demand more compensation for increased risk."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "Investors may underestimate the impact of rising yields on corporate earnings, as higher borrowing costs could squeeze profit margins.",
-        "detail": "The market might be overlooking how increased discount rates and borrowing costs could compress corporate profit margins, affecting earnings."
-      },
-      "falsifiers": [
-        "If the Fed signals no rate hike, yields could fall.",
-        "A significant downturn in US economic data could reverse yield increases.",
-        "Unexpected geopolitical events could shift focus away from monetary policy."
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Short US Equities",
-          "plain": "Sell US stocks as rising yields could lead to lower equity valuations.",
-          "instrument": "Sell S&P 500 futures",
-          "risk": "If the Fed does not raise rates, equities could rebound."
-        }
-      ],
-      "watchNext": [
-        "Federal Reserve meeting next week",
-        "Upcoming US economic data releases",
-        "Eurozone inflation reports"
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        },
-        {
-          "term": "yield",
-          "plain": "The income return on an investment, such as the interest or dividends received from holding a particular security."
-        },
-        {
-          "term": "discount rate",
-          "plain": "The interest rate used to determine the present value of future cash flows."
         }
       ],
       "confidence": 3
     }
   ],
   "diagnostics": {
-    "articlesIngested": 181,
+    "articlesIngested": 191,
     "clustersConsidered": 25,
     "feeds": [
       {
@@ -825,7 +855,7 @@
         "ok": true,
         "parsed": 20,
         "fresh": 1,
-        "ms": 135,
+        "ms": 159,
         "error": null
       },
       {
@@ -834,7 +864,7 @@
         "ok": true,
         "parsed": 15,
         "fresh": 0,
-        "ms": 90,
+        "ms": 87,
         "error": null
       },
       {
@@ -842,8 +872,8 @@
         "name": "European Central Bank",
         "ok": true,
         "parsed": 15,
-        "fresh": 2,
-        "ms": 348,
+        "fresh": 5,
+        "ms": 833,
         "error": null
       },
       {
@@ -852,7 +882,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 412,
+        "ms": 380,
         "error": "HTTP 404"
       },
       {
@@ -861,7 +891,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 278,
+        "ms": 301,
         "error": "HTTP 404"
       },
       {
@@ -870,16 +900,16 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 172,
+        "ms": 255,
         "error": "HTTP 403"
       },
       {
         "id": "eia",
         "name": "US EIA",
         "ok": true,
-        "parsed": 13,
-        "fresh": 2,
-        "ms": 215,
+        "parsed": 14,
+        "fresh": 1,
+        "ms": 342,
         "error": null
       },
       {
@@ -888,7 +918,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 191,
+        "ms": 305,
         "error": null
       },
       {
@@ -897,7 +927,7 @@
         "ok": true,
         "parsed": 30,
         "fresh": 0,
-        "ms": 220,
+        "ms": 304,
         "error": null
       },
       {
@@ -906,7 +936,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 0,
-        "ms": 246,
+        "ms": 311,
         "error": null
       },
       {
@@ -914,17 +944,17 @@
         "name": "WSJ Markets",
         "ok": true,
         "parsed": 61,
-        "fresh": 33,
-        "ms": 245,
+        "fresh": 44,
+        "ms": 320,
         "error": null
       },
       {
         "id": "wsj-world",
         "name": "WSJ World",
         "ok": true,
-        "parsed": 70,
-        "fresh": 28,
-        "ms": 254,
+        "parsed": 71,
+        "fresh": 23,
+        "ms": 384,
         "error": null
       },
       {
@@ -933,7 +963,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 278,
+        "ms": 466,
         "error": "HTTP 404"
       },
       {
@@ -942,7 +972,7 @@
         "ok": true,
         "parsed": 30,
         "fresh": 30,
-        "ms": 360,
+        "ms": 590,
         "error": null
       },
       {
@@ -950,8 +980,8 @@
         "name": "CNBC Economy",
         "ok": true,
         "parsed": 30,
-        "fresh": 5,
-        "ms": 513,
+        "fresh": 6,
+        "ms": 519,
         "error": null
       },
       {
@@ -960,16 +990,16 @@
         "ok": true,
         "parsed": 11,
         "fresh": 11,
-        "ms": 734,
+        "ms": 850,
         "error": null
       },
       {
         "id": "bbc-biz",
         "name": "BBC Business",
         "ok": true,
-        "parsed": 55,
-        "fresh": 19,
-        "ms": 460,
+        "parsed": 57,
+        "fresh": 23,
+        "ms": 671,
         "error": null
       },
       {
@@ -978,7 +1008,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 322,
+        "ms": 575,
         "error": "HTTP 403"
       },
       {
@@ -986,8 +1016,8 @@
         "name": "Investing.com FX",
         "ok": true,
         "parsed": 10,
-        "fresh": 10,
-        "ms": 393,
+        "fresh": 7,
+        "ms": 674,
         "error": null
       },
       {
@@ -996,7 +1026,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 388,
+        "ms": 687,
         "error": null
       },
       {
@@ -1005,7 +1035,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 382,
+        "ms": 670,
         "error": null
       },
       {
@@ -1014,7 +1044,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 817,
+        "ms": 784,
         "error": "HTTP 404"
       },
       {
@@ -1023,7 +1053,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 381,
+        "ms": 685,
         "error": null
       }
     ],
@@ -1032,15 +1062,15 @@
         "provider": "stooq",
         "ok": false,
         "count": 0,
-        "ms": 441,
+        "ms": 457,
         "error": "Error: HTTP 404"
       },
       {
         "provider": "yahoo",
-        "ok": false,
-        "count": 0,
-        "ms": 191,
-        "error": "no rows"
+        "ok": true,
+        "count": 1,
+        "ms": 190,
+        "error": null
       },
       {
         "provider": "fred",
@@ -1052,20 +1082,20 @@
     ],
     "usage": {
       "calls": 6,
-      "inputTokens": 12551,
-      "outputTokens": 5781,
-      "estimatedCostUsd": 0.0892
+      "inputTokens": 12462,
+      "outputTokens": 6249,
+      "estimatedCostUsd": 0.0936
     },
-    "runtimeMs": 21358
+    "runtimeMs": 16484
   },
   "scorecardSummary": {
     "total": 52,
-    "open": 24,
+    "open": 23,
     "flat": 2,
     "hits": 11,
-    "misses": 15,
-    "settled": 26,
-    "hitRate": 42.3,
+    "misses": 16,
+    "settled": 27,
+    "hitRate": 40.7,
     "byClass": {
       "rates": {
         "hits": 4,
@@ -1084,8 +1114,8 @@
       },
       "vol": {
         "hits": 4,
-        "total": 4,
-        "rate": 100
+        "total": 5,
+        "rate": 80
       },
       "credit": {
         "hits": 1,
@@ -1101,8 +1131,8 @@
     "byConviction": {
       "3": {
         "hits": 9,
-        "total": 18,
-        "rate": 50
+        "total": 19,
+        "rate": 47.4
       },
       "4": {
         "hits": 2,
