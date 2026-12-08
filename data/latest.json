@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "date": "2026-12-04",
-  "dateLabel": "Friday, 4 December 2026",
-  "generatedAt": "2026-12-04T05:52:10.620Z",
+  "date": "2026-12-08",
+  "dateLabel": "Tuesday, 8 December 2026",
+  "generatedAt": "2026-12-08T11:20:56.353Z",
   "model": "openai/gpt-4o",
   "marketRead": {
-    "headline": "Central banks drive market uncertainty",
-    "body": "India's unexpected rate hike signals rising inflation concerns, potentially affecting emerging market debt costs. The yen faces intervention risks as Japan's policy moves are scrutinised ahead of key central bank meetings. Meanwhile, the dollar's strength pressures commodities, with gold dropping as interest rates weigh on its appeal.",
-    "regime": "central bank policy uncertainty"
+    "headline": "AI and Rate Decisions Shape Market Moves",
+    "body": "European chip stocks are rebounding as AI sentiment improves, suggesting a potential shift in tech investment. German industrial production's slump ahead of the ECB rate decision could pressure European bond yields. Meanwhile, US Treasury yields are rising, indicating market anticipation of upcoming Fed actions.",
+    "regime": "rate and tech-driven volatility"
   },
   "snapshot": {
     "quotes": [],
@@ -16,14 +16,14 @@
         "provider": "stooq",
         "ok": false,
         "count": 0,
-        "ms": 712,
+        "ms": 583,
         "error": "Error: HTTP 404"
       },
       {
         "provider": "yahoo",
         "ok": false,
         "count": 0,
-        "ms": 117,
+        "ms": 330,
         "error": "no rows"
       },
       {
@@ -34,26 +34,634 @@
         "error": "no rows"
       }
     ],
-    "fetchedAt": "2026-12-04T05:51:51.541Z"
+    "fetchedAt": "2026-12-08T11:20:34.617Z"
   },
   "stories": [
     {
-      "id": "2026-12-04-india-s-central-bank-hikes-rates-by-a-sharper-than-expected-",
+      "id": "2026-12-08-european-chip-stocks-rise-after-monday-selloff-as-ai-sentime",
       "rank": 1,
-      "editorNote": "India's rate hike is a significant surprise, impacting emerging market debt and inflation expectations.",
+      "editorNote": "The rebound in European chip stocks signals a shift in AI sentiment, affecting multiple asset classes.",
       "materiality": {
-        "score": 62,
+        "score": 69,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 13.5,
+          "salience": 20,
+          "recency": 9.5
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "selloff",
+          "semiconductor",
+          "chip",
+          "euro"
+        ]
+      },
+      "sources": [
+        "WSJ Markets"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/stocks/nikkei-falls-1-1-dragged-by-electronics-makers-trading-houses-12019405?mod=rss_markets_main",
+          "title": "European Chip Stocks Rise After Monday Selloff as AI Sentiment Improves"
+        }
+      ],
+      "headlines": [
+        "European Chip Stocks Rise After Monday Selloff as AI Sentiment Improves"
+      ],
+      "newestAt": "2026-12-08T09:26:00.000Z",
+      "headline": "European Chip Stocks Rebound as AI Optimism Grows",
+      "standfirst": "European semiconductor stocks rose on Tuesday due to improved sentiment around AI.",
+      "classification": {
+        "eventType": "corporate",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had begun to absorb the initial selloff, but the rebound indicates some repricing as AI optimism returns.",
+        "persistence": "days",
+        "regionFocus": [
+          "Europe"
+        ]
+      },
+      "whatHappened": {
+        "plain": "European semiconductor stocks increased on Tuesday after a previous selloff. This change is due to a more positive outlook on AI-related stocks.",
+        "whyItMatters": "Investors are reacting to sentiment shifts in AI, which can influence market dynamics across sectors.",
+        "detail": "The rebound in European chip stocks suggests a reversal in sentiment towards AI, impacting valuations and investment flows."
+      },
+      "chains": [
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Higher AI sentiment boosts chip company revenues.",
+              "detail": "Improved AI outlook enhances revenue expectations for semiconductor firms."
+            },
+            {
+              "plain": "Increased revenues lead to higher stock valuations.",
+              "detail": "As revenue forecasts improve, stock valuations for these companies rise."
+            }
+          ],
+          "endpoint": "European semiconductor stocks",
+          "strength": "strong"
+        },
+        {
+          "channel": "substitution",
+          "links": [
+            {
+              "plain": "Investors shift focus to tech stocks.",
+              "detail": "With AI sentiment improving, investors rotate into tech stocks, seeking growth potential."
+            },
+            {
+              "plain": "Other sectors see reduced inflows.",
+              "detail": "As funds move into tech, sectors like utilities may experience decreased investment."
+            }
+          ],
+          "endpoint": "European tech sector",
+          "strength": "moderate"
+        },
+        {
+          "channel": "positioning",
+          "links": [
+            {
+              "plain": "Short positions in chip stocks are covered.",
+              "detail": "Traders cover short positions in semiconductors, amplifying the price rebound."
+            }
+          ],
+          "endpoint": "European semiconductor stocks",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "equities",
+          "instrument": "European semiconductor stocks",
+          "direction": "up",
+          "magnitude": "2 to 4%",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "European chip stocks are likely to rise as AI sentiment improves.",
+          "detail": "Improved sentiment around AI likely drives a 2 to 4% increase in semiconductor stocks over the next few days."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "European tech sector",
+          "direction": "up",
+          "magnitude": "1 to 2%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Tech stocks in Europe may see a moderate rise as investors seek growth.",
+          "detail": "With AI optimism, tech stocks could gain 1 to 2% as funds rotate into growth sectors."
+        },
+        {
+          "assetClass": "vol",
+          "instrument": "European semiconductor stocks",
+          "direction": "down",
+          "magnitude": "5 to 10%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Volatility in chip stocks may decrease as the market stabilizes.",
+          "detail": "With improved sentiment, implied volatility in semiconductor stocks could fall by 5 to 10%."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors might underestimate how quickly improved AI sentiment can lead to sustained inflows into tech sectors, potentially driving a longer-term rally.",
+        "detail": "The market may not fully appreciate the speed at which positive AI sentiment can result in sustained capital inflows, supporting a prolonged tech sector rally."
+      },
+      "falsifiers": [
+        "Deterioration in AI sentiment",
+        "Unexpected negative earnings reports from major chip companies",
+        "Regulatory setbacks for AI applications"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long European Semiconductors",
+          "plain": "Buy European semiconductor stocks to benefit from AI optimism.",
+          "instrument": "cash, futures",
+          "risk": "The main risk is a reversal in AI sentiment or broader market downturn."
+        }
+      ],
+      "watchNext": [
+        "Upcoming earnings reports from major European semiconductor companies",
+        "AI-related announcements from tech giants",
+        "Policy changes affecting AI development"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-08-german-industrial-production-slumps-ahead-of-ecb-rate-call",
+      "rank": 2,
+      "editorNote": "German industrial production's decline impacts European rates and equities, with potential ECB rate implications.",
+      "materiality": {
+        "score": 66.3,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 13.5,
+          "salience": 17,
+          "recency": 9.8
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "ecb",
+          "restructuring",
+          "apple"
+        ]
+      },
+      "sources": [
+        "WSJ World"
+      ],
+      "links": [
+        {
+          "name": "WSJ World",
+          "url": "https://www.wsj.com/economy/global/german-industrial-production-slumps-ahead-of-ecb-rate-call-1662016e?mod=rss_worldnews",
+          "title": "German Industrial Production Slumps Ahead of ECB Rate Call"
+        }
+      ],
+      "headlines": [
+        "German Industrial Production Slumps Ahead of ECB Rate Call"
+      ],
+      "newestAt": "2026-12-08T10:37:00.000Z",
+      "headline": "German Industrial Slump Pressures ECB on Rate Decisions",
+      "standfirst": "Germany's industrial production decline, led by the automotive sector, raises questions for the ECB's upcoming rate decision.",
+      "classification": {
+        "eventType": "macro-data",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some weakness in German industry, but the scale of the automotive slump was underestimated.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "Europe"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Germany's industrial production fell sharply, driven by a significant downturn in the automotive sector. This sector is undergoing a major restructuring.",
+        "whyItMatters": "Germany's industrial health is crucial for the European economy, and this slump could influence the ECB's monetary policy decisions.",
+        "detail": "The automotive sector's restructuring has led to a notable decline in production output, impacting overall industrial performance in Germany."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "The ECB may delay rate hikes.",
+              "detail": "The ECB could reassess the timing of its interest rate hikes due to weaker industrial output in Germany."
+            }
+          ],
+          "endpoint": "European interest rates",
+          "strength": "strong"
+        },
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Car manufacturers' profits might fall.",
+              "detail": "The restructuring and production decline in the automotive sector could reduce earnings for car manufacturers."
+            }
+          ],
+          "endpoint": "European car manufacturers",
+          "strength": "moderate"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "The euro could weaken.",
+              "detail": "A weaker industrial outlook in Germany might put downward pressure on the euro as investors reassess growth prospects."
+            }
+          ],
+          "endpoint": "Euro currency",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "rates",
+          "instrument": "German 10-year Bund yield",
+          "direction": "down",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 1,
+          "plain": "German bond yields might fall as investors anticipate a more dovish ECB.",
+          "detail": "Expectations of a delay in ECB rate hikes could lead to a rally in German Bunds, pushing yields lower."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "European car makers",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 2,
+          "plain": "Shares of European car makers could decline due to lower profit expectations.",
+          "detail": "The restructuring and production issues in the automotive sector could weigh on stock prices as earnings forecasts are revised downwards."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "EUR/USD",
+          "direction": "down",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 2,
+          "order": 2,
+          "plain": "The euro might weaken against the dollar as growth concerns mount.",
+          "detail": "Concerns over Germany's industrial health could lead to euro selling, especially if the ECB signals a dovish stance."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may not fully appreciate the long-term impact of the automotive sector's restructuring on Germany's industrial landscape and its broader implications for European growth.",
+        "detail": "The market might underestimate how deeply the automotive sector's restructuring could affect Germany's industrial output and, by extension, European economic momentum."
+      },
+      "falsifiers": [
+        "A strong rebound in German industrial production next month.",
+        "The ECB proceeds with rate hikes despite current data.",
+        "A significant improvement in automotive sector earnings."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short European car manufacturers",
+          "plain": "Sell shares of European car manufacturers expecting further declines due to weak earnings.",
+          "instrument": "equity shorts or put options",
+          "risk": "The automotive sector recovery is faster than expected, boosting earnings."
+        }
+      ],
+      "watchNext": [
+        "Next ECB meeting for rate guidance.",
+        "Upcoming German industrial production data.",
+        "Earnings reports from major European car manufacturers."
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-08-u-s-treasury-yields-turn-higher-eurozone-bond-yields-fall-on",
+      "rank": 3,
+      "editorNote": "The divergence in US and Eurozone bond yields highlights differing economic outlooks and rate expectations.",
+      "materiality": {
+        "score": 64.7,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 9,
+          "salience": 20,
+          "recency": 9.7
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "federal reserve",
+          "monetary policy",
+          "treasury",
+          "euro"
+        ]
+      },
+      "sources": [
+        "WSJ Markets"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main",
+          "title": "U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply"
+        }
+      ],
+      "headlines": [
+        "U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply"
+      ],
+      "newestAt": "2026-12-08T10:15:00.000Z",
+      "headline": "US Treasury Yields Rise as Eurozone Bonds Fall on Diverging Economic Outlooks",
+      "standfirst": "US Treasury yields increased while Eurozone bond yields fell due to differing economic signals.",
+      "classification": {
+        "eventType": "macro-data",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "Markets had anticipated some divergence but the extent of the yield moves suggests further adjustments are ongoing.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US",
+          "Europe"
+        ]
+      },
+      "whatHappened": {
+        "plain": "US Treasury yields rose as investors evaluated the Federal Reserve's future policy moves, while Eurozone bond yields fell following weak German economic data and reduced bond supply.",
+        "whyItMatters": "This divergence reflects different economic outlooks between the US and Europe, potentially affecting global investment flows.",
+        "detail": "Investors are reacting to expectations of tighter US monetary policy, while weaker German data suggests a softer outlook for the Eurozone, impacting bond yields."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Higher US yields suggest the Fed may keep rates elevated.",
+              "detail": "Rising US Treasury yields indicate market expectations of a more hawkish Federal Reserve stance."
+            },
+            {
+              "plain": "Eurozone yields fall as ECB may consider easing.",
+              "detail": "Falling Eurozone bond yields reflect expectations that the European Central Bank might adopt a more accommodative policy."
+            }
+          ],
+          "endpoint": "central banks",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "Dollar strengthens as US yields rise.",
+              "detail": "The increase in US Treasury yields leads to a stronger dollar as investors seek higher returns."
+            },
+            {
+              "plain": "Euro weakens as Eurozone yields fall.",
+              "detail": "The decline in Eurozone yields results in a weaker euro due to reduced attractiveness of Euro-denominated assets."
+            }
+          ],
+          "endpoint": "currencies",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "10 to 20 basis points",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "US 10-year Treasury yields are likely to rise as the market prices in a more hawkish Fed.",
+          "detail": "Expectations of sustained higher interest rates by the Federal Reserve are pushing US 10-year yields higher."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "EUR/USD",
+          "direction": "down",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The euro may weaken against the dollar as Eurozone yields fall and US yields rise.",
+          "detail": "The relative yield advantage of the US dollar over the euro is likely to pressure the EUR/USD lower."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "European stocks",
+          "direction": "up",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Lower Eurozone yields could boost European stocks as borrowing costs decrease.",
+          "detail": "Cheaper borrowing costs due to falling yields may support European equity markets as companies benefit from lower financing expenses."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the potential for prolonged divergence in monetary policy between the US and Eurozone, leading to sustained currency and yield volatility.",
+        "detail": "Markets might not fully appreciate the persistence of divergent central bank policies, which could lead to extended volatility in currency pairs and bond markets."
+      },
+      "falsifiers": [
+        "A sudden shift in US economic data prompting a dovish Fed pivot",
+        "Stronger-than-expected Eurozone economic recovery data",
+        "Unexpected geopolitical developments affecting bond markets"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long USD vs EUR",
+          "plain": "Buy the US dollar against the euro to benefit from the yield differential.",
+          "instrument": "FX spot or futures",
+          "risk": "The trade loses money if the ECB turns hawkish or US data weakens significantly."
+        }
+      ],
+      "watchNext": [
+        "Upcoming Federal Reserve meeting and statements",
+        "ECB policy announcements",
+        "German economic data releases"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-08-brent-still-below-90-a-barrel-despite-middle-east-vessel-att",
+      "rank": 4,
+      "editorNote": "Brent oil prices remain low despite geopolitical tensions, influencing commodities and FX markets.",
+      "materiality": {
+        "score": 64.5,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 9,
+          "salience": 20,
+          "recency": 9.5
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "oil",
+          "crude",
+          "brent",
+          "euro"
+        ]
+      },
+      "sources": [
+        "WSJ Markets"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc?mod=rss_markets_main",
+          "title": "Brent Still Below $90 a Barrel Despite Middle East Vessel Attacks"
+        }
+      ],
+      "headlines": [
+        "Brent Still Below $90 a Barrel Despite Middle East Vessel Attacks"
+      ],
+      "newestAt": "2026-12-08T09:33:00.000Z",
+      "headline": "Oil Prices Rise Amid Middle East Tensions, But Stay Below $90",
+      "standfirst": "Brent crude prices have increased slightly but remain under $90 despite recent vessel attacks in the Middle East.",
+      "classification": {
+        "eventType": "geopolitical",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some price movement due to geopolitical tensions, but the extent of the impact is still uncertain.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "Global",
+          "Middle East"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Oil prices have edged up following attacks on vessels in the Middle East, but Brent crude remains below $90 a barrel. This indicates that the market has not fully reacted to the geopolitical risks.",
+        "whyItMatters": "Investors are watching for further price movements which could impact global inflation and economic stability.",
+        "detail": "Despite recent geopolitical disruptions, Brent crude prices have not breached the $90 mark, suggesting that supply concerns are not yet outweighing demand dynamics."
+      },
+      "chains": [
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "Oil prices affect currencies of oil-exporting countries.",
+              "detail": "Higher oil prices typically strengthen currencies of oil-exporting nations due to increased revenue expectations."
+            },
+            {
+              "plain": "Stronger currencies can impact trade balances.",
+              "detail": "Appreciating currencies may make exports more expensive, potentially affecting trade competitiveness."
+            }
+          ],
+          "endpoint": "Oil-exporting countries' currencies",
+          "strength": "moderate"
+        },
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Oil companies' profits may rise with higher prices.",
+              "detail": "Increased oil prices can boost revenue for oil producers, improving profitability."
+            },
+            {
+              "plain": "Higher profits can lead to increased investment in oil exploration.",
+              "detail": "With better margins, oil companies may allocate more capital to exploration and production activities."
+            }
+          ],
+          "endpoint": "Oil companies",
+          "strength": "strong"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "fx",
+          "instrument": "Russian Ruble",
+          "direction": "up",
+          "magnitude": "1 to 2%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The Russian Ruble may strengthen as oil prices rise, benefiting from higher export revenues.",
+          "detail": "As a major oil exporter, Russia's currency is likely to appreciate as oil prices increase, enhancing its trade balance and fiscal position."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "Global Oil Producers",
+          "direction": "up",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 2,
+          "plain": "Shares of oil-producing companies could see gains as higher oil prices improve their earnings outlook.",
+          "detail": "Oil producers are expected to benefit from increased profitability due to elevated oil prices, which could boost their stock valuations."
+        },
+        {
+          "assetClass": "commodities",
+          "instrument": "Brent Crude",
+          "direction": "up",
+          "magnitude": "3 to 5%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 1,
+          "plain": "Brent crude prices may continue to rise if geopolitical tensions persist.",
+          "detail": "Sustained geopolitical risks could drive further upward pressure on oil prices as supply disruptions become more likely."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors might be underestimating the potential for prolonged disruptions in oil supply, which could lead to a more significant price increase if tensions escalate.",
+        "detail": "Market participants may not fully appreciate the risk of extended supply interruptions, which could push Brent prices significantly higher if geopolitical tensions worsen."
+      },
+      "falsifiers": [
+        "A rapid de-escalation of Middle East tensions",
+        "A significant increase in global oil supply",
+        "A sharp decline in global oil demand"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long Brent Crude Futures",
+          "plain": "Buy Brent crude futures to benefit from potential price increases due to geopolitical tensions.",
+          "instrument": "Futures",
+          "risk": "The trade could lose money if geopolitical tensions ease and oil prices fall."
+        }
+      ],
+      "watchNext": [
+        "OPEC's next meeting and any production decisions",
+        "Developments in Middle East geopolitical tensions",
+        "Global oil inventory reports"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-08-peterson-kevin-warsh-wants-a-more-open-debate-behind-the-fed",
+      "rank": 5,
+      "editorNote": "Discussion on Fed transparency could impact future rate decisions and market expectations.",
+      "materiality": {
+        "score": 62.6,
         "components": {
           "corroboration": 21,
           "authority": 13,
           "breadth": 4.5,
-          "salience": 13.6,
-          "recency": 9.9
+          "salience": 14.5,
+          "recency": 9.6
         },
         "distinctSources": 2,
         "salienceTerms": [
-          "basis points",
-          "inflation"
+          "fed",
+          "war"
         ]
       },
       "sources": [
@@ -63,738 +671,108 @@
       "links": [
         {
           "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-          "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise"
+          "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+          "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors"
         },
         {
           "name": "CNBC Economy",
-          "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-          "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise"
+          "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+          "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors"
         }
       ],
       "headlines": [
-        "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise"
+        "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors"
       ],
-      "newestAt": "2026-12-04T05:34:09.000Z",
-      "headline": "India's Rate Hike Surprises, Pressures Emerging Market Debt",
-      "standfirst": "India's central bank raised interest rates by 50 basis points due to rising inflation risks.",
+      "newestAt": "2026-12-08T10:00:01.000Z",
+      "headline": "Fed's Warsh Pushes for Transparency, Markets Eye Policy Shifts",
+      "standfirst": "Kevin Warsh aims to open up Fed debates, facing internal resistance.",
       "classification": {
         "eventType": "monetary-policy",
-        "pricedIn": "surprise",
-        "pricedInRationale": "The rate hike was larger than expected, catching markets off guard.",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "Investors anticipated some changes with Warsh's appointment but not the extent of transparency he proposes.",
         "persistence": "weeks",
         "regionFocus": [
-          "India",
-          "Global"
+          "US"
         ]
       },
       "whatHappened": {
-        "plain": "India's central bank unexpectedly increased interest rates by 50 basis points to combat rising inflation, which reached 6.09% in October. Economists anticipate inflation to remain high until mid-2027.",
-        "whyItMatters": "The unexpected rate hike affects borrowing costs and investor sentiment in emerging markets, potentially leading to shifts in global capital flows.",
-        "detail": "The Reserve Bank of India's decision to hike rates by 50 basis points exceeds market expectations, signaling a strong stance against persistent inflationary pressures."
+        "plain": "Kevin Warsh, the new Fed chairman, wants to make the Federal Reserve's internal debates more transparent. He is facing resistance from within the Fed.",
+        "whyItMatters": "More transparency could influence how investors anticipate future interest rate changes, affecting market expectations.",
+        "detail": "Warsh's push for transparency could lead to more frequent and detailed disclosures of Fed discussions, impacting market perceptions of policy direction."
       },
       "chains": [
         {
           "channel": "policy-reaction",
           "links": [
             {
-              "plain": "Other central banks may reconsider their rate paths.",
-              "detail": "India's aggressive rate hike could prompt other emerging market central banks to reassess their monetary policies to avoid capital outflows."
+              "plain": "The Fed becomes more transparent.",
+              "detail": "Warsh's initiative leads to more open Fed communications, altering market expectations."
+            },
+            {
+              "plain": "Investors adjust their expectations for rate changes.",
+              "detail": "With clearer insight into Fed thinking, investors recalibrate their rate forecasts."
             }
           ],
-          "endpoint": "emerging market central banks",
+          "endpoint": "US interest rate expectations",
           "strength": "moderate"
         },
         {
           "channel": "discount-rate",
           "links": [
             {
-              "plain": "Government bond yields in emerging markets may rise.",
-              "detail": "The increase in India's policy rate could lead to higher yields on emerging market bonds as investors demand higher returns for increased risk."
+              "plain": "Bond yields might rise as uncertainty decreases.",
+              "detail": "Clearer Fed guidance reduces uncertainty, potentially lifting yields as risk premiums adjust."
             }
           ],
-          "endpoint": "emerging market government bonds",
-          "strength": "strong"
-        },
-        {
-          "channel": "fx-terms-of-trade",
-          "links": [
-            {
-              "plain": "The Indian rupee may strengthen against other currencies.",
-              "detail": "Higher interest rates in India can attract foreign capital, leading to appreciation of the rupee as demand for the currency increases."
-            }
-          ],
-          "endpoint": "Indian rupee",
-          "strength": "moderate"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "rates",
-          "instrument": "Indian government bond yields",
-          "direction": "up",
-          "magnitude": "15 to 25 basis points",
-          "horizon": "days",
-          "conviction": 4,
-          "order": 1,
-          "plain": "Indian government bond yields are likely to rise as investors adjust to the unexpected rate hike.",
-          "detail": "The surprise rate increase will likely lead to a repricing of Indian government bonds, pushing yields higher as investors demand more return for holding these assets."
-        },
-        {
-          "assetClass": "fx",
-          "instrument": "Indian rupee",
-          "direction": "up",
-          "magnitude": "1 to 2%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "The Indian rupee may strengthen as the rate hike attracts foreign investors.",
-          "detail": "With higher rates, the carry trade becomes more attractive, potentially increasing demand for the rupee and leading to its appreciation."
-        },
-        {
-          "assetClass": "credit",
-          "instrument": "Emerging market corporate bonds",
-          "direction": "wider",
-          "magnitude": "10 to 20 basis points",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Emerging market corporate bond spreads may widen due to increased risk perception.",
-          "detail": "The unexpected rate hike in India could lead to a reassessment of risk, causing spreads on emerging market corporate bonds to widen as investors seek higher compensation for perceived risks."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "Investors may underestimate the ripple effects of India's rate hike on global capital flows, particularly how it might influence other emerging markets to tighten their own monetary policies.",
-        "detail": "The market may not fully appreciate the potential for India's aggressive rate stance to trigger a broader tightening cycle across emerging markets, leading to shifts in global capital allocations."
-      },
-      "falsifiers": [
-        "Other emerging markets do not adjust their interest rates.",
-        "Inflation in India falls more quickly than expected.",
-        "The Indian rupee depreciates despite the rate hike."
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Long Indian Rupee",
-          "plain": "Buy the Indian rupee against the US dollar to benefit from potential appreciation due to higher interest rates.",
-          "instrument": "FX spot or futures",
-          "risk": "The rupee could weaken if global risk sentiment deteriorates or if inflation worsens unexpectedly."
-        }
-      ],
-      "watchNext": [
-        "Inflation data releases from India and other emerging markets.",
-        "Monetary policy announcements from other emerging market central banks.",
-        "Global risk sentiment indicators, such as equity market volatility."
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        },
-        {
-          "term": "carry trade",
-          "plain": "A strategy where investors borrow in a currency with low interest rates and invest in a currency with higher rates."
-        },
-        {
-          "term": "credit spreads",
-          "plain": "The difference in yield between a corporate bond and a government bond of similar maturity, reflecting credit risk."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-04-yen-again-facing-intervention-risk-ahead-of-fed-boj-meetings",
-      "rank": 2,
-      "editorNote": "The yen's intervention risk highlights potential volatility in currency markets ahead of major central bank meetings.",
-      "materiality": {
-        "score": 64.8,
-        "components": {
-          "corroboration": 13,
-          "authority": 13,
-          "breadth": 9,
-          "salience": 20,
-          "recency": 9.8
-        },
-        "distinctSources": 1,
-        "salienceTerms": [
-          "fed",
-          "federal reserve",
-          "boj",
-          "bank of japan",
-          "war",
-          "dollar",
-          "yen",
-          "intervention"
-        ]
-      },
-      "sources": [
-        "WSJ Markets"
-      ],
-      "links": [
-        {
-          "name": "WSJ Markets",
-          "url": "https://www.wsj.com/finance/currencies/yen-again-facing-intervention-risk-ahead-of-fed-boj-meetings-586336a4?mod=rss_markets_main",
-          "title": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings"
-        }
-      ],
-      "headlines": [
-        "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings"
-      ],
-      "newestAt": "2026-12-04T05:05:00.000Z",
-      "headline": "Yen Weakness Raises Intervention Concerns Before Key Rate Decisions",
-      "standfirst": "The yen is sliding against the dollar, prompting intervention warnings as the Fed and BOJ prepare to meet.",
-      "classification": {
-        "eventType": "monetary-policy",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The market has anticipated some yen weakness but not the potential intervention.",
-        "persistence": "weeks",
-        "regionFocus": [
-          "Japan",
-          "Global"
-        ]
-      },
-      "whatHappened": {
-        "plain": "The yen is losing value against the dollar, leading to warnings that Japan might intervene in the currency market. This comes just before important meetings of the Bank of Japan and the Federal Reserve.",
-        "whyItMatters": "Currency interventions can create volatility and affect trade balances, impacting global markets.",
-        "detail": "The yen's depreciation against the dollar is raising the likelihood of Japanese authorities stepping in to stabilize the currency. This situation is compounded by upcoming monetary policy decisions from major central banks."
-      },
-      "chains": [
-        {
-          "channel": "fx-terms-of-trade",
-          "links": [
-            {
-              "plain": "A weaker yen makes Japanese exports cheaper.",
-              "detail": "The yen's depreciation improves the competitiveness of Japanese goods abroad by reducing their dollar prices."
-            },
-            {
-              "plain": "Cheaper exports could boost Japanese company revenues.",
-              "detail": "Increased export competitiveness could lead to higher sales volumes for Japanese firms, enhancing their earnings."
-            }
-          ],
-          "endpoint": "Japanese exporters",
-          "strength": "moderate"
-        },
-        {
-          "channel": "policy-reaction",
-          "links": [
-            {
-              "plain": "The BOJ might intervene to support the yen.",
-              "detail": "The Bank of Japan could step in to buy yen and sell dollars to counter excessive depreciation."
-            },
-            {
-              "plain": "Intervention could affect global currency markets.",
-              "detail": "Such actions might lead to increased volatility and influence other central banks' policies."
-            }
-          ],
-          "endpoint": "global currency markets",
+          "endpoint": "US Treasury yields",
           "strength": "strong"
         }
       ],
       "assetImpacts": [
-        {
-          "assetClass": "fx",
-          "instrument": "USD/JPY",
-          "direction": "up",
-          "magnitude": "1 to 2%",
-          "horizon": "weeks",
-          "conviction": 4,
-          "order": 1,
-          "plain": "The yen is likely to weaken further against the dollar unless intervention occurs.",
-          "detail": "Continued yen depreciation is expected due to diverging monetary policies, with potential BOJ intervention as a countermeasure."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "Japanese exporters",
-          "direction": "up",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Japanese exporters could benefit from a weaker yen, boosting their stock prices.",
-          "detail": "The currency depreciation enhances export competitiveness, likely improving earnings and supporting share prices."
-        },
-        {
-          "assetClass": "rates",
-          "instrument": "Japanese government bonds",
-          "direction": "down",
-          "magnitude": "5 to 10 basis points",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Yields on Japanese government bonds might fall if the BOJ intervenes.",
-          "detail": "Intervention efforts could lead to increased bond purchases, driving yields lower."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "Investors might underestimate the potential for coordinated intervention by multiple central banks, not just the BOJ, which could amplify market impacts.",
-        "detail": "Market participants may not fully price in the risk of coordinated currency intervention, which could lead to significant volatility and policy shifts."
-      },
-      "falsifiers": [
-        "The yen strengthens without intervention.",
-        "The BOJ decides against intervening despite further yen weakness."
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Long Japanese Exporters",
-          "plain": "Buy shares of Japanese exporters to benefit from a weaker yen boosting their competitiveness.",
-          "instrument": "Cash equities or equity futures",
-          "risk": "The yen could strengthen unexpectedly, reducing export competitiveness."
-        }
-      ],
-      "watchNext": [
-        "BOJ meeting outcomes",
-        "Fed rate decision announcements",
-        "Any official statements on currency intervention"
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        },
-        {
-          "term": "intervention",
-          "plain": "When a central bank buys or sells its own currency in foreign exchange markets to influence its value."
-        },
-        {
-          "term": "depreciation",
-          "plain": "A decrease in the value of a currency compared to others."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-04-dollar-at-20-mth-high-ahead-of-payrolls-test-asia-fx-falls-o",
-      "rank": 3,
-      "editorNote": "The dollar's strength is a persistent theme, affecting multiple asset classes including commodities and emerging market currencies.",
-      "materiality": {
-        "score": 58.8,
-        "components": {
-          "corroboration": 13,
-          "authority": 7,
-          "breadth": 9,
-          "salience": 20,
-          "recency": 9.8
-        },
-        "distinctSources": 1,
-        "salienceTerms": [
-          "rate hike",
-          "payrolls",
-          "dollar"
-        ]
-      },
-      "sources": [
-        "Investing.com FX"
-      ],
-      "links": [
-        {
-          "name": "Investing.com FX",
-          "url": "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
-          "title": "Dollar at 20-mth high ahead of payrolls test; Asia FX falls on rate hike jitters"
-        }
-      ],
-      "headlines": [
-        "Dollar at 20-mth high ahead of payrolls test; Asia FX falls on rate hike jitters"
-      ],
-      "newestAt": "2026-12-04T05:10:38.000Z",
-      "headline": "Strong Dollar Pressures Asian Currencies Amid Rate Hike Concerns",
-      "standfirst": "The US dollar hit a 20-month high, affecting Asian currencies as markets anticipate potential rate hikes.",
-      "classification": {
-        "eventType": "macro-data",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The dollar's strength was anticipated due to recent economic data, but the full impact on Asian currencies is still unfolding.",
-        "persistence": "weeks",
-        "regionFocus": [
-          "US",
-          "Asia",
-          "Global"
-        ]
-      },
-      "whatHappened": {
-        "plain": "The US dollar reached its highest level in 20 months as investors await US payroll data, which could influence future interest rate decisions. This has caused Asian currencies to weaken due to concerns about potential rate hikes.",
-        "whyItMatters": "A strong dollar can lead to tighter financial conditions globally, impacting trade and investment flows, particularly in emerging markets.",
-        "detail": "The dollar's rise is driven by expectations of robust US economic data, which could prompt the Federal Reserve to maintain or increase interest rates, thereby strengthening the dollar further."
-      },
-      "chains": [
-        {
-          "channel": "fx-terms-of-trade",
-          "links": [
-            {
-              "plain": "The strong dollar makes Asian exports more expensive.",
-              "detail": "A rising dollar increases the relative cost of Asian goods priced in local currencies, reducing their competitiveness."
-            },
-            {
-              "plain": "Asian exporters may see reduced demand.",
-              "detail": "Higher prices in dollar terms can lead to lower sales volumes for Asian exporters as global buyers seek cheaper alternatives."
-            }
-          ],
-          "endpoint": "Asian exporters",
-          "strength": "moderate"
-        },
-        {
-          "channel": "policy-reaction",
-          "links": [
-            {
-              "plain": "Central banks in Asia may raise rates to support their currencies.",
-              "detail": "To counteract currency depreciation and inflationary pressures, Asian central banks might hike rates, tightening domestic financial conditions."
-            },
-            {
-              "plain": "Higher rates could slow Asian economic growth.",
-              "detail": "Rate hikes increase borrowing costs, potentially dampening investment and consumer spending, slowing GDP growth."
-            }
-          ],
-          "endpoint": "Asian economies",
-          "strength": "strong"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "fx",
-          "instrument": "Asian currency basket",
-          "direction": "down",
-          "magnitude": "1 to 2%",
-          "horizon": "weeks",
-          "conviction": 4,
-          "order": 1,
-          "plain": "Asian currencies are likely to weaken further as the dollar remains strong.",
-          "detail": "Continued dollar strength is expected to put downward pressure on Asian currencies, reflecting reduced competitiveness and capital outflows."
-        },
-        {
-          "assetClass": "rates",
-          "instrument": "Asian sovereign bond yields",
-          "direction": "up",
-          "magnitude": "10 to 20 basis points",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Bond yields in Asia may rise as central banks respond to currency pressures.",
-          "detail": "Anticipated rate hikes by Asian central banks to defend currencies could lead to higher sovereign bond yields."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "Asian export-oriented stocks",
-          "direction": "down",
-          "magnitude": "3 to 5%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Stocks of Asian exporters might fall due to reduced competitiveness.",
-          "detail": "The stronger dollar can hurt Asian exporters' earnings, leading to a decline in stock prices as investors adjust profit expectations."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "Investors may underestimate the impact of a prolonged strong dollar on global trade balances and the potential for competitive devaluations in Asia. This could lead to more aggressive monetary policy actions than currently expected.",
-        "detail": "The persistence of dollar strength could trigger competitive devaluations, prompting more aggressive rate hikes by Asian central banks than the market currently prices in."
-      },
-      "falsifiers": [
-        "US payroll data significantly underperforms expectations.",
-        "The Federal Reserve signals a pause in rate hikes.",
-        "Asian central banks intervene directly in currency markets."
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Short Asian Currencies",
-          "plain": "Sell a basket of Asian currencies against the US dollar to profit from continued dollar strength.",
-          "instrument": "FX forwards or options",
-          "risk": "A reversal in dollar strength or unexpected interventions by Asian central banks."
-        }
-      ],
-      "watchNext": [
-        "US payroll data release",
-        "Statements from the Federal Reserve",
-        "Policy announcements from major Asian central banks"
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-04-gold-drops-amid-interest-rate-headwinds",
-      "rank": 4,
-      "editorNote": "Gold's drop due to interest rate pressures reflects broader commodity market trends influenced by central bank actions.",
-      "materiality": {
-        "score": 62.4,
-        "components": {
-          "corroboration": 13,
-          "authority": 13,
-          "breadth": 9,
-          "salience": 18.7,
-          "recency": 8.7
-        },
-        "distinctSources": 1,
-        "salienceTerms": [
-          "interest rate",
-          "liquidity",
-          "gold"
-        ]
-      },
-      "sources": [
-        "WSJ Markets"
-      ],
-      "links": [
-        {
-          "name": "WSJ Markets",
-          "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
-          "title": "Gold Drops Amid Interest-Rate Headwinds"
-        }
-      ],
-      "headlines": [
-        "Gold Drops Amid Interest-Rate Headwinds"
-      ],
-      "newestAt": "2026-12-04T01:07:00.000Z",
-      "headline": "Gold Prices Dip as Rising Rates Weigh on Commodities",
-      "standfirst": "Gold prices fell due to rising interest rates and liquidity pressures.",
-      "classification": {
-        "eventType": "monetary-policy",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The market had anticipated some impact from rising rates, but the extent of the liquidity-driven sell-off was not fully priced in.",
-        "persistence": "weeks",
-        "regionFocus": [
-          "Global"
-        ]
-      },
-      "whatHappened": {
-        "plain": "Gold prices fell in Asian trading as rising interest rates and a liquidity-driven sell-off put pressure on the market. Neuberger noted these factors as key headwinds for the yellow metal.",
-        "whyItMatters": "Investors in gold and other commodities may see continued volatility as central banks adjust interest rates.",
-        "detail": "Gold's decline reflects broader trends in commodities, driven by central bank rate hikes and market liquidity conditions."
-      },
-      "chains": [
-        {
-          "channel": "discount-rate",
-          "links": [
-            {
-              "plain": "Higher interest rates increase the cost of money.",
-              "detail": "Rising rates lead to higher government bond yields, raising the baseline return for investments."
-            },
-            {
-              "plain": "Higher returns on bonds make gold less attractive.",
-              "detail": "As bond yields rise, the opportunity cost of holding non-yielding assets like gold increases."
-            }
-          ],
-          "endpoint": "gold investors",
-          "strength": "strong"
-        },
-        {
-          "channel": "positioning",
-          "links": [
-            {
-              "plain": "Investors sell gold to cover losses elsewhere.",
-              "detail": "Liquidity pressures force investors to liquidate gold positions to meet margin calls or cover losses in other assets."
-            }
-          ],
-          "endpoint": "gold market",
-          "strength": "moderate"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "commodities",
-          "instrument": "Gold",
-          "direction": "down",
-          "magnitude": "1.5 to 3%",
-          "horizon": "weeks",
-          "conviction": 4,
-          "order": 1,
-          "plain": "Gold prices are expected to continue falling due to higher interest rates.",
-          "detail": "As bond yields rise, the opportunity cost of holding gold increases, leading to further price declines."
-        },
         {
           "assetClass": "rates",
           "instrument": "US 10-year Treasury yield",
           "direction": "up",
-          "magnitude": "8 to 15 basis points",
+          "magnitude": "5 to 10 basis points",
           "horizon": "weeks",
-          "conviction": 3,
+          "conviction": 4,
           "order": 2,
-          "plain": "US bond yields may rise as investors demand higher returns.",
-          "detail": "The sell-off in gold and other commodities could prompt a shift towards bonds, pushing yields higher."
+          "plain": "US 10-year Treasury yields could rise as investors adjust to clearer Fed guidance.",
+          "detail": "More transparent Fed communications may reduce uncertainty, prompting a repricing of risk and lifting yields."
         },
         {
           "assetClass": "equities",
-          "instrument": "Mining stocks",
-          "direction": "down",
+          "instrument": "US financial sector stocks",
+          "direction": "up",
           "magnitude": "2 to 4%",
           "horizon": "weeks",
           "conviction": 3,
           "order": 2,
-          "plain": "Mining stocks could fall as gold prices decline.",
-          "detail": "Lower gold prices reduce revenue expectations for mining companies, impacting their stock prices."
+          "plain": "Financial stocks may benefit from higher yields and clearer Fed policy signals.",
+          "detail": "Banks and financials could see improved margins with rising rates, supported by reduced policy uncertainty."
         }
       ],
       "whatMarketMisses": {
-        "plain": "Investors may underestimate the extent to which rising rates will impact other commodities, leading to broader market volatility.",
-        "detail": "The market has not fully priced in the potential for rising rates to trigger a more widespread sell-off across commodity markets."
+        "plain": "Investors may underestimate how quickly the Fed's transparency could alter rate expectations, leading to a faster-than-anticipated shift in bond yields.",
+        "detail": "The market might not fully appreciate the speed at which clearer Fed communications could recalibrate rate expectations, impacting yield curves more swiftly."
       },
       "falsifiers": [
-        "If gold prices stabilize or rise despite ongoing rate hikes.",
-        "If bond yields do not increase as expected.",
-        "If mining stocks do not experience the anticipated decline."
+        "Fed communication remains opaque",
+        "No change in rate expectations",
+        "Bond yields remain stable"
       ],
       "tradeExpression": [
         {
-          "idea": "Short Gold",
-          "plain": "Sell gold futures to profit from expected price declines due to rising interest rates.",
-          "instrument": "futures",
-          "risk": "Gold prices could rebound if interest rate hikes slow or reverse."
+          "idea": "Long US Financials",
+          "plain": "Buy US financial sector stocks to benefit from rising yields and clearer Fed guidance.",
+          "instrument": "equity cash or sector ETFs",
+          "risk": "If Fed transparency fails to materialize, financials may not benefit as expected."
         }
       ],
       "watchNext": [
-        "Upcoming central bank meetings and rate announcements.",
-        "US inflation data releases.",
-        "Earnings reports from major mining companies."
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-04-stock-market-news-dec-3-2026-bitcoin-slides-on-worries-ai-co",
-      "rank": 5,
-      "editorNote": "Concerns about AI impacting cryptocurrency security could lead to increased volatility in both crypto and tech equities.",
-      "materiality": {
-        "score": 60.8,
-        "components": {
-          "corroboration": 13,
-          "authority": 13,
-          "breadth": 9,
-          "salience": 18.7,
-          "recency": 7.1
-        },
-        "distinctSources": 1,
-        "salienceTerms": [
-          "war",
-          "selloff",
-          "nvidia"
-        ]
-      },
-      "sources": [
-        "WSJ Markets"
-      ],
-      "links": [
-        {
-          "name": "WSJ Markets",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
-          "title": "Stock Market News, Dec. 3, 2026: Bitcoin Slides on Worries AI Could Crack Crypto"
-        },
-        {
-          "name": "WSJ Markets",
-          "url": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
-          "title": "U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto"
-        }
-      ],
-      "headlines": [
-        "Stock Market News, Dec. 3, 2026: Bitcoin Slides on Worries AI Could Crack Crypto",
-        "U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto"
-      ],
-      "newestAt": "2026-12-03T19:34:00.000Z",
-      "headline": "AI Concerns Trigger Bitcoin Slide, Affecting Tech Stocks",
-      "standfirst": "Bitcoin fell as worries grew that AI could compromise cryptocurrency security.",
-      "classification": {
-        "eventType": "corporate",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The initial drop in Bitcoin reflects immediate concerns, but broader tech stock impacts are still playing out.",
-        "persistence": "weeks",
-        "regionFocus": [
-          "Global"
-        ]
-      },
-      "whatHappened": {
-        "plain": "Bitcoin prices dropped as investors worried that advances in AI could break cryptocurrency security. This led to mixed performances in U.S. stocks, with notable declines in tech companies.",
-        "whyItMatters": "If AI can compromise crypto security, it could undermine confidence in digital currencies and tech firms involved in blockchain.",
-        "detail": "The market is reacting to potential AI threats to cryptographic security, impacting Bitcoin and tech stocks, especially those linked to blockchain technology."
-      },
-      "chains": [
-        {
-          "channel": "correlation",
-          "links": [
-            {
-              "plain": "Bitcoin's fall worries tech investors.",
-              "detail": "Bitcoin's decline raises concerns about tech companies' exposure to blockchain and crypto markets."
-            },
-            {
-              "plain": "Tech stocks see increased volatility.",
-              "detail": "Tech stocks, particularly those with blockchain exposure, experience volatility as investors reassess risk."
-            }
-          ],
-          "endpoint": "Tech stocks",
-          "strength": "strong"
-        },
-        {
-          "channel": "positioning",
-          "links": [
-            {
-              "plain": "Investors adjust portfolios due to crypto risks.",
-              "detail": "Investors rebalance portfolios away from crypto-exposed assets, triggering sales."
-            },
-            {
-              "plain": "Broader market sees increased selling pressure.",
-              "detail": "Forced selling in tech stocks spills over, increasing pressure on broader equity markets."
-            }
-          ],
-          "endpoint": "Equity markets",
-          "strength": "moderate"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "equities",
-          "instrument": "Tech stocks with blockchain exposure",
-          "direction": "down",
-          "magnitude": "3 to 5%",
-          "horizon": "weeks",
-          "conviction": 4,
-          "order": 1,
-          "plain": "Tech stocks linked to blockchain may decline as AI security concerns grow.",
-          "detail": "Stocks of companies with significant blockchain operations face downside risk due to heightened security concerns."
-        },
-        {
-          "assetClass": "vol",
-          "instrument": "Tech sector volatility index",
-          "direction": "up",
-          "magnitude": "10 to 15%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Volatility in the tech sector is likely to rise as investors reassess risks.",
-          "detail": "Tech sector volatility is expected to increase as AI-related security concerns lead to portfolio adjustments."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "Broader equity markets",
-          "direction": "mixed",
-          "magnitude": "1 to 2%",
-          "horizon": "weeks",
-          "conviction": 2,
-          "order": 2,
-          "plain": "Broader equity markets may see mixed movements due to tech sector volatility.",
-          "detail": "The spillover from tech volatility could lead to mixed performance in broader equity indices."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "Investors may underestimate the potential for AI to disrupt not just cryptocurrencies but also other sectors reliant on digital security.",
-        "detail": "The market is likely underpricing the broader implications of AI advancements on digital security across various sectors."
-      },
-      "falsifiers": [
-        "AI advancements do not lead to any significant breaches in cryptocurrency security.",
-        "Tech stocks rebound strongly despite ongoing AI concerns."
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Short tech stocks with blockchain exposure",
-          "plain": "Sell tech stocks heavily involved in blockchain, as they are vulnerable to AI security threats.",
-          "instrument": "short via options or futures",
-          "risk": "Tech stocks could rebound if AI security concerns prove unfounded."
-        }
-      ],
-      "watchNext": [
-        "Announcements from major tech firms on AI security measures",
-        "Any reported breaches in cryptocurrency security due to AI"
+        "Next FOMC meeting minutes",
+        "Fed official speeches",
+        "US inflation data releases"
       ],
       "glossary": [
         {
@@ -806,7 +784,7 @@
     }
   ],
   "diagnostics": {
-    "articlesIngested": 178,
+    "articlesIngested": 169,
     "clustersConsidered": 25,
     "feeds": [
       {
@@ -815,7 +793,7 @@
         "ok": true,
         "parsed": 20,
         "fresh": 0,
-        "ms": 121,
+        "ms": 151,
         "error": null
       },
       {
@@ -824,7 +802,7 @@
         "ok": true,
         "parsed": 15,
         "fresh": 0,
-        "ms": 157,
+        "ms": 121,
         "error": null
       },
       {
@@ -832,8 +810,8 @@
         "name": "European Central Bank",
         "ok": true,
         "parsed": 15,
-        "fresh": 0,
-        "ms": 492,
+        "fresh": 1,
+        "ms": 550,
         "error": null
       },
       {
@@ -842,7 +820,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 327,
+        "ms": 690,
         "error": "HTTP 404"
       },
       {
@@ -851,7 +829,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 404,
+        "ms": 499,
         "error": "HTTP 404"
       },
       {
@@ -860,16 +838,16 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 155,
+        "ms": 234,
         "error": "HTTP 403"
       },
       {
         "id": "eia",
         "name": "US EIA",
         "ok": true,
-        "parsed": 15,
+        "parsed": 16,
         "fresh": 1,
-        "ms": 346,
+        "ms": 395,
         "error": null
       },
       {
@@ -878,7 +856,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 123,
+        "ms": 299,
         "error": null
       },
       {
@@ -887,7 +865,7 @@
         "ok": true,
         "parsed": 30,
         "fresh": 0,
-        "ms": 117,
+        "ms": 363,
         "error": null
       },
       {
@@ -896,7 +874,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 0,
-        "ms": 117,
+        "ms": 391,
         "error": null
       },
       {
@@ -904,8 +882,8 @@
         "name": "WSJ Markets",
         "ok": true,
         "parsed": 61,
-        "fresh": 42,
-        "ms": 110,
+        "fresh": 33,
+        "ms": 388,
         "error": null
       },
       {
@@ -914,7 +892,7 @@
         "ok": true,
         "parsed": 73,
         "fresh": 24,
-        "ms": 112,
+        "ms": 443,
         "error": null
       },
       {
@@ -923,7 +901,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 127,
+        "ms": 577,
         "error": "HTTP 404"
       },
       {
@@ -931,8 +909,8 @@
         "name": "CNBC",
         "ok": true,
         "parsed": 30,
-        "fresh": 29,
-        "ms": 399,
+        "fresh": 30,
+        "ms": 755,
         "error": null
       },
       {
@@ -940,26 +918,26 @@
         "name": "CNBC Economy",
         "ok": true,
         "parsed": 30,
-        "fresh": 4,
-        "ms": 303,
+        "fresh": 2,
+        "ms": 756,
         "error": null
       },
       {
         "id": "ft",
         "name": "Financial Times",
         "ok": true,
-        "parsed": 9,
-        "fresh": 9,
-        "ms": 764,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 1257,
         "error": null
       },
       {
         "id": "bbc-biz",
         "name": "BBC Business",
         "ok": true,
-        "parsed": 58,
-        "fresh": 24,
-        "ms": 273,
+        "parsed": 50,
+        "fresh": 20,
+        "ms": 679,
         "error": null
       },
       {
@@ -968,7 +946,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 153,
+        "ms": 690,
         "error": "HTTP 403"
       },
       {
@@ -976,8 +954,8 @@
         "name": "Investing.com FX",
         "ok": true,
         "parsed": 10,
-        "fresh": 5,
-        "ms": 229,
+        "fresh": 8,
+        "ms": 723,
         "error": null
       },
       {
@@ -986,7 +964,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 227,
+        "ms": 729,
         "error": null
       },
       {
@@ -995,7 +973,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 224,
+        "ms": 726,
         "error": null
       },
       {
@@ -1004,7 +982,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 4272,
+        "ms": 2063,
         "error": "HTTP 404"
       },
       {
@@ -1013,7 +991,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 229,
+        "ms": 717,
         "error": null
       }
     ],
@@ -1022,14 +1000,14 @@
         "provider": "stooq",
         "ok": false,
         "count": 0,
-        "ms": 712,
+        "ms": 583,
         "error": "Error: HTTP 404"
       },
       {
         "provider": "yahoo",
         "ok": false,
         "count": 0,
-        "ms": 117,
+        "ms": 330,
         "error": "no rows"
       },
       {
@@ -1042,11 +1020,11 @@
     ],
     "usage": {
       "calls": 6,
-      "inputTokens": 12447,
-      "outputTokens": 5788,
-      "estimatedCostUsd": 0.089
+      "inputTokens": 12423,
+      "outputTokens": 5488,
+      "estimatedCostUsd": 0.0859
     },
-    "runtimeMs": 24602
+    "runtimeMs": 24812
   },
   "scorecardSummary": {
     "total": 52,
