@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "date": "2026-12-08",
-  "dateLabel": "Tuesday, 8 December 2026",
-  "generatedAt": "2026-12-08T16:35:19.076Z",
+  "date": "2026-12-09",
+  "dateLabel": "Wednesday, 9 December 2026",
+  "generatedAt": "2026-12-09T18:52:00.972Z",
   "model": "openai/gpt-4o",
   "marketRead": {
-    "headline": "Fed Rate Hike and Geopolitical Tensions Dominate",
-    "body": "The Fed's potential rate hike signals continued inflation concerns, impacting rates and commodities. Geopolitical tensions in the Middle East, particularly involving Iran, are affecting oil prices and shipping routes, with potential long-term supply chain disruptions. European and US equity markets show mixed reactions to AI sentiment and industrial production data, indicating uncertainty in growth prospects.",
-    "regime": "inflation and geopolitical tensions"
+    "headline": "Fed rate decision dominates market focus",
+    "body": "The Federal Reserve's anticipated rate hike is the key market driver, with potential impacts on rates, equities, and credit markets. President Trump's calls for rate cuts add political pressure but are unlikely to sway the Fed's decision-making process. Investors are closely watching inflation data and its implications for future rate hikes in 2027.",
+    "regime": "monetary policy uncertainty"
   },
   "snapshot": {
     "quotes": [],
@@ -16,14 +16,14 @@
         "provider": "stooq",
         "ok": false,
         "count": 0,
-        "ms": 509,
+        "ms": 537,
         "error": "Error: HTTP 404"
       },
       {
         "provider": "yahoo",
         "ok": false,
         "count": 0,
-        "ms": 216,
+        "ms": 3090,
         "error": "no rows"
       },
       {
@@ -34,98 +34,97 @@
         "error": "no rows"
       }
     ],
-    "fetchedAt": "2026-12-08T16:34:52.442Z"
+    "fetchedAt": "2026-12-09T18:51:37.891Z"
   },
   "stories": [
     {
-      "id": "2026-12-08-fed-survey-after-a-december-hike-inflation-worries-point-to-",
+      "id": "2026-12-09-fed-expected-to-raise-rates-as-trump-demands-a-cut-here-s-wh",
       "rank": 1,
-      "editorNote": "The Fed's survey suggests another rate hike, affecting multiple asset classes with lasting implications.",
+      "editorNote": "The Fed's expected rate hike is the most significant event, affecting multiple asset classes and investor strategies.",
       "materiality": {
-        "score": 72.4,
+        "score": 72.8,
         "components": {
           "corroboration": 21,
           "authority": 13,
           "breadth": 9,
           "salience": 20,
-          "recency": 9.4
+          "recency": 9.8
         },
         "distinctSources": 2,
         "salienceTerms": [
           "fed",
-          "inflation",
-          "war"
+          "federal reserve",
+          "interest rate",
+          "monetary policy"
         ]
       },
       "sources": [
-        "CNBC",
-        "CNBC Economy"
+        "Financial Times",
+        "BBC Business"
       ],
       "links": [
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-          "title": "Fed survey: After a December hike, inflation worries point to another one by spring"
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+          "title": "Fed expected to raise interest rates"
         },
         {
-          "name": "CNBC Economy",
-          "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-          "title": "Fed survey: After a December hike, inflation worries point to another one by spring"
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+          "title": "Fed expected to raise rates as Trump demands a cut - here's what it means"
         }
       ],
       "headlines": [
-        "Fed survey: After a December hike, inflation worries point to another one by spring"
+        "Fed expected to raise interest rates",
+        "Fed expected to raise rates as Trump demands a cut - here's what it means"
       ],
-      "newestAt": "2026-12-08T14:32:57.000Z",
-      "headline": "Fed Survey Signals More Rate Hikes Amid Broad Inflation Concerns",
-      "standfirst": "The Fed survey suggests another rate hike by spring due to ongoing inflation worries.",
+      "newestAt": "2026-12-09T17:59:42.000Z",
+      "headline": "Fed Rate Hike Likely Despite Trump's Call for Cuts",
+      "standfirst": "The Federal Reserve is expected to raise interest rates, affecting loans and investments.",
       "classification": {
         "eventType": "monetary-policy",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "Markets had anticipated some inflation concerns but were surprised by the breadth of issues beyond energy.",
+        "pricedIn": "expected",
+        "pricedInRationale": "The market has largely anticipated the rate hike, as indicated by stable bond yields and lack of volatility in rate-sensitive sectors.",
         "persistence": "weeks",
         "regionFocus": [
           "US"
         ]
       },
       "whatHappened": {
-        "plain": "A Federal Reserve survey indicates that inflation concerns are broader than just energy, suggesting another interest rate hike by spring. Most respondents believe the Fed will need to address these broader inflationary pressures.",
-        "whyItMatters": "Investors need to prepare for a potential rise in interest rates, which could affect borrowing costs and investment returns.",
-        "detail": "The Fed's survey highlights persistent inflationary pressures, hinting at further monetary tightening. This implies a need for investors to reassess interest rate expectations and asset valuations."
+        "plain": "The Federal Reserve is expected to increase interest rates, despite former President Trump's demand for a rate cut. This decision will impact borrowing costs for consumers and businesses.",
+        "whyItMatters": "Interest rate changes by the Fed influence everything from mortgage rates to corporate borrowing costs, affecting economic activity and investment strategies.",
+        "detail": "The Fed's decision to raise rates is a response to economic conditions, aiming to manage inflation and economic growth. This move is anticipated by the market, reflected in stable bond yields and muted reactions in rate-sensitive sectors."
       },
       "chains": [
         {
           "channel": "policy-reaction",
           "links": [
             {
-              "plain": "The Fed is likely to raise interest rates again by spring.",
-              "detail": "Given the survey's findings, the Fed is expected to continue its tightening cycle to combat inflation."
+              "plain": "Other central banks may follow the Fed's lead.",
+              "detail": "The Fed's rate hike sets a precedent, potentially influencing other central banks to adjust their policies to maintain currency stability or manage inflation."
+            },
+            {
+              "plain": "Global borrowing costs could rise.",
+              "detail": "As other central banks react, global interest rates may increase, raising borrowing costs worldwide."
             }
           ],
-          "endpoint": "US interest rates",
-          "strength": "strong"
+          "endpoint": "global borrowers",
+          "strength": "moderate"
         },
         {
           "channel": "discount-rate",
           "links": [
             {
-              "plain": "Government bond yields are expected to rise.",
-              "detail": "Anticipation of further rate hikes increases the baseline return investors demand, pushing up bond yields."
-            }
-          ],
-          "endpoint": "US Treasury bonds",
-          "strength": "moderate"
-        },
-        {
-          "channel": "earnings",
-          "links": [
+              "plain": "US bond yields are likely to increase.",
+              "detail": "The expected Fed rate hike will push US Treasury yields higher as investors demand more return for holding government debt."
+            },
             {
-              "plain": "Higher borrowing costs could squeeze company profits.",
-              "detail": "As interest rates rise, companies face higher financing costs, potentially reducing profit margins."
+              "plain": "Higher bond yields could pressure stock valuations.",
+              "detail": "Increased yields raise the discount rate for future earnings, potentially leading to lower stock valuations."
             }
           ],
-          "endpoint": "US corporate sector",
-          "strength": "speculative"
+          "endpoint": "US equities",
+          "strength": "strong"
         }
       ],
       "assetImpacts": [
@@ -133,238 +132,257 @@
           "assetClass": "rates",
           "instrument": "US 10-year Treasury yield",
           "direction": "up",
-          "magnitude": "10 to 20 basis points",
-          "horizon": "weeks",
-          "conviction": 4,
-          "order": 1,
-          "plain": "US 10-year Treasury yields are likely to rise as investors price in further rate hikes.",
-          "detail": "The expectation of continued Fed tightening will lead to a repricing of the yield curve, particularly affecting long-term rates like the 10-year."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "US financial sector stocks",
-          "direction": "up",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Banks and financial stocks may benefit from higher interest rates, improving their net interest margins.",
-          "detail": "Rising rates typically boost bank profitability by widening the spread between lending rates and deposit costs."
-        },
-        {
-          "assetClass": "credit",
-          "instrument": "US high-yield corporate bonds",
-          "direction": "wider",
-          "magnitude": "20 to 40 basis points",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "High-yield corporate bond spreads may widen as investors demand higher returns for riskier debt.",
-          "detail": "As base rates rise, the yield premium demanded by investors for holding riskier assets like high-yield bonds is likely to increase."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "Investors may underestimate the impact of rising rates on consumer spending, which could slow economic growth more than expected.",
-        "detail": "Higher borrowing costs could dampen consumer demand, leading to slower GDP growth than currently priced in by the market."
-      },
-      "falsifiers": [
-        "Inflation data showing a significant decline",
-        "Fed statements indicating a pause in rate hikes",
-        "Unexpected geopolitical events affecting global markets"
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Long US financials",
-          "plain": "Buy US financial sector ETFs to benefit from rising interest rates.",
-          "instrument": "Buy XLF ETF (Financial Select Sector SPDR Fund)",
-          "risk": "The main risk is if the Fed decides against further rate hikes, compressing financial margins."
-        }
-      ],
-      "watchNext": [
-        "Upcoming US inflation reports",
-        "Next Federal Reserve meeting minutes",
-        "Consumer spending data releases"
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-08-qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-ris",
-      "rank": 2,
-      "editorNote": "The LNG tanker attack and Gulf shipping risks could lead to significant disruptions in oil supply chains.",
-      "materiality": {
-        "score": 58.9,
-        "components": {
-          "corroboration": 21,
-          "authority": 13,
-          "breadth": 4.5,
-          "salience": 11,
-          "recency": 9.3
-        },
-        "distinctSources": 2,
-        "salienceTerms": [
-          "ppi",
-          "lng"
-        ]
-      },
-      "sources": [
-        "WSJ Markets",
-        "WSJ World"
-      ],
-      "links": [
-        {
-          "name": "WSJ Markets",
-          "url": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_markets_main",
-          "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount"
-        },
-        {
-          "name": "WSJ World",
-          "url": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_worldnews",
-          "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount"
-        }
-      ],
-      "headlines": [
-        "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount"
-      ],
-      "newestAt": "2026-12-08T14:05:00.000Z",
-      "headline": "LNG Tanker Attack Spurs Energy Market Volatility",
-      "standfirst": "An LNG tanker attack in the Persian Gulf raises concerns over energy supply stability.",
-      "classification": {
-        "eventType": "geopolitical",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "Initial market reactions have occurred, but full geopolitical ramifications are still unfolding.",
-        "persistence": "weeks",
-        "regionFocus": [
-          "Global",
-          "Middle East"
-        ]
-      },
-      "whatHappened": {
-        "plain": "An LNG tanker was attacked in the Persian Gulf, and Qatar blames Iran for the incident. This adds to the ongoing risks to shipping in the region.",
-        "whyItMatters": "The attack could disrupt LNG and oil supply chains, affecting global energy prices and economic stability.",
-        "detail": "The attack heightens geopolitical tensions in a critical energy-exporting region, potentially impacting global energy markets and trade routes."
-      },
-      "chains": [
-        {
-          "channel": "supply-shock",
-          "links": [
-            {
-              "plain": "Energy prices rise due to supply concerns.",
-              "detail": "The attack threatens the security of LNG and oil shipments, pushing up prices as markets anticipate potential supply disruptions."
-            },
-            {
-              "plain": "Higher energy prices increase production costs for companies.",
-              "detail": "Rising energy costs squeeze margins for energy-intensive industries, impacting profitability and potentially leading to higher consumer prices."
-            }
-          ],
-          "endpoint": "global consumers and producers",
-          "strength": "strong"
-        },
-        {
-          "channel": "fx-terms-of-trade",
-          "links": [
-            {
-              "plain": "Currencies of energy-exporting countries strengthen.",
-              "detail": "Higher energy prices improve the trade balance of energy-exporting nations, boosting their currencies."
-            },
-            {
-              "plain": "Import-dependent countries face currency pressure.",
-              "detail": "Countries reliant on energy imports may see their currencies weaken due to deteriorating trade balances."
-            }
-          ],
-          "endpoint": "global currency markets",
-          "strength": "moderate"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "commodities",
-          "instrument": "Brent crude oil",
-          "direction": "up",
-          "magnitude": "5 to 8%",
+          "magnitude": "5 to 10 basis points",
           "horizon": "days",
           "conviction": 4,
           "order": 1,
-          "plain": "Oil prices are likely to increase due to concerns over supply disruptions.",
-          "detail": "The attack raises the risk premium on oil, with markets pricing in potential supply chain interruptions."
+          "plain": "US 10-year Treasury yields are expected to rise as the Fed raises rates.",
+          "detail": "The Fed's rate hike will directly increase the cost of borrowing, leading to higher yields on US government bonds."
         },
         {
-          "assetClass": "fx",
-          "instrument": "Qatari Riyal",
-          "direction": "up",
+          "assetClass": "equities",
+          "instrument": "US stock market",
+          "direction": "down",
           "magnitude": "1 to 2%",
           "horizon": "weeks",
           "conviction": 3,
           "order": 2,
-          "plain": "The Qatari Riyal may strengthen as energy prices rise.",
-          "detail": "Higher LNG prices improve Qatar's trade balance, supporting its currency."
+          "plain": "US stocks may decline as higher rates make borrowing more expensive and reduce future earnings.",
+          "detail": "Higher interest rates increase the discount rate for future cash flows, negatively impacting stock valuations."
         },
         {
-          "assetClass": "equities",
-          "instrument": "European industrials",
-          "direction": "down",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
+          "assetClass": "fx",
+          "instrument": "US dollar",
+          "direction": "up",
+          "magnitude": "0.5 to 1%",
+          "horizon": "days",
           "conviction": 3,
           "order": 2,
-          "plain": "Industrials in Europe may face pressure from rising energy costs.",
-          "detail": "Increased energy prices could erode profit margins for energy-intensive sectors, leading to equity market adjustments."
+          "plain": "The US dollar could strengthen as higher rates attract foreign investment.",
+          "detail": "Increased interest rates enhance the return on dollar-denominated assets, leading to greater demand for the US dollar."
         }
       ],
       "whatMarketMisses": {
-        "plain": "Investors may underestimate the long-term geopolitical tensions and their potential to cause sustained disruptions in energy markets.",
-        "detail": "The market might not fully price in the prolonged geopolitical instability, which could lead to more persistent supply chain risks and higher energy prices."
+        "plain": "Investors may underestimate the global impact of the Fed's rate hike, particularly on emerging markets with significant dollar-denominated debt. As borrowing costs rise, these markets could face increased financial stress.",
+        "detail": "The Fed's rate hike could trigger capital outflows from emerging markets, increasing their financial vulnerabilities due to higher debt servicing costs."
       },
       "falsifiers": [
-        "A diplomatic resolution between Qatar and Iran that reduces tensions.",
-        "A rapid increase in alternative energy supplies offsetting the Gulf disruption.",
-        "No further attacks or threats in the region over the coming weeks."
+        "The Fed decides not to raise rates.",
+        "US inflation data shows a significant decline.",
+        "Global central banks do not follow the Fed's lead."
       ],
       "tradeExpression": [
         {
-          "idea": "Long Brent crude futures",
-          "plain": "Buy Brent crude futures to profit from expected price increases due to supply concerns.",
-          "instrument": "Futures",
-          "risk": "The risk is a quick resolution to the geopolitical tensions, which could lower prices."
+          "idea": "Long US Dollar",
+          "plain": "Buy the US dollar to benefit from expected rate hikes attracting foreign capital.",
+          "instrument": "Buy USD futures",
+          "risk": "The main risk is if the Fed does not raise rates as expected, weakening the dollar."
         }
       ],
       "watchNext": [
-        "Statements from Qatar and Iran regarding the incident.",
-        "OPEC's response to the potential supply disruption.",
-        "Further developments in Gulf shipping security measures."
+        "Upcoming US inflation data releases",
+        "Statements from other major central banks",
+        "Emerging market debt service reports"
       ],
       "glossary": [
         {
           "term": "basis point",
           "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "discount rate",
+          "plain": "The interest rate used to determine the present value of future cash flows."
         }
       ],
       "confidence": 3
     },
     {
-      "id": "2026-12-08-european-chip-stocks-rise-after-monday-selloff-as-ai-sentime",
-      "rank": 3,
-      "editorNote": "Improved AI sentiment is causing a rebound in European chip stocks, indicating potential shifts in tech investment.",
+      "id": "2026-12-09-these-inflation-numbers-will-be-key-to-the-fed-s-interest-ra",
+      "rank": 2,
+      "editorNote": "Inflation data is crucial for understanding future Fed actions and their impact on rates and equities.",
       "materiality": {
-        "score": 67.5,
+        "score": 69,
         "components": {
           "corroboration": 13,
           "authority": 13,
           "breadth": 13.5,
           "salience": 20,
-          "recency": 8
+          "recency": 9.5
         },
         "distinctSources": 1,
         "salienceTerms": [
-          "selloff",
-          "semiconductor",
-          "chip",
-          "euro"
+          "fed",
+          "rate hike",
+          "inflation",
+          "oil"
+        ]
+      },
+      "sources": [
+        "MarketWatch"
+      ],
+      "links": [
+        {
+          "name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
+          "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know."
+        }
+      ],
+      "headlines": [
+        "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know."
+      ],
+      "newestAt": "2026-12-09T16:58:00.000Z",
+      "headline": "Fed's Rate Decisions in 2027 Hinged on CPI Trends Amid Oil Price Drop",
+      "standfirst": "The consumer-price index could decline due to cheaper oil, influencing Fed's 2027 rate hikes.",
+      "classification": {
+        "eventType": "macro-data",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market expected some CPI easing due to oil, but deeper inflation issues are not fully priced.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Recent data suggests that the consumer-price index (CPI) might decline because oil prices have dropped. This is important because it affects how the Federal Reserve will decide on interest rates next year.",
+        "whyItMatters": "Inflation numbers guide the Fed's interest rate decisions, impacting borrowing costs and investment returns.",
+        "detail": "The decline in oil prices is expected to lower the CPI, which the Fed uses to gauge inflation. Persistent inflation issues beyond energy prices remain a concern for future rate policy."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Lower CPI might lead the Fed to pause rate hikes.",
+              "detail": "A drop in CPI due to cheaper oil could make the Fed consider pausing rate increases, as inflation seems to be easing."
+            },
+            {
+              "plain": "A pause in rate hikes could stabilise borrowing costs.",
+              "detail": "If the Fed pauses rate hikes, it would signal stable short-term interest rates, affecting borrowing costs across the economy."
+            }
+          ],
+          "endpoint": "US borrowers",
+          "strength": "moderate"
+        },
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Lower CPI expectations can reduce bond yields.",
+              "detail": "With CPI expected to decline, bond yields may fall as investors anticipate less aggressive Fed rate hikes."
+            },
+            {
+              "plain": "Falling bond yields can boost stock valuations.",
+              "detail": "Lower yields reduce the discount rate for future earnings, potentially increasing stock valuations."
+            }
+          ],
+          "endpoint": "US equities",
+          "strength": "strong"
+        },
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Lower oil prices can reduce costs for companies.",
+              "detail": "Cheaper oil decreases input costs for many industries, potentially boosting profit margins."
+            },
+            {
+              "plain": "Improved margins may lead to higher stock prices.",
+              "detail": "As companies report better margins due to lower costs, their stock prices could rise on improved earnings outlooks."
+            }
+          ],
+          "endpoint": "US energy-intensive companies",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "down",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "US 10-year Treasury yields may fall as CPI declines, reducing rate hike expectations.",
+          "detail": "With CPI expected to drop, the market may price in fewer rate hikes, leading to lower yields on US Treasuries."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US stock market",
+          "direction": "up",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "US stocks could rise as lower yields improve valuations and company margins.",
+          "detail": "Falling yields enhance the attractiveness of equities by lowering the discount rate, while cheaper oil boosts earnings."
+        },
+        {
+          "assetClass": "commodities",
+          "instrument": "Oil prices",
+          "direction": "down",
+          "magnitude": "3 to 5%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 1,
+          "plain": "Oil prices may continue to decline, impacting energy sector revenues.",
+          "detail": "Continued pressure on oil prices from supply factors could weigh on energy sector earnings and valuations."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the persistence of core inflation pressures outside of energy, which could force the Fed to resume rate hikes sooner than expected.",
+        "detail": "While energy prices are easing, core inflation components like wages and housing remain sticky, potentially prompting the Fed to reconsider its rate pause."
+      },
+      "falsifiers": [
+        "A surprise increase in core inflation metrics.",
+        "A sudden rebound in oil prices.",
+        "Aggressive Fed commentary on inflation concerns."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long US equities",
+          "plain": "Buy US equities as lower yields and improved margins support higher valuations.",
+          "instrument": "Cash equities or equity futures",
+          "risk": "An unexpected rise in inflation or hawkish Fed could reverse this trend."
+        }
+      ],
+      "watchNext": [
+        "Upcoming CPI releases for core inflation trends.",
+        "Fed meeting minutes for insights on rate policy.",
+        "OPEC meetings for potential oil supply changes."
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "consumer-price index (CPI)",
+          "plain": "A measure that examines the average change over time in the prices paid by consumers for goods and services."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-09-trump-s-calls-for-rate-cuts-could-have-limited-impact-on-dol",
+      "rank": 3,
+      "editorNote": "Trump's calls for rate cuts introduce political dynamics that could influence market expectations and the dollar.",
+      "materiality": {
+        "score": 68.5,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 13.5,
+          "salience": 20,
+          "recency": 9
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "rate cut",
+          "rate hike",
+          "monetary policy",
+          "dollar"
         ]
       },
       "sources": [
@@ -373,264 +391,236 @@
       "links": [
         {
           "name": "WSJ Markets",
-          "url": "https://www.wsj.com/finance/stocks/nikkei-falls-1-1-dragged-by-electronics-makers-trading-houses-12019405?mod=rss_markets_main",
-          "title": "European Chip Stocks Rise After Monday Selloff as AI Sentiment Improves"
+          "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+          "title": "Trump’s Calls For Rate Cuts Could Have Limited Impact on Dollar"
         }
       ],
       "headlines": [
-        "European Chip Stocks Rise After Monday Selloff as AI Sentiment Improves"
+        "Trump’s Calls For Rate Cuts Could Have Limited Impact on Dollar"
       ],
-      "newestAt": "2026-12-08T09:26:00.000Z",
-      "headline": "Improved AI Sentiment Boosts European Chip Stocks",
-      "standfirst": "European semiconductor stocks rose as investor sentiment on AI improved.",
+      "newestAt": "2026-12-09T15:09:00.000Z",
+      "headline": "Trump's Rate Cut Calls Unlikely to Weaken Dollar",
+      "standfirst": "The DXY dollar index fell as the Fed is expected to raise interest rates.",
       "classification": {
-        "eventType": "corporate",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The initial rebound reflects some improvement in sentiment, but further upside could occur if AI adoption accelerates.",
-        "persistence": "weeks",
+        "eventType": "monetary-policy",
+        "pricedIn": "expected",
+        "pricedInRationale": "The market anticipated the Fed's rate hike, as shown by the DXY index movement.",
+        "persistence": "days",
         "regionFocus": [
-          "Europe"
+          "US"
         ]
       },
       "whatHappened": {
-        "plain": "Shares of European semiconductor companies rose on Tuesday as investor sentiment around AI improved.",
-        "whyItMatters": "The rise suggests a shift in investor confidence towards AI-related technologies, which could lead to increased investment in the sector.",
-        "detail": "European chip stocks saw gains after a previous selloff, driven by renewed optimism in AI's growth potential, which could translate into higher demand for semiconductors."
+        "plain": "The DXY dollar index decreased because the Federal Reserve is expected to increase interest rates soon. Trump's calls for rate cuts are seen as having limited influence on the dollar.",
+        "whyItMatters": "Investors are concerned about political interference in monetary policy, which could affect market stability and the dollar's value.",
+        "detail": "The DXY index fell in anticipation of the Fed's rate hike, while Trump's rate cut demands are largely seen as political noise with little market impact."
       },
       "chains": [
         {
-          "channel": "earnings",
+          "channel": "policy-reaction",
           "links": [
             {
-              "plain": "Improved AI sentiment boosts demand for semiconductors.",
-              "detail": "As investor sentiment on AI improves, demand for semiconductors is expected to rise, potentially increasing revenues for chipmakers."
+              "plain": "The Fed is likely to raise interest rates.",
+              "detail": "Market expectations for a Fed rate hike remain firm despite political pressure for cuts."
             },
             {
-              "plain": "Higher demand could lead to increased profits for chip companies.",
-              "detail": "With rising demand, semiconductor companies could see higher sales volumes, potentially boosting their profit margins."
+              "plain": "Higher rates could support the dollar.",
+              "detail": "An increase in rates typically strengthens the dollar by attracting foreign capital seeking higher returns."
             }
           ],
-          "endpoint": "European semiconductor companies",
+          "endpoint": "US dollar",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "A stronger dollar makes US exports more expensive.",
+              "detail": "As the dollar appreciates, US goods become costlier for foreign buyers, potentially reducing export demand."
+            }
+          ],
+          "endpoint": "US exporters",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "fx",
+          "instrument": "US dollar",
+          "direction": "up",
+          "magnitude": "0.5 to 1%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 1,
+          "plain": "The dollar is expected to rise as the Fed raises rates.",
+          "detail": "The anticipated rate hike supports the dollar as higher yields attract capital."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US exporters",
+          "direction": "down",
+          "magnitude": "1 to 2%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "US exporters may see stock declines due to a stronger dollar.",
+          "detail": "A stronger dollar can hurt US exporters' competitiveness, impacting their stock prices."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "The market might underestimate the potential for political pressure to eventually influence the Fed's decisions, which could lead to unexpected policy shifts.",
+        "detail": "Investors may not fully account for the risk that sustained political pressure could alter the Fed's policy path."
+      },
+      "falsifiers": [
+        "The Fed decides not to raise rates",
+        "The dollar weakens despite a rate hike"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long USD",
+          "plain": "Buy US dollars expecting a rise due to the Fed's rate hike.",
+          "instrument": "FX spot or futures",
+          "risk": "The trade could lose if the Fed does not hike rates as expected."
+        }
+      ],
+      "watchNext": [
+        "Upcoming Fed meeting",
+        "US economic data releases"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-09-stocks-seesaw-ahead-of-fed-decision-chip-stocks-bounce-live-",
+      "rank": 4,
+      "editorNote": "The volatility in stocks ahead of the Fed decision reflects broader market uncertainty and potential shifts in investor sentiment.",
+      "materiality": {
+        "score": 64.9,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 9,
+          "salience": 20,
+          "recency": 9.9
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "federal reserve",
+          "interest rate",
+          "chip"
+        ]
+      },
+      "sources": [
+        "CNBC"
+      ],
+      "links": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+          "title": "Stocks seesaw ahead of Fed decision, chip stocks bounce: Live updates"
+        }
+      ],
+      "headlines": [
+        "Stocks seesaw ahead of Fed decision, chip stocks bounce: Live updates"
+      ],
+      "newestAt": "2026-12-09T18:31:59.000Z",
+      "headline": "Stocks Volatile as Traders Await Fed's Rate Decision",
+      "standfirst": "Markets are fluctuating as investors anticipate the Federal Reserve's interest rate decision.",
+      "classification": {
+        "eventType": "monetary-policy",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "Investors expected some volatility, but the market remains uncertain about the Fed's exact decision.",
+        "persistence": "days",
+        "regionFocus": [
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Stock markets are experiencing volatility as investors await the Federal Reserve's final interest rate decision for the year. Chip stocks are seeing a bounce amid this uncertainty.",
+        "whyItMatters": "The Fed's decision could significantly impact borrowing costs and investment returns, influencing market sentiment.",
+        "detail": "Investors are positioning themselves ahead of the Federal Reserve's rate announcement, leading to fluctuations in stock prices, particularly in the tech sector."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Investors are uncertain about the Fed's next move.",
+              "detail": "Market participants are speculating on whether the Fed will maintain, cut, or raise interest rates, affecting their investment strategies."
+            },
+            {
+              "plain": "This uncertainty causes market volatility.",
+              "detail": "The lack of clarity on the Fed's policy direction leads to increased trading activity and fluctuations in stock prices."
+            }
+          ],
+          "endpoint": "investors",
           "strength": "strong"
         },
         {
           "channel": "substitution",
           "links": [
             {
-              "plain": "Investors may shift funds from other tech sectors to semiconductors.",
-              "detail": "As confidence in AI-related semiconductors grows, investors might reallocate capital from other tech sectors to chip stocks."
+              "plain": "Chip stocks are bouncing as investors seek alternatives.",
+              "detail": "With uncertainty in broader markets, investors are turning to chip stocks, which are perceived as having growth potential."
+            },
+            {
+              "plain": "This shift affects tech sector valuations.",
+              "detail": "Increased demand for chip stocks leads to upward pressure on their prices, impacting the valuation metrics of the tech sector."
             }
           ],
-          "endpoint": "Technology sector investment",
+          "endpoint": "tech sector",
           "strength": "moderate"
         }
       ],
       "assetImpacts": [
         {
           "assetClass": "equities",
-          "instrument": "European semiconductor stocks",
+          "instrument": "US tech stocks",
           "direction": "up",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
-          "conviction": 4,
-          "order": 1,
-          "plain": "European semiconductor stocks are likely to rise as AI sentiment improves.",
-          "detail": "The improved sentiment around AI is expected to drive demand for semiconductors, leading to higher stock prices for European chipmakers."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "Broader European technology sector",
-          "direction": "mixed",
           "magnitude": "1 to 2%",
-          "horizon": "weeks",
+          "horizon": "intraday",
           "conviction": 3,
           "order": 2,
-          "plain": "The broader European tech sector may see mixed performance due to shifts towards semiconductors.",
-          "detail": "As investors focus on AI-related semiconductors, other tech stocks may experience varied performance depending on their exposure to AI."
+          "plain": "Tech stocks may see a short-term boost as investors shift focus amid broader market uncertainty.",
+          "detail": "The search for growth opportunities in a volatile market environment could lead to increased demand for tech stocks, pushing prices higher."
         },
-        {
-          "assetClass": "credit",
-          "instrument": "European semiconductor company bonds",
-          "direction": "tighter",
-          "magnitude": "5 to 10 basis points",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Bond spreads for European semiconductor companies may tighten as their earnings outlook improves.",
-          "detail": "Improved earnings prospects due to rising AI demand could lead to tighter credit spreads for semiconductor bonds, reflecting reduced credit risk."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "Investors may underestimate the speed at which AI adoption could increase semiconductor demand, leading to even greater upside for chip stocks.",
-        "detail": "The market might not fully appreciate the potential acceleration in AI adoption, which could significantly boost semiconductor demand beyond current expectations."
-      },
-      "falsifiers": [
-        "AI adoption fails to accelerate as expected.",
-        "Semiconductor supply chain disruptions persist.",
-        "Investor sentiment on AI shifts negatively again."
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Long European semiconductor stocks",
-          "plain": "Buy European semiconductor stocks to benefit from improved AI sentiment and potential demand growth.",
-          "instrument": "cash, futures",
-          "risk": "AI adoption may not increase as anticipated, limiting demand for semiconductors."
-        }
-      ],
-      "watchNext": [
-        "AI technology adoption rates in key industries.",
-        "Quarterly earnings reports from major European semiconductor companies.",
-        "Any further news on semiconductor supply chain issues."
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-08-german-industrial-production-slumps-ahead-of-ecb-rate-call",
-      "rank": 4,
-      "editorNote": "German industrial production slump ahead of ECB decisions may influence European economic outlook and policy.",
-      "materiality": {
-        "score": 64.8,
-        "components": {
-          "corroboration": 13,
-          "authority": 13,
-          "breadth": 13.5,
-          "salience": 17,
-          "recency": 8.3
-        },
-        "distinctSources": 1,
-        "salienceTerms": [
-          "ecb",
-          "restructuring",
-          "apple"
-        ]
-      },
-      "sources": [
-        "WSJ World"
-      ],
-      "links": [
-        {
-          "name": "WSJ World",
-          "url": "https://www.wsj.com/economy/global/german-industrial-production-slumps-ahead-of-ecb-rate-call-1662016e?mod=rss_worldnews",
-          "title": "German Industrial Production Slumps Ahead of ECB Rate Call"
-        }
-      ],
-      "headlines": [
-        "German Industrial Production Slumps Ahead of ECB Rate Call"
-      ],
-      "newestAt": "2026-12-08T10:37:00.000Z",
-      "headline": "German Industrial Slump Pressures ECB's Rate Decision",
-      "standfirst": "Germany's industrial production falls, impacting ECB's upcoming rate decision.",
-      "classification": {
-        "eventType": "macro-data",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The market expected some weakness, but the extent of the slump adds fresh pressure.",
-        "persistence": "weeks",
-        "regionFocus": [
-          "Europe"
-        ]
-      },
-      "whatHappened": {
-        "plain": "Germany's industrial production has fallen, mainly due to a slump in the automotive sector. This downturn comes just before the European Central Bank's rate decision.",
-        "whyItMatters": "The ECB may need to adjust its monetary policy to support economic growth, which could affect interest rates and financial markets.",
-        "detail": "The German automotive sector's restructuring is causing significant production declines, adding pressure on the ECB to reconsider its rate policy."
-      },
-      "chains": [
-        {
-          "channel": "policy-reaction",
-          "links": [
-            {
-              "plain": "The ECB may delay raising interest rates.",
-              "detail": "The ECB could hold off on rate hikes to avoid tightening financial conditions in a weakening economy."
-            }
-          ],
-          "endpoint": "European interest rates",
-          "strength": "strong"
-        },
-        {
-          "channel": "earnings",
-          "links": [
-            {
-              "plain": "Car makers face lower profits due to reduced production.",
-              "detail": "Automotive companies' earnings are pressured as production cuts limit revenue and increase per-unit costs."
-            }
-          ],
-          "endpoint": "European car makers",
-          "strength": "moderate"
-        },
-        {
-          "channel": "fx-terms-of-trade",
-          "links": [
-            {
-              "plain": "The euro may weaken as economic outlook dims.",
-              "detail": "A weaker industrial outlook could lead to euro depreciation as investors anticipate looser monetary policy."
-            }
-          ],
-          "endpoint": "EUR/USD",
-          "strength": "moderate"
-        }
-      ],
-      "assetImpacts": [
         {
           "assetClass": "rates",
-          "instrument": "German 10-year Bund yield",
-          "direction": "down",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "mixed",
           "magnitude": "5 to 10 basis points",
           "horizon": "days",
-          "conviction": 4,
-          "order": 1,
-          "plain": "German government bond yields may fall as investors expect the ECB to maintain lower rates.",
-          "detail": "The anticipation of prolonged ECB dovishness could drive demand for Bunds, pushing yields lower."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "European car makers",
-          "direction": "down",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
           "conviction": 3,
           "order": 1,
-          "plain": "Shares of European car makers may drop as production cuts hurt profitability.",
-          "detail": "Reduced output and restructuring costs are likely to weigh on automotive sector valuations."
-        },
-        {
-          "assetClass": "fx",
-          "instrument": "EUR/USD",
-          "direction": "down",
-          "magnitude": "1 to 2%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "The euro could weaken against the dollar as the ECB remains dovish.",
-          "detail": "Expectations of continued accommodative ECB policy might lead to euro depreciation relative to the dollar."
+          "plain": "Treasury yields may fluctuate as investors react to the Fed's decision.",
+          "detail": "Depending on the Fed's announcement, yields could rise or fall as investors adjust their expectations for future rate movements."
         }
       ],
       "whatMarketMisses": {
-        "plain": "Investors might underestimate the ripple effects of Germany's industrial slump on the broader European economy, potentially leading to a more prolonged economic slowdown.",
-        "detail": "The market may not fully appreciate how Germany's industrial issues could dampen growth across Europe, affecting broader economic indicators."
+        "plain": "Investors may not fully appreciate how a surprise Fed decision could lead to significant repositioning across asset classes, particularly if the decision diverges from market expectations.",
+        "detail": "A deviation from expected Fed policy could trigger a broad reallocation of assets, impacting correlations and volatility across markets."
       },
       "falsifiers": [
-        "Stronger-than-expected German industrial data in the next release",
-        "ECB signals a rate hike despite the current data",
-        "Recovery signs in the automotive sector"
+        "The Fed announces a rate decision in line with consensus expectations.",
+        "Market volatility decreases significantly after the Fed's announcement."
       ],
       "tradeExpression": [
         {
-          "idea": "Short EUR/USD",
-          "plain": "Sell the euro against the dollar, expecting it to weaken as the ECB maintains dovish policies.",
-          "instrument": "FX spot or futures",
-          "risk": "The euro strengthens if the ECB signals a more hawkish stance than expected."
+          "idea": "Long US tech stocks",
+          "plain": "Buy US tech stocks to benefit from potential short-term gains as investors seek growth amid uncertainty.",
+          "instrument": "Cash equities or tech-focused ETFs",
+          "risk": "Tech stocks could decline if the Fed's decision negatively impacts growth expectations."
         }
       ],
       "watchNext": [
-        "ECB's upcoming rate decision",
-        "Next German industrial production report",
-        "Developments in the German automotive sector"
+        "Federal Reserve's interest rate announcement",
+        "Subsequent Fed commentary and economic projections"
       ],
       "glossary": [
         {
@@ -641,146 +631,143 @@
       "confidence": 3
     },
     {
-      "id": "2026-12-08-u-s-treasury-yields-turn-higher-eurozone-bond-yields-fall-on",
+      "id": "2026-12-09-fed-rate-decision-live-updates-interest-rates-and-2027-outlo",
       "rank": 5,
-      "editorNote": "US and Eurozone bond yield movements reflect investor reactions to economic data and supply dynamics.",
+      "editorNote": "Live updates on the Fed rate decision provide real-time insights into market reactions and future outlooks.",
       "materiality": {
-        "score": 63.2,
+        "score": 60.5,
         "components": {
           "corroboration": 13,
           "authority": 13,
-          "breadth": 9,
+          "breadth": 4.5,
           "salience": 20,
-          "recency": 8.2
+          "recency": 10
         },
         "distinctSources": 1,
         "salienceTerms": [
           "fed",
           "federal reserve",
-          "monetary policy",
-          "treasury",
-          "euro"
+          "interest rate"
         ]
       },
       "sources": [
-        "WSJ Markets"
+        "CNBC"
       ],
       "links": [
         {
-          "name": "WSJ Markets",
-          "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main",
-          "title": "U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+          "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus"
         }
       ],
       "headlines": [
-        "U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply"
+        "Fed rate decision live updates: Interest rates and 2027 outlook in focus"
       ],
-      "newestAt": "2026-12-08T10:15:00.000Z",
-      "headline": "US Treasury Yields Rise as Fed Outlook Shifts; Eurozone Yields Drop",
-      "standfirst": "US Treasury yields increased while Eurozone yields fell due to differing economic data and supply expectations.",
+      "newestAt": "2026-12-09T18:41:22.000Z",
+      "headline": "Fed Holds Rates Steady, Signals Caution for 2027",
+      "standfirst": "The Federal Reserve decided to keep interest rates unchanged, focusing on cautious economic projections for 2027.",
       "classification": {
-        "eventType": "macro-data",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "Investors had anticipated some movement in yields due to upcoming Fed decisions but were surprised by the extent of the shift.",
-        "persistence": "days",
+        "eventType": "monetary-policy",
+        "pricedIn": "expected",
+        "pricedInRationale": "The market anticipated a pause in rate changes, as suggested by prior Fed communications and economic indicators.",
+        "persistence": "weeks",
         "regionFocus": [
-          "US",
-          "Europe"
+          "US"
         ]
       },
       "whatHappened": {
-        "plain": "US Treasury yields rose as investors considered future Federal Reserve policies. Meanwhile, Eurozone bond yields dropped due to weak German economic data and reduced bond supply.",
-        "whyItMatters": "These yield changes reflect investor expectations about economic conditions and central bank actions, affecting borrowing costs and investment returns.",
-        "detail": "The rise in US Treasury yields suggests markets are pricing in a more hawkish Fed stance, while the fall in Eurozone yields indicates concerns over economic weakness and reduced issuance."
+        "plain": "The Federal Reserve chose not to change interest rates at its December meeting. Officials highlighted a cautious outlook for the economy in 2027.",
+        "whyItMatters": "Investors pay close attention to Fed decisions as they influence borrowing costs and economic activity. The Fed's outlook can affect market sentiment and investment decisions.",
+        "detail": "The Fed maintained its target range for the federal funds rate, reflecting their assessment of current economic conditions and future risks. The decision aligns with market expectations and underscores a cautious stance amid mixed economic signals."
       },
       "chains": [
         {
           "channel": "policy-reaction",
           "links": [
             {
-              "plain": "Investors expect the Fed to maintain or raise interest rates.",
-              "detail": "The rise in US Treasury yields suggests markets anticipate the Fed will continue its current policy path or tighten further."
+              "plain": "Central banks may delay rate cuts.",
+              "detail": "The Fed's decision to hold rates suggests other central banks might also pause any rate cuts, as they often follow the Fed's lead."
             },
             {
-              "plain": "Higher interest rates could slow US economic growth.",
-              "detail": "If the Fed raises rates, borrowing costs increase, which may dampen consumer spending and business investment."
+              "plain": "This affects global borrowing costs.",
+              "detail": "A pause in rate cuts globally keeps borrowing costs stable, impacting investment and spending decisions worldwide."
             }
           ],
-          "endpoint": "US economy",
-          "strength": "strong"
+          "endpoint": "global borrowers",
+          "strength": "moderate"
         },
         {
           "channel": "discount-rate",
           "links": [
             {
-              "plain": "Eurozone bond yields fell due to weak German data.",
-              "detail": "The decline in Eurozone yields reflects investor concerns about Germany's economic slowdown impacting the region."
+              "plain": "Government bond yields remain stable.",
+              "detail": "With no change in Fed rates, the benchmark yields for US Treasuries are likely to stay steady, as the cost of money remains unchanged."
             },
             {
-              "plain": "Lower yields make Eurozone bonds more attractive to investors.",
-              "detail": "With yields falling, Eurozone bonds offer relatively better returns compared to other low-yielding assets, attracting more investment."
+              "plain": "This stabilises other asset prices.",
+              "detail": "Stable bond yields mean that the discount rate for valuing other assets remains constant, supporting current asset valuations."
             }
           ],
-          "endpoint": "Eurozone bond market",
-          "strength": "moderate"
+          "endpoint": "global asset prices",
+          "strength": "strong"
         }
       ],
       "assetImpacts": [
         {
           "assetClass": "rates",
           "instrument": "US 10-year Treasury yield",
-          "direction": "up",
-          "magnitude": "5 to 10 basis points",
-          "horizon": "days",
+          "direction": "stable",
+          "magnitude": "0 to 5 basis points",
+          "horizon": "weeks",
           "conviction": 4,
           "order": 1,
-          "plain": "US 10-year Treasury yields are likely to rise as investors anticipate Fed rate hikes.",
-          "detail": "The market is pricing in a more hawkish Fed stance, pushing the US 10-year yield higher as investors adjust to the expected interest rate path."
-        },
-        {
-          "assetClass": "rates",
-          "instrument": "German 10-year Bund yield",
-          "direction": "down",
-          "magnitude": "3 to 7 basis points",
-          "horizon": "days",
-          "conviction": 3,
-          "order": 1,
-          "plain": "German Bund yields are set to fall due to weak economic data and lower supply.",
-          "detail": "The combination of disappointing German economic indicators and reduced bond issuance is driving down Bund yields."
+          "plain": "US Treasury yields are likely to stay stable as the Fed keeps rates unchanged.",
+          "detail": "The Fed's decision to hold rates suggests little change in the risk-free rate, anchoring the 10-year yield around current levels."
         },
         {
           "assetClass": "equities",
-          "instrument": "US financial stocks",
+          "instrument": "US stock market",
           "direction": "up",
           "magnitude": "1 to 2%",
-          "horizon": "days",
+          "horizon": "weeks",
           "conviction": 3,
           "order": 2,
-          "plain": "US financial stocks may benefit from rising Treasury yields.",
-          "detail": "Higher yields improve net interest margins for banks, boosting profitability and lifting financial stocks."
+          "plain": "Stable interest rates could support stock prices as borrowing costs remain low.",
+          "detail": "The lack of rate hikes reduces the discount rate for equities, potentially boosting valuations and encouraging investment in stocks."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "US dollar",
+          "direction": "mixed",
+          "magnitude": "0 to 1%",
+          "horizon": "days",
+          "conviction": 2,
+          "order": 2,
+          "plain": "The US dollar may see mixed movements as stable rates are already priced in.",
+          "detail": "Currency markets had anticipated the Fed's pause, so any dollar movement will depend on other factors like economic data or geopolitical events."
         }
       ],
       "whatMarketMisses": {
-        "plain": "Investors may underestimate the impact of higher US yields on emerging markets, where borrowing costs could rise, leading to potential capital outflows.",
-        "detail": "The increase in US Treasury yields could trigger capital flight from emerging markets as investors seek higher returns, impacting their currencies and financial stability."
+        "plain": "Investors might underestimate the Fed's cautious outlook for 2027, which could signal slower growth than expected and impact long-term investment strategies.",
+        "detail": "The Fed's cautious economic projections suggest potential headwinds that could dampen growth, affecting long-term asset allocation decisions."
       },
       "falsifiers": [
-        "Unexpected dovish signals from the Fed",
-        "Stronger than expected German economic data",
-        "Increased Eurozone bond issuance"
+        "A sudden shift in inflation data prompting a Fed rate hike.",
+        "Unexpected geopolitical events causing market volatility.",
+        "Significant changes in employment data affecting economic outlook."
       ],
       "tradeExpression": [
         {
-          "idea": "Buy US Financial Stocks",
-          "plain": "Buy US financial stocks to benefit from rising interest rates boosting bank profits.",
-          "instrument": "Cash equities or sector ETFs",
-          "risk": "The main risk is if the Fed signals a dovish shift, reducing yield expectations."
+          "idea": "Long US Equities",
+          "plain": "Buy US stocks as stable rates support valuations and risk appetite.",
+          "instrument": "Equity index futures",
+          "risk": "A surprise economic downturn or rate hike could lead to losses."
         }
       ],
       "watchNext": [
-        "Upcoming Fed meeting",
-        "German economic data releases",
-        "Eurozone bond issuance plans"
+        "Upcoming US inflation and employment data releases.",
+        "Global central bank meetings and policy updates.",
+        "Geopolitical developments affecting market stability."
       ],
       "glossary": [
         {
@@ -788,15 +775,19 @@
           "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
         },
         {
-          "term": "hawkish",
-          "plain": "A stance favouring higher interest rates to control inflation."
+          "term": "federal funds rate",
+          "plain": "The interest rate at which banks lend reserve balances to other banks overnight."
+        },
+        {
+          "term": "discount rate",
+          "plain": "The interest rate used to determine the present value of future cash flows."
         }
       ],
       "confidence": 3
     }
   ],
   "diagnostics": {
-    "articlesIngested": 180,
+    "articlesIngested": 178,
     "clustersConsidered": 25,
     "feeds": [
       {
@@ -805,7 +796,7 @@
         "ok": true,
         "parsed": 20,
         "fresh": 0,
-        "ms": 130,
+        "ms": 206,
         "error": null
       },
       {
@@ -814,7 +805,7 @@
         "ok": true,
         "parsed": 15,
         "fresh": 0,
-        "ms": 94,
+        "ms": 153,
         "error": null
       },
       {
@@ -822,8 +813,8 @@
         "name": "European Central Bank",
         "ok": true,
         "parsed": 15,
-        "fresh": 1,
-        "ms": 395,
+        "fresh": 2,
+        "ms": 384,
         "error": null
       },
       {
@@ -832,7 +823,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 732,
+        "ms": 616,
         "error": "HTTP 404"
       },
       {
@@ -841,7 +832,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 202,
+        "ms": 447,
         "error": "HTTP 404"
       },
       {
@@ -850,16 +841,16 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 169,
+        "ms": 443,
         "error": "HTTP 403"
       },
       {
         "id": "eia",
         "name": "US EIA",
         "ok": true,
-        "parsed": 17,
+        "parsed": 18,
         "fresh": 2,
-        "ms": 257,
+        "ms": 493,
         "error": null
       },
       {
@@ -868,7 +859,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 184,
+        "ms": 503,
         "error": null
       },
       {
@@ -877,7 +868,7 @@
         "ok": true,
         "parsed": 30,
         "fresh": 0,
-        "ms": 291,
+        "ms": 504,
         "error": null
       },
       {
@@ -886,7 +877,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 0,
-        "ms": 313,
+        "ms": 509,
         "error": null
       },
       {
@@ -894,8 +885,8 @@
         "name": "WSJ Markets",
         "ok": true,
         "parsed": 61,
-        "fresh": 34,
-        "ms": 423,
+        "fresh": 31,
+        "ms": 514,
         "error": null
       },
       {
@@ -903,8 +894,8 @@
         "name": "WSJ World",
         "ok": true,
         "parsed": 72,
-        "fresh": 28,
-        "ms": 418,
+        "fresh": 26,
+        "ms": 588,
         "error": null
       },
       {
@@ -913,7 +904,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 470,
+        "ms": 672,
         "error": "HTTP 404"
       },
       {
@@ -921,8 +912,8 @@
         "name": "CNBC",
         "ok": true,
         "parsed": 30,
-        "fresh": 30,
-        "ms": 708,
+        "fresh": 29,
+        "ms": 741,
         "error": null
       },
       {
@@ -930,8 +921,8 @@
         "name": "CNBC Economy",
         "ok": true,
         "parsed": 30,
-        "fresh": 2,
-        "ms": 697,
+        "fresh": 5,
+        "ms": 861,
         "error": null
       },
       {
@@ -940,16 +931,16 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 1305,
+        "ms": 1299,
         "error": null
       },
       {
         "id": "bbc-biz",
         "name": "BBC Business",
         "ok": true,
-        "parsed": 45,
-        "fresh": 23,
-        "ms": 798,
+        "parsed": 48,
+        "fresh": 25,
+        "ms": 750,
         "error": null
       },
       {
@@ -958,7 +949,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 587,
+        "ms": 692,
         "error": "HTTP 403"
       },
       {
@@ -966,8 +957,8 @@
         "name": "Investing.com FX",
         "ok": true,
         "parsed": 10,
-        "fresh": 10,
-        "ms": 650,
+        "fresh": 8,
+        "ms": 802,
         "error": null
       },
       {
@@ -976,7 +967,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 636,
+        "ms": 820,
         "error": null
       },
       {
@@ -985,7 +976,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 636,
+        "ms": 789,
         "error": null
       },
       {
@@ -994,7 +985,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 2299,
+        "ms": 915,
         "error": "HTTP 404"
       },
       {
@@ -1003,7 +994,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 632,
+        "ms": 809,
         "error": null
       }
     ],
@@ -1012,14 +1003,14 @@
         "provider": "stooq",
         "ok": false,
         "count": 0,
-        "ms": 509,
+        "ms": 537,
         "error": "Error: HTTP 404"
       },
       {
         "provider": "yahoo",
         "ok": false,
         "count": 0,
-        "ms": 216,
+        "ms": 3090,
         "error": "no rows"
       },
       {
@@ -1032,11 +1023,11 @@
     ],
     "usage": {
       "calls": 6,
-      "inputTokens": 12438,
-      "outputTokens": 5701,
-      "estimatedCostUsd": 0.0881
+      "inputTokens": 12493,
+      "outputTokens": 5732,
+      "estimatedCostUsd": 0.0886
     },
-    "runtimeMs": 29767
+    "runtimeMs": 28291
   },
   "scorecardSummary": {
     "total": 52,
