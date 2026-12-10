@@ -1,0 +1,1194 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "dateLabel": "Thursday, 10 December 2026",
+  "generatedAt": "2026-12-10T20:46:45.967Z",
+  "model": "openai/gpt-4o",
+  "marketRead": {
+    "headline": "Fed's hawkish stance shakes markets",
+    "body": "The Federal Reserve's indication of further rate hikes has caused a significant market reaction, with stocks sliding and the dollar surging. This hawkish stance is likely to lead to persistent volatility as investors adjust their portfolios to anticipate higher borrowing costs. The increased VIX reflects heightened uncertainty, suggesting that markets are bracing for more turbulence ahead.",
+    "regime": "rate hike anticipation"
+  },
+  "snapshot": {
+    "quotes": [
+      {
+        "key": "vix",
+        "label": "VIX",
+        "group": "vol",
+        "unit": "index",
+        "value": 25.84,
+        "display": "25.84",
+        "change": 4.169999999999998,
+        "changePct": 19.24319335486847,
+        "changeDisplay": "+19.24%",
+        "asOf": "2026-12-10",
+        "provider": "yahoo"
+      }
+    ],
+    "report": [
+      {
+        "provider": "stooq",
+        "ok": false,
+        "count": 0,
+        "ms": 504,
+        "error": "Error: HTTP 404"
+      },
+      {
+        "provider": "yahoo",
+        "ok": true,
+        "count": 1,
+        "ms": 244,
+        "error": null
+      },
+      {
+        "provider": "fred",
+        "ok": false,
+        "count": 0,
+        "ms": 0,
+        "error": "no rows"
+      }
+    ],
+    "fetchedAt": "2026-12-10T20:46:27.058Z"
+  },
+  "stories": [
+    {
+      "id": "2026-12-10-stocks-slide-and-dollar-surges-after-fed-signals-further-rat",
+      "rank": 1,
+      "editorNote": "The Fed's signal of further rate rises has broad implications across multiple asset classes, affecting stocks, currencies, and interest rates.",
+      "materiality": {
+        "score": 69.3,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 13.5,
+          "salience": 20,
+          "recency": 9.8
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "inflation",
+          "dollar"
+        ]
+      },
+      "sources": [
+        "Financial Times"
+      ],
+      "links": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+          "title": "Stocks slide and dollar surges after Fed signals further rate rises"
+        }
+      ],
+      "headlines": [
+        "Stocks slide and dollar surges after Fed signals further rate rises"
+      ],
+      "newestAt": "2026-12-10T20:02:04.000Z",
+      "headline": "Fed's Rate Hike Sends Stocks Down, Boosts Dollar",
+      "standfirst": "The Fed raised rates again, causing stocks to fall and the dollar to rise.",
+      "classification": {
+        "eventType": "monetary-policy",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "Markets expected a rate hike, but the signal of further increases was not fully anticipated.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US",
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The Federal Reserve increased interest rates and indicated more hikes are likely. This caused US stocks to drop and the dollar to strengthen.",
+        "whyItMatters": "Investors need to adjust their portfolios as higher rates can reduce company profits and affect currency values.",
+        "detail": "The Fed's rate increase and hawkish guidance caught some investors off guard, leading to a sharp sell-off in equities and a rally in the dollar."
+      },
+      "chains": [
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Higher rates make borrowing more expensive.",
+              "detail": "The Fed's rate hike increases the yield on government bonds, raising the cost of capital."
+            },
+            {
+              "plain": "Companies face higher costs, reducing profits.",
+              "detail": "Increased borrowing costs squeeze margins, especially for firms with high leverage."
+            }
+          ],
+          "endpoint": "corporate profits",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "The dollar strengthens as rates rise.",
+              "detail": "Higher US rates attract foreign capital, boosting the dollar's value."
+            },
+            {
+              "plain": "US exports become more expensive, impacting trade.",
+              "detail": "A stronger dollar makes US goods pricier abroad, potentially reducing export volumes."
+            }
+          ],
+          "endpoint": "US exporters",
+          "strength": "moderate"
+        },
+        {
+          "channel": "positioning",
+          "links": [
+            {
+              "plain": "Investors sell stocks to cut risk.",
+              "detail": "The unexpected hawkish stance forces unwinding of equity positions, exacerbating the sell-off."
+            },
+            {
+              "plain": "Volatility increases as markets adjust.",
+              "detail": "The VIX spikes as traders hedge against further market swings."
+            }
+          ],
+          "endpoint": "equity markets",
+          "strength": "strong"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "equities",
+          "instrument": "S&P 500",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "US stocks are likely to fall further as investors adjust to higher rates.",
+          "detail": "The S&P 500 is expected to decline as the market prices in the Fed's hawkish guidance."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "US Dollar Index",
+          "direction": "up",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 1,
+          "plain": "The dollar is expected to strengthen further as higher rates attract foreign investors.",
+          "detail": "The DXY is likely to rise as capital flows into US assets seeking higher yields."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "10 to 15 basis points",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Long-term US bond yields are set to rise as investors demand higher returns.",
+          "detail": "The 10-year yield is expected to increase as bond prices adjust to the Fed's rate hike."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors might underestimate the impact of a stronger dollar on emerging markets, which could face capital outflows and currency pressures.",
+        "detail": "The dollar's appreciation may trigger EM currency depreciation and capital flight, impacting EM equities and bonds."
+      },
+      "falsifiers": [
+        "Fed signals a pause in rate hikes",
+        "US inflation data shows significant cooling",
+        "Emerging markets remain stable despite dollar strength"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short US Equities",
+          "plain": "Sell S&P 500 futures to profit from expected declines in US stocks.",
+          "instrument": "S&P 500 futures",
+          "risk": "US stocks rally if inflation data improves or the Fed softens its stance."
+        }
+      ],
+      "watchNext": [
+        "Next US inflation report",
+        "Upcoming Fed meeting minutes",
+        "Emerging market currency movements"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "yield",
+          "plain": "The income return on an investment, such as the interest or dividends received, expressed annually as a percentage based on the investment's cost, current market value, or face value."
+        },
+        {
+          "term": "hawkish",
+          "plain": "A monetary policy stance that favours higher interest rates to curb inflation."
+        },
+        {
+          "term": "VIX",
+          "plain": "A measure of the stock market's expectation of volatility based on S&P 500 index options."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-10-federal-reserve-issues-fomc-statement",
+      "rank": 2,
+      "editorNote": "The FOMC statement provides direct insight into the Fed's policy direction, crucial for understanding future market movements.",
+      "materiality": {
+        "score": 68.3,
+        "components": {
+          "corroboration": 21,
+          "authority": 20,
+          "breadth": 4.5,
+          "salience": 20,
+          "recency": 2.8
+        },
+        "distinctSources": 2,
+        "salienceTerms": [
+          "fed",
+          "federal reserve",
+          "fomc"
+        ]
+      },
+      "sources": [
+        "Federal Reserve",
+        "Federal Reserve (Monetary)"
+      ],
+      "links": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "title": "Federal Reserve issues FOMC statement"
+        },
+        {
+          "name": "Federal Reserve (Monetary)",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "title": "Federal Reserve issues FOMC statement"
+        }
+      ],
+      "headlines": [
+        "Federal Reserve issues FOMC statement"
+      ],
+      "newestAt": "2026-12-09T19:00:00.000Z",
+      "headline": "Fed Signals Potential Rate Hikes, Markets React",
+      "standfirst": "The Federal Reserve's FOMC statement hints at possible future rate hikes.",
+      "classification": {
+        "eventType": "monetary-policy",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "Markets anticipated some tightening, but the tone was more hawkish than expected.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The Federal Reserve released its latest FOMC statement, indicating potential future interest rate hikes. This suggests the Fed is concerned about inflation and is willing to adjust rates to control it.",
+        "whyItMatters": "Interest rate changes by the Fed affect borrowing costs, investment returns, and overall economic activity.",
+        "detail": "The FOMC statement highlighted ongoing inflationary pressures, suggesting the Fed is prepared to raise rates sooner than previously projected to maintain price stability."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "The Fed hints at rate hikes.",
+              "detail": "The FOMC statement indicates a shift towards a more hawkish policy stance."
+            },
+            {
+              "plain": "Investors expect higher rates soon.",
+              "detail": "Market participants adjust their expectations for the timing and magnitude of future rate hikes."
+            }
+          ],
+          "endpoint": "US bond markets",
+          "strength": "strong"
+        },
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Bond yields rise on rate hike expectations.",
+              "detail": "The anticipated increase in rates pushes up government bond yields as investors demand higher returns."
+            },
+            {
+              "plain": "Higher yields impact borrowing costs.",
+              "detail": "Rising yields increase the cost of borrowing for corporations and consumers."
+            }
+          ],
+          "endpoint": "corporate borrowers",
+          "strength": "moderate"
+        },
+        {
+          "channel": "positioning",
+          "links": [
+            {
+              "plain": "Volatility spikes as investors adjust.",
+              "detail": "The VIX rises sharply as traders reposition portfolios in response to the Fed's statement."
+            },
+            {
+              "plain": "Some investors are forced to sell.",
+              "detail": "Those with leveraged positions in low-yield assets may need to liquidate to meet margin calls."
+            }
+          ],
+          "endpoint": "equity markets",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "15 to 25 basis points",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "US 10-year Treasury yields are likely to rise as investors price in rate hikes.",
+          "detail": "The expectation of higher future rates increases the yield demanded by investors on government bonds."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US stock market",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "US stocks may decline as higher rates impact corporate profits and borrowing.",
+          "detail": "Higher borrowing costs and reduced consumer spending potential weigh on company earnings projections."
+        },
+        {
+          "assetClass": "vol",
+          "instrument": "VIX",
+          "direction": "up",
+          "magnitude": "5 to 10%",
+          "horizon": "intraday",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Market volatility is likely to increase as investors react to the Fed's stance.",
+          "detail": "The uncertainty around future rate hikes leads to increased hedging and speculative activity, boosting volatility indices."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the Fed's resolve to combat inflation, leading to a steeper rate path than currently priced in.",
+        "detail": "The market might be underpricing the Fed's commitment to aggressive rate hikes if inflation persists, which could lead to sharper adjustments in bond yields and equity valuations."
+      },
+      "falsifiers": [
+        "Inflation data showing a significant decline.",
+        "Fed officials backtracking on hawkish comments.",
+        "Unexpected geopolitical events causing a flight to safety."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short US Treasuries",
+          "plain": "Sell US Treasury futures to profit from rising yields as the Fed signals rate hikes.",
+          "instrument": "futures",
+          "risk": "The main risk is if inflation unexpectedly drops, leading the Fed to delay rate hikes."
+        }
+      ],
+      "watchNext": [
+        "Upcoming US inflation data releases",
+        "Speeches by Fed officials",
+        "Next FOMC meeting minutes"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "FOMC",
+          "plain": "Federal Open Market Committee, the branch of the Federal Reserve that determines the direction of monetary policy."
+        },
+        {
+          "term": "VIX",
+          "plain": "A measure of the stock market's expectation of volatility based on S&P 500 index options."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-10-federal-reserve-board-and-federal-open-market-committee-rele",
+      "rank": 3,
+      "editorNote": "The economic projections from the FOMC meeting offer detailed expectations that will influence investor strategies.",
+      "materiality": {
+        "score": 68.3,
+        "components": {
+          "corroboration": 21,
+          "authority": 20,
+          "breadth": 4.5,
+          "salience": 20,
+          "recency": 2.8
+        },
+        "distinctSources": 2,
+        "salienceTerms": [
+          "fed",
+          "federal reserve",
+          "fomc"
+        ]
+      },
+      "sources": [
+        "Federal Reserve",
+        "Federal Reserve (Monetary)"
+      ],
+      "links": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
+        },
+        {
+          "name": "Federal Reserve (Monetary)",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
+        }
+      ],
+      "headlines": [
+        "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
+      ],
+      "newestAt": "2026-12-09T19:00:00.000Z",
+      "headline": "Fed's Economic Projections Signal Rate Hike Concerns",
+      "standfirst": "The Federal Reserve released economic projections suggesting potential rate hikes.",
+      "classification": {
+        "eventType": "monetary-policy",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some rate adjustments, but the extent of the projections was not fully expected.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The Federal Reserve released economic projections indicating potential interest rate hikes. This comes after their December 8-9 meeting.",
+        "whyItMatters": "Investors need to adjust their strategies as higher interest rates can affect borrowing costs and investment returns.",
+        "detail": "The FOMC's projections suggest a more aggressive stance on rate hikes, impacting expectations for monetary policy in 2027."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Investors expect the Fed to raise interest rates.",
+              "detail": "The FOMC's projections imply tighter monetary policy, prompting expectations of rate hikes."
+            },
+            {
+              "plain": "Higher rates could slow economic growth.",
+              "detail": "Increased borrowing costs from higher rates may dampen consumer spending and business investment."
+            }
+          ],
+          "endpoint": "US economy",
+          "strength": "strong"
+        },
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Bond yields are expected to rise.",
+              "detail": "Higher expected rates increase the baseline yield, pushing up government bond yields."
+            },
+            {
+              "plain": "This affects the cost of borrowing.",
+              "detail": "As bond yields rise, the cost of borrowing for companies and individuals increases."
+            }
+          ],
+          "endpoint": "US bond market",
+          "strength": "moderate"
+        },
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Company profits may be squeezed.",
+              "detail": "Higher borrowing costs and potential slowing demand could reduce profit margins."
+            },
+            {
+              "plain": "This impacts stock valuations.",
+              "detail": "Lower expected earnings growth can lead to downward pressure on stock prices."
+            }
+          ],
+          "endpoint": "US equities",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "10 to 20 basis points",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "US Treasury yields are likely to rise as the market prices in rate hikes.",
+          "detail": "The expectation of tighter monetary policy increases the yield on government bonds as investors demand higher returns."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US stock market",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "US stocks may decline due to concerns over higher rates affecting growth.",
+          "detail": "Higher interest rates can lead to reduced consumer spending and investment, impacting corporate earnings and stock prices."
+        },
+        {
+          "assetClass": "credit",
+          "instrument": "US corporate bonds",
+          "direction": "wider",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Corporate bond spreads may widen as borrowing costs rise.",
+          "detail": "As government bond yields rise, corporate bonds become relatively less attractive, leading to wider spreads."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the potential for prolonged higher rates impacting long-term growth and inflation expectations.",
+        "detail": "The market might not fully price in the sustained impact of higher rates on economic growth and inflation, leading to long-term adjustments."
+      },
+      "falsifiers": [
+        "If inflation data shows a significant decline, reducing the need for rate hikes.",
+        "If the Fed signals a more dovish stance in upcoming meetings."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short US Treasuries",
+          "plain": "Sell US Treasuries to profit from rising yields due to expected rate hikes.",
+          "instrument": "futures",
+          "risk": "The trade loses if the Fed decides against raising rates."
+        }
+      ],
+      "watchNext": [
+        "Upcoming US inflation data releases",
+        "Next FOMC meeting statements"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "yield",
+          "plain": "The income return on an investment, such as the interest or dividends received from holding a particular security."
+        },
+        {
+          "term": "spread",
+          "plain": "The difference in yield between two different bonds, often between corporate bonds and government bonds."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-10-u-s-budget-deficit-jumped-in-november-now-up-28-from-a-year-",
+      "rank": 4,
+      "editorNote": "The rising U.S. budget deficit highlights fiscal pressures that could impact future monetary policy and economic growth.",
+      "materiality": {
+        "score": 68.2,
+        "components": {
+          "corroboration": 21,
+          "authority": 13,
+          "breadth": 4.5,
+          "salience": 20,
+          "recency": 9.7
+        },
+        "distinctSources": 2,
+        "salienceTerms": [
+          "budget",
+          "deficit",
+          "fiscal",
+          "dollar"
+        ]
+      },
+      "sources": [
+        "CNBC",
+        "CNBC Economy"
+      ],
+      "links": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+          "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden"
+        },
+        {
+          "name": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+          "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden"
+        }
+      ],
+      "headlines": [
+        "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden"
+      ],
+      "newestAt": "2026-12-10T19:51:51.000Z",
+      "headline": "Rising US Deficit May Pressure Fed on Rate Decisions",
+      "standfirst": "The US budget deficit increased by 28% in November due to debt financing costs.",
+      "classification": {
+        "eventType": "fiscal",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market has partially absorbed the deficit data, but the full implications for monetary policy are not fully priced in.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The US budget deficit grew by 28% in November, reaching over half a trillion dollars just two months into the fiscal year.",
+        "whyItMatters": "A rising deficit can influence future monetary policy decisions and impact economic growth.",
+        "detail": "The significant increase in the US budget deficit highlights fiscal pressures that could constrain the Federal Reserve's monetary policy options."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "The growing deficit may limit the Fed's ability to cut rates.",
+              "detail": "The rising fiscal deficit increases pressure on the Federal Reserve to maintain higher interest rates to manage inflation and debt sustainability concerns."
+            },
+            {
+              "plain": "Higher rates could slow economic growth.",
+              "detail": "Sustained higher interest rates as a response to fiscal pressures could dampen economic activity by increasing borrowing costs."
+            }
+          ],
+          "endpoint": "US economy",
+          "strength": "strong"
+        },
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Government bond yields may rise due to increased borrowing needs.",
+              "detail": "The larger deficit necessitates more government borrowing, which can push up Treasury yields as investors demand higher returns."
+            },
+            {
+              "plain": "Higher yields can lead to increased borrowing costs for businesses.",
+              "detail": "As Treasury yields rise, the cost of corporate debt issuance may increase, impacting business investment decisions."
+            }
+          ],
+          "endpoint": "corporate sector",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "8 to 15 basis points",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "US 10-year Treasury yields are likely to rise as the government increases borrowing.",
+          "detail": "The need to finance a larger deficit will likely lead to increased issuance of Treasuries, pushing yields higher as supply rises."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US stock market",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Higher interest rates could weigh on US stocks as borrowing costs rise.",
+          "detail": "Increased Treasury yields can lead to higher discount rates for equities, reducing present value of future earnings and pressuring stock prices."
+        },
+        {
+          "assetClass": "credit",
+          "instrument": "US corporate bonds",
+          "direction": "wider",
+          "magnitude": "10 to 20 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Corporate bond spreads may widen as investors demand higher returns for increased risk.",
+          "detail": "With rising Treasury yields, corporate bond spreads are likely to widen as investors seek compensation for heightened fiscal and economic uncertainty."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the potential for sustained higher rates to dampen economic growth and corporate earnings over the medium term.",
+        "detail": "The market might be overlooking the extent to which persistent fiscal deficits could necessitate a prolonged period of elevated interest rates, affecting growth and profitability."
+      },
+      "falsifiers": [
+        "A significant reduction in the US budget deficit in the coming months",
+        "A shift in Federal Reserve policy towards rate cuts despite fiscal pressures",
+        "Stronger-than-expected economic growth mitigating the impact of higher rates"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short US equities",
+          "plain": "Sell US stock index futures to hedge against potential declines due to rising rates.",
+          "instrument": "S&P 500 futures",
+          "risk": "The US stock market could rally if economic data surprises to the upside."
+        }
+      ],
+      "watchNext": [
+        "Upcoming Federal Reserve meetings and statements",
+        "US Treasury issuance schedules",
+        "Monthly US budget reports"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-10-the-fed-finalizes-bank-capital-rules-over-rare-dissent",
+      "rank": 5,
+      "editorNote": "The finalization of bank capital rules by the Fed could have lasting effects on the financial sector's stability and lending capacity.",
+      "materiality": {
+        "score": 66.4,
+        "components": {
+          "corroboration": 21,
+          "authority": 13,
+          "breadth": 9,
+          "salience": 13.6,
+          "recency": 9.8
+        },
+        "distinctSources": 2,
+        "salienceTerms": [
+          "fed",
+          "dollar"
+        ]
+      },
+      "sources": [
+        "WSJ Markets",
+        "Investing.com Economy"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+          "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent"
+        },
+        {
+          "name": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/factboxwhat-is-in-the-feds-new-bank-capital-rules-5080228",
+          "title": "Factbox-What is in the Fed’s new bank capital rules?"
+        }
+      ],
+      "headlines": [
+        "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+        "Factbox-What is in the Fed’s new bank capital rules?"
+      ],
+      "newestAt": "2026-12-10T20:00:39.000Z",
+      "headline": "Fed's Capital Rule Change May Boost Lending, Risks Stability",
+      "standfirst": "The Fed has finalized new rules allowing banks to hold less capital.",
+      "classification": {
+        "eventType": "regulatory",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market anticipated some changes but was surprised by the extent of the capital reduction.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The Federal Reserve has finalized new bank capital rules that allow banks to hold less capital. This decision faced rare dissent from three Democratic-appointed governors.",
+        "whyItMatters": "This change could increase banks' lending capacity but may also raise risks in the financial system.",
+        "detail": "The Fed's decision reduces the capital buffer banks are required to maintain, potentially increasing lending but also the risk of financial instability."
+      },
+      "chains": [
+        {
+          "channel": "credit",
+          "links": [
+            {
+              "plain": "Banks can lend more money.",
+              "detail": "With lower capital requirements, banks have more room to extend credit."
+            },
+            {
+              "plain": "More lending could boost economic growth.",
+              "detail": "Increased credit availability may stimulate spending and investment, supporting GDP growth."
+            }
+          ],
+          "endpoint": "US economy",
+          "strength": "strong"
+        },
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "The Fed may delay rate cuts.",
+              "detail": "Increased lending capacity could reduce the urgency for the Fed to cut rates to stimulate the economy."
+            }
+          ],
+          "endpoint": "Federal Reserve policy",
+          "strength": "moderate"
+        },
+        {
+          "channel": "volatility",
+          "links": [
+            {
+              "plain": "Market volatility may increase.",
+              "detail": "Reduced capital buffers could heighten financial instability, leading to increased market volatility."
+            }
+          ],
+          "endpoint": "financial markets",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "credit",
+          "instrument": "US corporate credit spreads",
+          "direction": "tighter",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 2,
+          "plain": "Corporate credit spreads may tighten as banks increase lending.",
+          "detail": "Lower capital requirements could lead to more aggressive lending, reducing corporate borrowing costs."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US bank stocks",
+          "direction": "up",
+          "magnitude": "3 to 5%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 1,
+          "plain": "Bank stocks may rise as investors anticipate higher profits from increased lending.",
+          "detail": "The reduction in capital requirements is likely to boost bank profitability, driving stock prices higher."
+        },
+        {
+          "assetClass": "vol",
+          "instrument": "VIX",
+          "direction": "up",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 2,
+          "order": 2,
+          "plain": "Volatility may rise due to increased financial instability risks.",
+          "detail": "Reduced capital buffers could lead to higher market volatility as investors reassess risk."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the long-term risks of reduced capital buffers, which could lead to financial instability in a downturn.",
+        "detail": "The market may be overly focused on short-term lending growth, overlooking potential systemic risks from lower capital reserves."
+      },
+      "falsifiers": [
+        "If bank lending does not increase despite the rule change.",
+        "If the Fed signals a rate cut in the near term.",
+        "If financial stability concerns do not materialize."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Buy US bank stocks",
+          "plain": "Consider buying US bank stocks to benefit from anticipated profit growth due to increased lending capacity.",
+          "instrument": "Equities, options on bank ETFs",
+          "risk": "If financial instability concerns outweigh lending growth, bank stocks could fall."
+        }
+      ],
+      "watchNext": [
+        "Upcoming Fed meetings for policy signals.",
+        "Quarterly earnings reports from major banks.",
+        "Economic data on lending and credit growth."
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "VIX",
+          "plain": "A measure of market volatility, often referred to as the 'fear index'."
+        }
+      ],
+      "confidence": 3
+    }
+  ],
+  "diagnostics": {
+    "articlesIngested": 188,
+    "clustersConsidered": 25,
+    "feeds": [
+      {
+        "id": "fed",
+        "name": "Federal Reserve",
+        "ok": true,
+        "parsed": 20,
+        "fresh": 3,
+        "ms": 182,
+        "error": null
+      },
+      {
+        "id": "fed-fomc",
+        "name": "Federal Reserve (Monetary)",
+        "ok": true,
+        "parsed": 15,
+        "fresh": 2,
+        "ms": 105,
+        "error": null
+      },
+      {
+        "id": "ecb",
+        "name": "European Central Bank",
+        "ok": true,
+        "parsed": 15,
+        "fresh": 2,
+        "ms": 295,
+        "error": null
+      },
+      {
+        "id": "boe",
+        "name": "Bank of England",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 423,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "imf",
+        "name": "IMF",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 187,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "bls",
+        "name": "US Bureau of Labor Statistics",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 129,
+        "error": "HTTP 403"
+      },
+      {
+        "id": "eia",
+        "name": "US EIA",
+        "ok": true,
+        "parsed": 18,
+        "fresh": 1,
+        "ms": 171,
+        "error": null
+      },
+      {
+        "id": "mw-top",
+        "name": "MarketWatch",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 144,
+        "error": null
+      },
+      {
+        "id": "mw-pulse",
+        "name": "MarketWatch Market Pulse",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 0,
+        "ms": 144,
+        "error": null
+      },
+      {
+        "id": "mw-rt",
+        "name": "MarketWatch Real-time",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 0,
+        "ms": 275,
+        "error": null
+      },
+      {
+        "id": "wsj-markets",
+        "name": "WSJ Markets",
+        "ok": true,
+        "parsed": 61,
+        "fresh": 30,
+        "ms": 277,
+        "error": null
+      },
+      {
+        "id": "wsj-world",
+        "name": "WSJ World",
+        "ok": true,
+        "parsed": 71,
+        "fresh": 25,
+        "ms": 351,
+        "error": null
+      },
+      {
+        "id": "yahoo-fin",
+        "name": "Yahoo Finance",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 418,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "cnbc-top",
+        "name": "CNBC",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 30,
+        "ms": 429,
+        "error": null
+      },
+      {
+        "id": "cnbc-econ",
+        "name": "CNBC Economy",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 8,
+        "ms": 431,
+        "error": null
+      },
+      {
+        "id": "ft",
+        "name": "Financial Times",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 755,
+        "error": null
+      },
+      {
+        "id": "bbc-biz",
+        "name": "BBC Business",
+        "ok": true,
+        "parsed": 51,
+        "fresh": 30,
+        "ms": 430,
+        "error": null
+      },
+      {
+        "id": "guardian-biz",
+        "name": "Guardian Business",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 377,
+        "error": "HTTP 403"
+      },
+      {
+        "id": "inv-fx",
+        "name": "Investing.com FX",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 7,
+        "ms": 413,
+        "error": null
+      },
+      {
+        "id": "inv-cmdty",
+        "name": "Investing.com Commodities",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 413,
+        "error": null
+      },
+      {
+        "id": "inv-econ",
+        "name": "Investing.com Economy",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 407,
+        "error": null
+      },
+      {
+        "id": "inv-bonds",
+        "name": "Investing.com Bonds",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 3886,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "inv-stock",
+        "name": "Investing.com Equities",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 455,
+        "error": null
+      }
+    ],
+    "marketProviders": [
+      {
+        "provider": "stooq",
+        "ok": false,
+        "count": 0,
+        "ms": 504,
+        "error": "Error: HTTP 404"
+      },
+      {
+        "provider": "yahoo",
+        "ok": true,
+        "count": 1,
+        "ms": 244,
+        "error": null
+      },
+      {
+        "provider": "fred",
+        "ok": false,
+        "count": 0,
+        "ms": 0,
+        "error": "no rows"
+      }
+    ],
+    "usage": {
+      "calls": 6,
+      "inputTokens": 12560,
+      "outputTokens": 6087,
+      "estimatedCostUsd": 0.0923
+    },
+    "runtimeMs": 23930
+  },
+  "scorecardSummary": {
+    "total": 53,
+    "open": 22,
+    "flat": 2,
+    "hits": 11,
+    "misses": 18,
+    "settled": 29,
+    "hitRate": 37.9,
+    "byClass": {
+      "rates": {
+        "hits": 4,
+        "total": 10,
+        "rate": 40
+      },
+      "commodities": {
+        "hits": 1,
+        "total": 3,
+        "rate": 33.3
+      },
+      "fx": {
+        "hits": 0,
+        "total": 1,
+        "rate": 0
+      },
+      "vol": {
+        "hits": 4,
+        "total": 7,
+        "rate": 57.1
+      },
+      "credit": {
+        "hits": 1,
+        "total": 1,
+        "rate": 100
+      },
+      "equities": {
+        "hits": 1,
+        "total": 7,
+        "rate": 14.3
+      }
+    },
+    "byConviction": {
+      "3": {
+        "hits": 9,
+        "total": 21,
+        "rate": 42.9
+      },
+      "4": {
+        "hits": 2,
+        "total": 8,
+        "rate": 25
+      }
+    }
+  }
+}

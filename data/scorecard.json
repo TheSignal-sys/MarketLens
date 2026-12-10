@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:52:00.971Z",
+  "updatedAt": "2026-12-10T20:46:45.966Z",
   "calls": [
     {
       "id": "demo-1",
@@ -1002,12 +1002,14 @@
       "entryValue": 32.21,
       "entryDisplay": "32.21",
       "openedAt": "2026-11-25T15:30:26.216Z",
-      "status": "open",
-      "markValue": 18.38,
-      "markDisplay": "18.38",
-      "moveAbs": -13.830000000000002,
-      "movePct": -42.93697609438063,
-      "moveDisplay": "-42.94%"
+      "status": "miss",
+      "markValue": 25.84,
+      "markDisplay": "25.84",
+      "moveAbs": -6.370000000000001,
+      "movePct": -19.776466935734245,
+      "moveDisplay": "-19.78%",
+      "outcome": "VIX down -19.78% vs called up",
+      "settledAt": "2026-12-10T20:46:45.965Z"
     },
     {
       "id": "2026-11-25-treasury-yields-extend-fall-after-u-s-data-flurry:us10y",
@@ -1099,12 +1101,14 @@
       "entryValue": 32.21,
       "entryDisplay": "32.21",
       "openedAt": "2026-11-25T15:30:26.216Z",
-      "status": "open",
-      "markValue": 18.38,
-      "markDisplay": "18.38",
-      "moveAbs": -13.830000000000002,
-      "movePct": -42.93697609438063,
-      "moveDisplay": "-42.94%"
+      "status": "miss",
+      "markValue": 25.84,
+      "markDisplay": "25.84",
+      "moveAbs": -6.370000000000001,
+      "movePct": -19.776466935734245,
+      "moveDisplay": "-19.78%",
+      "outcome": "VIX down -19.78% vs called up",
+      "settledAt": "2026-12-10T20:46:45.965Z"
     },
     {
       "id": "2026-11-25-sterling-today-pound-slips-as-risk-unwind-lifts-dollar-befor:us10y",
@@ -1121,6 +1125,23 @@
       "entryValue": 4.8259997,
       "entryDisplay": "4.83%",
       "openedAt": "2026-11-25T15:30:26.216Z",
+      "status": "open"
+    },
+    {
+      "id": "2026-12-10-federal-reserve-issues-fomc-statement:vix",
+      "storyId": "2026-12-10-federal-reserve-issues-fomc-statement",
+      "instrumentKey": "vix",
+      "instrumentLabel": "VIX",
+      "assetClass": "vol",
+      "direction": "up",
+      "statedDirection": "up",
+      "magnitude": "5 to 10%",
+      "horizon": "intraday",
+      "conviction": 3,
+      "rationale": "Market volatility is likely to increase as investors react to the Fed's stance.",
+      "entryValue": 25.84,
+      "entryDisplay": "25.84",
+      "openedAt": "2026-12-10T20:46:45.966Z",
       "status": "open"
     }
   ]
