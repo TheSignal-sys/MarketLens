@@ -1,0 +1,1136 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "dateLabel": "Monday, 14 December 2026",
+  "generatedAt": "2026-12-14T22:22:53.742Z",
+  "model": "openai/gpt-4o",
+  "marketRead": {
+    "headline": "Fed Outlook and Dollar Strength Dominate Markets",
+    "body": "The strong US dollar and expectations of further Fed rate hikes are pressuring gold and equities, with the Nasdaq 100 down 1.90%. Treasury yield spreads narrowing to a two-year low indicate persistent concerns about future rate hikes. Oracle's strong earnings provide a rare bright spot, but broader market sentiment remains cautious amid tech sector fears.",
+    "regime": "tightening monetary policy concerns"
+  },
+  "snapshot": {
+    "quotes": [
+      {
+        "key": "ndx",
+        "label": "Nasdaq 100",
+        "group": "equities",
+        "unit": "index",
+        "value": 25951.63,
+        "display": "25,952",
+        "change": -502.5499999999993,
+        "changePct": -1.8996997827942477,
+        "changeDisplay": "-1.90%",
+        "asOf": "2026-12-14",
+        "provider": "yahoo"
+      },
+      {
+        "key": "dxy",
+        "label": "Dollar index",
+        "group": "fx",
+        "unit": "index",
+        "value": 105.908,
+        "display": "105.91",
+        "change": 1.2579999999999956,
+        "changePct": 1.2021022455805022,
+        "changeDisplay": "+1.20%",
+        "asOf": "2026-12-14",
+        "provider": "yahoo"
+      }
+    ],
+    "report": [
+      {
+        "provider": "stooq",
+        "ok": false,
+        "count": 0,
+        "ms": 315,
+        "error": "Error: HTTP 404"
+      },
+      {
+        "provider": "yahoo",
+        "ok": true,
+        "count": 2,
+        "ms": 118,
+        "error": null
+      },
+      {
+        "provider": "fred",
+        "ok": false,
+        "count": 0,
+        "ms": 0,
+        "error": "no rows"
+      }
+    ],
+    "fetchedAt": "2026-12-14T22:22:33.350Z"
+  },
+  "stories": [
+    {
+      "id": "2026-12-14-gold-futures-extend-losses-on-fed-outlook-strong-u-s-dollar",
+      "rank": 1,
+      "editorNote": "The strong US dollar and Fed outlook are affecting multiple asset classes, including commodities and FX, with lasting implications.",
+      "materiality": {
+        "score": 69,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 13.5,
+          "salience": 20,
+          "recency": 9.5
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "federal reserve",
+          "interest rate",
+          "gold",
+          "dollar"
+        ]
+      },
+      "sources": [
+        "WSJ Markets"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main",
+          "title": "Gold Futures Extend Losses on Fed Outlook, Strong U.S. Dollar"
+        }
+      ],
+      "headlines": [
+        "Gold Futures Extend Losses on Fed Outlook, Strong U.S. Dollar"
+      ],
+      "newestAt": "2026-12-14T20:29:00.000Z",
+      "headline": "Gold Prices Slide Further as Fed Hikes and Dollar Strengthen",
+      "standfirst": "Gold futures fell as the Federal Reserve raised interest rates and the dollar strengthened.",
+      "classification": {
+        "eventType": "monetary-policy",
+        "pricedIn": "expected",
+        "pricedInRationale": "The market had anticipated the Fed's rate hike and the dollar's strength, which is evident in the ongoing decline in gold prices.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US",
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Gold futures have dropped for the third consecutive session after the Federal Reserve increased its benchmark interest rate and hinted at more hikes. The stronger US dollar has also contributed to the decline in gold prices.",
+        "whyItMatters": "Investors should care because these moves affect the relative attractiveness of gold and other assets, influencing portfolio allocations.",
+        "detail": "The Fed's rate hike has made dollar-denominated assets more appealing, reducing demand for gold, which typically acts as a hedge against inflation and currency depreciation."
+      },
+      "chains": [
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Higher interest rates increase the cost of borrowing.",
+              "detail": "The Fed's rate hike raises the baseline yield on government bonds, making borrowing more expensive across the board."
+            },
+            {
+              "plain": "This reduces the appeal of non-yielding assets like gold.",
+              "detail": "With higher yields available on safe assets like Treasuries, gold becomes less attractive as it offers no yield."
+            }
+          ],
+          "endpoint": "commodities",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "A stronger dollar makes US exports more expensive.",
+              "detail": "As the dollar appreciates, US goods and services become pricier for foreign buyers, potentially reducing demand."
+            },
+            {
+              "plain": "This can hurt US exporters' revenues.",
+              "detail": "Lower demand for US exports due to the stronger dollar can lead to decreased sales and profits for US companies reliant on foreign markets."
+            }
+          ],
+          "endpoint": "equities",
+          "strength": "moderate"
+        },
+        {
+          "channel": "positioning",
+          "links": [
+            {
+              "plain": "Investors may sell gold to cut losses.",
+              "detail": "As gold prices fall, investors holding long positions may be forced to sell to prevent further losses, exacerbating the price decline."
+            }
+          ],
+          "endpoint": "commodities",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "commodities",
+          "instrument": "Gold futures",
+          "direction": "down",
+          "magnitude": "2% to 4%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Gold prices are likely to continue falling due to higher interest rates and a stronger dollar.",
+          "detail": "The Fed's rate hikes increase the opportunity cost of holding gold, while a stronger dollar reduces its appeal as a currency hedge."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "US Dollar Index",
+          "direction": "up",
+          "magnitude": "0.5% to 1%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 1,
+          "plain": "The US dollar is expected to strengthen further as interest rates rise.",
+          "detail": "Higher US rates attract foreign capital, boosting demand for the dollar and supporting its value."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US Exporters",
+          "direction": "down",
+          "magnitude": "1% to 2%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "US companies relying on exports may see their stock prices decline due to reduced competitiveness abroad.",
+          "detail": "A stronger dollar makes US goods more expensive overseas, potentially impacting sales and earnings for exporters."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "The market may underestimate the long-term impact of a persistently strong dollar on emerging markets, which could face increased debt servicing costs and capital outflows.",
+        "detail": "Emerging market economies with dollar-denominated debt could struggle with higher repayment costs, leading to potential financial instability."
+      },
+      "falsifiers": [
+        "If the Fed signals a pause in rate hikes",
+        "A sudden weakening of the dollar",
+        "A significant increase in geopolitical tensions boosting gold demand"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short Gold",
+          "plain": "Sell gold futures to profit from continued price declines due to high rates and a strong dollar.",
+          "instrument": "Gold futures",
+          "risk": "A geopolitical event could increase gold's safe-haven demand, reversing the price trend."
+        }
+      ],
+      "watchNext": [
+        "Next Federal Reserve meeting",
+        "US inflation data release",
+        "Emerging market currency movements"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-14-u-s-treasury-yield-spread-narrows-to-two-year-low-on-prospec",
+      "rank": 2,
+      "editorNote": "Narrowing US Treasury yield spreads highlight persistent concerns about future Fed rate hikes, affecting rates and credit markets.",
+      "materiality": {
+        "score": 64.6,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 9,
+          "salience": 20,
+          "recency": 9.6
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "federal reserve",
+          "rate hike",
+          "inflation",
+          "treasury",
+          "spread"
+        ]
+      },
+      "sources": [
+        "WSJ Markets"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main",
+          "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes"
+        }
+      ],
+      "headlines": [
+        "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes"
+      ],
+      "newestAt": "2026-12-14T21:02:00.000Z",
+      "headline": "Narrowing Yield Spread Signals More Fed Rate Hikes Ahead",
+      "standfirst": "U.S. Treasury yields fell as investors worried about more Fed rate hikes due to inflation.",
+      "classification": {
+        "eventType": "monetary-policy",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market has partly absorbed the risk of further rate hikes as seen in recent yield movements.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "U.S. Treasury yields have decreased because investors are concerned about ongoing inflation and the likelihood of more interest rate hikes by the Federal Reserve.",
+        "whyItMatters": "This matters because lower yields and the prospect of higher interest rates can make borrowing more expensive and impact economic growth.",
+        "detail": "The narrowing of the yield spread indicates that investors expect tighter monetary policy, which could slow economic activity and affect asset valuations."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "The Fed is expected to raise rates further to combat inflation.",
+              "detail": "Persistent inflation pressures are likely to prompt the Fed to continue its rate-hiking cycle."
+            },
+            {
+              "plain": "Higher rates could slow economic growth.",
+              "detail": "Increased borrowing costs from higher rates could dampen consumer spending and business investment."
+            }
+          ],
+          "endpoint": "US economy",
+          "strength": "strong"
+        },
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Lower Treasury yields set a lower baseline for other investments.",
+              "detail": "As Treasury yields fall, the discount rate for valuing other assets decreases, potentially lifting their prices."
+            }
+          ],
+          "endpoint": "equity markets",
+          "strength": "moderate"
+        },
+        {
+          "channel": "credit",
+          "links": [
+            {
+              "plain": "Higher rates increase borrowing costs for companies.",
+              "detail": "Companies with significant debt may face higher interest expenses as rates rise."
+            }
+          ],
+          "endpoint": "corporate borrowers",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "down",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "The 10-year Treasury yield is likely to fall as investors anticipate more rate hikes.",
+          "detail": "Investor expectations of continued Fed tightening are likely to push the 10-year yield lower as demand for safe assets increases."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "Nasdaq 100",
+          "direction": "down",
+          "magnitude": "1 to 2%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Tech stocks may fall as higher rates make future earnings less attractive.",
+          "detail": "Higher discount rates from expected Fed hikes reduce the present value of future earnings, pressuring tech valuations."
+        },
+        {
+          "assetClass": "credit",
+          "instrument": "US corporate bonds",
+          "direction": "wider",
+          "magnitude": "10 to 20 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Corporate bond spreads may widen as borrowing costs rise.",
+          "detail": "Higher interest rates could lead to wider spreads as investors demand more compensation for holding corporate debt."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the impact of sustained rate hikes on consumer spending and corporate profitability, which could lead to a sharper economic slowdown than currently expected.",
+        "detail": "The market might not fully price in the potential for prolonged rate hikes to significantly dampen consumer demand and squeeze profit margins, particularly in rate-sensitive sectors."
+      },
+      "falsifiers": [
+        "Inflation data shows a significant decline, reducing the need for further rate hikes.",
+        "The Fed signals a pause in rate hikes due to economic slowdown concerns.",
+        "Unexpected geopolitical events cause a flight to safety, affecting yield spreads."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short Nasdaq 100",
+          "plain": "Sell Nasdaq 100 futures as higher rates could pressure tech stocks.",
+          "instrument": "Futures",
+          "risk": "Tech stocks rally if inflation fears subside or the Fed pauses hikes."
+        }
+      ],
+      "watchNext": [
+        "Upcoming Fed meeting minutes",
+        "Next US inflation report",
+        "Statements from Fed officials"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "yield spread",
+          "plain": "The difference between yields on different debt instruments, often between long-term and short-term Treasury bonds."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-14-u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow",
+      "rank": 3,
+      "editorNote": "Tech sector fears and Fed outlook are driving significant equity market movements, with potential lasting effects.",
+      "materiality": {
+        "score": 64.8,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 9,
+          "salience": 20,
+          "recency": 9.8
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "monetary policy",
+          "hawkish"
+        ]
+      },
+      "sources": [
+        "WSJ Markets"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?mod=rss_markets_main",
+          "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow"
+        }
+      ],
+      "headlines": [
+        "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow"
+      ],
+      "newestAt": "2026-12-14T21:39:00.000Z",
+      "headline": "Tech Selloff and Fed Concerns Weigh on US Stocks",
+      "standfirst": "US stocks fell due to concerns over the tech sector and the Federal Reserve's stance.",
+      "classification": {
+        "eventType": "monetary-policy",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some Fed hawkishness, but the extent of tech sector concerns was not fully absorbed.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "US stocks declined as investors worried about the tech sector and a hawkish Federal Reserve outlook. The Nasdaq 100 fell by 1.90% amid these concerns.",
+        "whyItMatters": "Investors are adjusting their portfolios due to fears about tech company valuations and potential interest rate hikes, which could impact broader market dynamics.",
+        "detail": "The market reacted to heightened concerns about the sustainability of tech stock valuations and the Federal Reserve's potential rate hikes, which could tighten financial conditions."
+      },
+      "chains": [
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Higher bond yields make stocks less attractive.",
+              "detail": "Rising government bond yields increase the discount rate, making future cash flows from stocks less valuable."
+            },
+            {
+              "plain": "Investors sell tech stocks due to higher borrowing costs.",
+              "detail": "Tech stocks, sensitive to interest rate changes, are sold off as higher yields increase the cost of capital."
+            }
+          ],
+          "endpoint": "Tech sector stocks",
+          "strength": "strong"
+        },
+        {
+          "channel": "positioning",
+          "links": [
+            {
+              "plain": "Investors adjust portfolios due to crowded tech trades.",
+              "detail": "The unwinding of crowded long positions in tech stocks amplifies the selloff as investors rebalance."
+            },
+            {
+              "plain": "Forced selling pushes tech stocks lower.",
+              "detail": "Margin calls and risk management lead to additional selling pressure in the tech sector."
+            }
+          ],
+          "endpoint": "Tech sector stocks",
+          "strength": "strong"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "equities",
+          "instrument": "Nasdaq 100",
+          "direction": "down",
+          "magnitude": "2% to 4%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Tech stocks are likely to continue falling due to investor concerns and higher rates.",
+          "detail": "The Nasdaq 100 could see further declines as rising yields and tech sector worries persist, impacting investor sentiment."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Bond yields may rise as investors expect tighter monetary policy.",
+          "detail": "The US 10-year Treasury yield is likely to increase as the market prices in more aggressive Fed rate hikes."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "US Dollar Index",
+          "direction": "up",
+          "magnitude": "0.5% to 1%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The US dollar could strengthen as higher rates attract capital.",
+          "detail": "The dollar index may rise as investors shift to US assets in anticipation of higher returns from increased interest rates."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors might be underestimating the extent of the Fed's hawkish stance and its impact on tech valuations, which could lead to prolonged market volatility.",
+        "detail": "The market may not fully appreciate the Fed's commitment to controlling inflation, which could sustain pressure on tech stocks beyond current expectations."
+      },
+      "falsifiers": [
+        "The Fed signals a dovish shift in its policy outlook.",
+        "Tech companies report stronger-than-expected earnings."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short Nasdaq 100 Futures",
+          "plain": "Sell Nasdaq 100 futures to profit from expected continued weakness in tech stocks.",
+          "instrument": "short Nasdaq 100 futures",
+          "risk": "Tech sector rebounds on unexpected positive news or Fed policy shift."
+        }
+      ],
+      "watchNext": [
+        "Upcoming Federal Reserve meeting statements",
+        "Earnings reports from major tech companies"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-14-oracle-stock-pops-on-earnings-beat-and-80-jump-in-cloud-reve",
+      "rank": 4,
+      "editorNote": "Oracle's earnings beat and cloud growth provide key insights into tech sector resilience amid broader market weakness.",
+      "materiality": {
+        "score": 59.5,
+        "components": {
+          "corroboration": 21,
+          "authority": 13,
+          "breadth": 4.5,
+          "salience": 11,
+          "recency": 10
+        },
+        "distinctSources": 2,
+        "salienceTerms": [
+          "repo",
+          "earnings"
+        ]
+      },
+      "sources": [
+        "MarketWatch",
+        "CNBC"
+      ],
+      "links": [
+        {
+          "name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+          "title": "Oracle’s shares jump after earnings beat and new cloud deals"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+          "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue"
+        }
+      ],
+      "headlines": [
+        "Oracle’s shares jump after earnings beat and new cloud deals",
+        "Oracle stock pops on earnings beat and 80% jump in cloud revenue"
+      ],
+      "newestAt": "2026-12-14T22:22:17.000Z",
+      "headline": "Oracle's Cloud Growth Defies Market Trends, Boosts Tech Sector",
+      "standfirst": "Oracle's shares surged after reporting strong earnings and significant cloud revenue growth.",
+      "classification": {
+        "eventType": "corporate",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market expected some growth in cloud revenue, but the 80% jump was a positive surprise.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US",
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Oracle's stock rose sharply following its earnings report, which showed better-than-expected results and an 80% increase in cloud revenue. This was against a backdrop of rising capital costs.",
+        "whyItMatters": "Oracle's performance highlights resilience in the tech sector, particularly in cloud services, despite broader market challenges.",
+        "detail": "Oracle's earnings beat expectations significantly, driven by an 80% surge in cloud revenue, which is critical as the market faces rising interest rates."
+      },
+      "chains": [
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Oracle's strong earnings boost investor confidence in tech.",
+              "detail": "The earnings surprise from Oracle increases investor confidence in the tech sector's ability to grow despite higher capital costs."
+            },
+            {
+              "plain": "Tech sector stocks may see increased interest.",
+              "detail": "Investors may rotate into tech stocks, expecting similar resilience in earnings from other companies in the sector."
+            }
+          ],
+          "endpoint": "Tech sector equities",
+          "strength": "strong"
+        },
+        {
+          "channel": "substitution",
+          "links": [
+            {
+              "plain": "Investors may shift from traditional IT to cloud-focused stocks.",
+              "detail": "As Oracle's cloud revenue surges, investors may reallocate capital from traditional IT services to cloud-focused companies."
+            }
+          ],
+          "endpoint": "Cloud-focused equities",
+          "strength": "moderate"
+        },
+        {
+          "channel": "correlation",
+          "links": [
+            {
+              "plain": "Tech stocks may decouple from broader market trends.",
+              "detail": "Oracle's performance could lead to a divergence where tech stocks outperform despite overall market weakness."
+            }
+          ],
+          "endpoint": "Tech sector equities",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "equities",
+          "instrument": "US tech sector",
+          "direction": "up",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 2,
+          "plain": "Tech stocks are likely to rise as investors gain confidence from Oracle's results.",
+          "detail": "Oracle's strong cloud performance suggests potential upside in tech stocks, prompting a sector-wide revaluation."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "Cloud service providers",
+          "direction": "up",
+          "magnitude": "3 to 5%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Cloud service providers may see increased investor interest following Oracle's success.",
+          "detail": "Investors may increase allocations to cloud service providers, expecting similar earnings resilience."
+        },
+        {
+          "assetClass": "credit",
+          "instrument": "Tech sector credit spreads",
+          "direction": "tighter",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Credit spreads for tech companies could tighten as confidence in their earnings grows.",
+          "detail": "Improved earnings outlooks may lead to tighter credit spreads for tech firms, reflecting lower perceived risk."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors might underestimate the long-term impact of cloud growth on tech sector valuations. Oracle's results suggest a structural shift towards cloud services, which could lead to sustained outperformance.",
+        "detail": "The market may not fully appreciate the structural shift towards cloud services, which could lead to a re-rating of tech sector valuations over the long term."
+      },
+      "falsifiers": [
+        "Cloud revenue growth slows in subsequent quarters.",
+        "Other tech companies report disappointing earnings.",
+        "Rising interest rates significantly dampen tech investment."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long tech sector ETFs",
+          "plain": "Buy tech sector ETFs to capitalise on expected continued strength in tech stocks.",
+          "instrument": "Tech sector ETFs, options on tech indices",
+          "risk": "A broad market downturn could negate tech sector gains."
+        }
+      ],
+      "watchNext": [
+        "Upcoming earnings reports from other major tech companies.",
+        "Federal Reserve's next interest rate decision.",
+        "Macro data on business investment in technology."
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-14-gold-falls-amid-firmer-dollar-as-eyes-turn-to-global-cenbank",
+      "rank": 5,
+      "editorNote": "The impact of a strong dollar on gold prices highlights the interconnectedness of FX and commodity markets in the current environment.",
+      "materiality": {
+        "score": 63.3,
+        "components": {
+          "corroboration": 13,
+          "authority": 7,
+          "breadth": 13.5,
+          "salience": 20,
+          "recency": 9.8
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "hawkish",
+          "gold",
+          "dollar"
+        ]
+      },
+      "sources": [
+        "Investing.com Commodities"
+      ],
+      "links": [
+        {
+          "name": "Investing.com Commodities",
+          "url": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267",
+          "title": "Gold falls amid firmer dollar as eyes turn to global cenbanks after hawkish Fed"
+        }
+      ],
+      "headlines": [
+        "Gold falls amid firmer dollar as eyes turn to global cenbanks after hawkish Fed"
+      ],
+      "newestAt": "2026-12-14T21:48:18.000Z",
+      "headline": "Strong Dollar Pressures Gold Prices, Raising Global Rate Concerns",
+      "standfirst": "Gold prices fall as the US dollar strengthens, affecting global markets.",
+      "classification": {
+        "eventType": "monetary-policy",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some dollar strength, but the extent of the Fed's hawkishness was underestimated.",
+        "persistence": "days",
+        "regionFocus": [
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Gold prices dropped because the US dollar got stronger after the Federal Reserve signaled it might raise interest rates more. This matters because a stronger dollar makes gold more expensive for buyers using other currencies, reducing demand.",
+        "whyItMatters": "Investors care because changes in gold prices can signal shifts in global economic sentiment and affect related investments.",
+        "detail": "The Federal Reserve's hawkish stance has led to a stronger dollar, which typically pressures gold prices as it becomes more costly in non-dollar terms, impacting global demand."
+      },
+      "chains": [
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "A stronger dollar makes US exports more expensive.",
+              "detail": "The dollar's appreciation increases the cost of US goods abroad, potentially reducing export competitiveness."
+            },
+            {
+              "plain": "US companies may see lower overseas sales.",
+              "detail": "With higher export prices, US firms could face reduced demand in foreign markets, impacting their earnings."
+            }
+          ],
+          "endpoint": "US exporters",
+          "strength": "moderate"
+        },
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Other central banks might raise their rates to keep up.",
+              "detail": "In response to the Fed's hawkish stance, global central banks may tighten policy to prevent capital outflows and currency depreciation."
+            }
+          ],
+          "endpoint": "Global central banks",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "commodities",
+          "instrument": "Gold",
+          "direction": "down",
+          "magnitude": "1.5 to 3%",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Gold is likely to continue falling as the dollar remains strong.",
+          "detail": "The stronger dollar reduces gold's appeal as a non-yielding asset, leading to continued downward pressure on prices."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US exporters",
+          "direction": "down",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "US exporters may face headwinds due to a stronger dollar impacting their competitiveness.",
+          "detail": "As the dollar strengthens, US exporters could see reduced demand overseas, impacting their stock performance."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "Emerging market currencies",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Emerging market currencies might weaken as investors seek the safety of the dollar.",
+          "detail": "The stronger dollar could lead to capital outflows from emerging markets, pressuring their currencies."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors might underestimate the ripple effects of a strong dollar on global trade balances and the potential for emerging market distress.",
+        "detail": "The market may not fully appreciate the broader impact of a strong dollar on global trade dynamics and emerging market vulnerabilities, which could lead to more significant economic adjustments."
+      },
+      "falsifiers": [
+        "The dollar weakens unexpectedly.",
+        "Gold prices rebound due to safe-haven demand.",
+        "The Fed signals a dovish shift."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short Gold",
+          "plain": "Sell gold futures to profit from expected continued price declines due to a strong dollar.",
+          "instrument": "Gold futures",
+          "risk": "Gold prices could rise if geopolitical tensions increase, boosting safe-haven demand."
+        }
+      ],
+      "watchNext": [
+        "Upcoming Fed meetings for policy direction.",
+        "Emerging market central bank responses.",
+        "US trade data releases."
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    }
+  ],
+  "diagnostics": {
+    "articlesIngested": 159,
+    "clustersConsidered": 25,
+    "feeds": [
+      {
+        "id": "fed",
+        "name": "Federal Reserve",
+        "ok": true,
+        "parsed": 20,
+        "fresh": 0,
+        "ms": 122,
+        "error": null
+      },
+      {
+        "id": "fed-fomc",
+        "name": "Federal Reserve (Monetary)",
+        "ok": true,
+        "parsed": 15,
+        "fresh": 0,
+        "ms": 87,
+        "error": null
+      },
+      {
+        "id": "ecb",
+        "name": "European Central Bank",
+        "ok": true,
+        "parsed": 15,
+        "fresh": 2,
+        "ms": 293,
+        "error": null
+      },
+      {
+        "id": "boe",
+        "name": "Bank of England",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 418,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "imf",
+        "name": "IMF",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 104,
+        "error": "HTTP 429"
+      },
+      {
+        "id": "bls",
+        "name": "US Bureau of Labor Statistics",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 71,
+        "error": "HTTP 403"
+      },
+      {
+        "id": "eia",
+        "name": "US EIA",
+        "ok": true,
+        "parsed": 18,
+        "fresh": 0,
+        "ms": 112,
+        "error": null
+      },
+      {
+        "id": "mw-top",
+        "name": "MarketWatch",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 67,
+        "error": null
+      },
+      {
+        "id": "mw-pulse",
+        "name": "MarketWatch Market Pulse",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 0,
+        "ms": 67,
+        "error": null
+      },
+      {
+        "id": "mw-rt",
+        "name": "MarketWatch Real-time",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 0,
+        "ms": 64,
+        "error": null
+      },
+      {
+        "id": "wsj-markets",
+        "name": "WSJ Markets",
+        "ok": true,
+        "parsed": 61,
+        "fresh": 32,
+        "ms": 69,
+        "error": null
+      },
+      {
+        "id": "wsj-world",
+        "name": "WSJ World",
+        "ok": true,
+        "parsed": 72,
+        "fresh": 23,
+        "ms": 71,
+        "error": null
+      },
+      {
+        "id": "yahoo-fin",
+        "name": "Yahoo Finance",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 103,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "cnbc-top",
+        "name": "CNBC",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 29,
+        "ms": 238,
+        "error": null
+      },
+      {
+        "id": "cnbc-econ",
+        "name": "CNBC Economy",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 3,
+        "ms": 161,
+        "error": null
+      },
+      {
+        "id": "ft",
+        "name": "Financial Times",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 1079,
+        "error": null
+      },
+      {
+        "id": "bbc-biz",
+        "name": "BBC Business",
+        "ok": true,
+        "parsed": 54,
+        "fresh": 15,
+        "ms": 207,
+        "error": null
+      },
+      {
+        "id": "guardian-biz",
+        "name": "Guardian Business",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 88,
+        "error": "HTTP 403"
+      },
+      {
+        "id": "inv-fx",
+        "name": "Investing.com FX",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 5,
+        "ms": 156,
+        "error": null
+      },
+      {
+        "id": "inv-cmdty",
+        "name": "Investing.com Commodities",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 141,
+        "error": null
+      },
+      {
+        "id": "inv-econ",
+        "name": "Investing.com Economy",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 128,
+        "error": null
+      },
+      {
+        "id": "inv-bonds",
+        "name": "Investing.com Bonds",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 282,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "inv-stock",
+        "name": "Investing.com Equities",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 139,
+        "error": null
+      }
+    ],
+    "marketProviders": [
+      {
+        "provider": "stooq",
+        "ok": false,
+        "count": 0,
+        "ms": 315,
+        "error": "Error: HTTP 404"
+      },
+      {
+        "provider": "yahoo",
+        "ok": true,
+        "count": 2,
+        "ms": 118,
+        "error": null
+      },
+      {
+        "provider": "fred",
+        "ok": false,
+        "count": 0,
+        "ms": 0,
+        "error": "no rows"
+      }
+    ],
+    "usage": {
+      "calls": 6,
+      "inputTokens": 12587,
+      "outputTokens": 5903,
+      "estimatedCostUsd": 0.0905
+    },
+    "runtimeMs": 22396
+  },
+  "scorecardSummary": {
+    "total": 57,
+    "open": 22,
+    "flat": 2,
+    "hits": 13,
+    "misses": 20,
+    "settled": 33,
+    "hitRate": 39.4,
+    "byClass": {
+      "rates": {
+        "hits": 4,
+        "total": 10,
+        "rate": 40
+      },
+      "commodities": {
+        "hits": 1,
+        "total": 3,
+        "rate": 33.3
+      },
+      "fx": {
+        "hits": 1,
+        "total": 2,
+        "rate": 50
+      },
+      "vol": {
+        "hits": 4,
+        "total": 7,
+        "rate": 57.1
+      },
+      "credit": {
+        "hits": 1,
+        "total": 1,
+        "rate": 100
+      },
+      "equities": {
+        "hits": 2,
+        "total": 10,
+        "rate": 20
+      }
+    },
+    "byConviction": {
+      "3": {
+        "hits": 10,
+        "total": 23,
+        "rate": 43.5
+      },
+      "4": {
+        "hits": 3,
+        "total": 10,
+        "rate": 30
+      }
+    }
+  }
+}

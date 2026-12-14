@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:53:21.915Z",
+  "updatedAt": "2026-12-14T22:22:53.741Z",
   "calls": [
     {
       "id": "demo-1",
@@ -252,7 +252,14 @@
       "entryValue": 99.355,
       "entryDisplay": "99.36",
       "openedAt": "2026-09-14T05:21:45.959Z",
-      "status": "open"
+      "status": "hit",
+      "markValue": 105.908,
+      "markDisplay": "105.91",
+      "moveAbs": 6.552999999999997,
+      "movePct": 6.595541241004475,
+      "moveDisplay": "+6.60%",
+      "outcome": "Dollar index up +6.60% vs called up",
+      "settledAt": "2026-12-14T22:22:53.740Z"
     },
     {
       "id": "2026-09-14-fed-rate-hikes-won-t-bring-down-gas-prices-why-the-bond-mark:spx",
@@ -985,7 +992,14 @@
       "entryValue": 25082.201,
       "entryDisplay": "25,082",
       "openedAt": "2026-11-25T15:30:26.216Z",
-      "status": "open"
+      "status": "miss",
+      "markValue": 25951.63,
+      "markDisplay": "25,952",
+      "moveAbs": 869.4290000000001,
+      "movePct": 3.46631860577148,
+      "moveDisplay": "+3.47%",
+      "outcome": "Nasdaq 100 up +3.47% vs called down",
+      "settledAt": "2026-12-14T22:22:53.740Z"
     },
     {
       "id": "2026-11-25-fed-s-preferred-inflation-gauge-accelerated-to-3-8-in-octobe:vix",
@@ -1043,7 +1057,14 @@
       "entryValue": 25082.201,
       "entryDisplay": "25,082",
       "openedAt": "2026-11-25T15:30:26.216Z",
-      "status": "open"
+      "status": "hit",
+      "markValue": 25951.63,
+      "markDisplay": "25,952",
+      "moveAbs": 869.4290000000001,
+      "movePct": 3.46631860577148,
+      "moveDisplay": "+3.47%",
+      "outcome": "Nasdaq 100 up +3.47% vs called up",
+      "settledAt": "2026-12-14T22:22:53.740Z"
     },
     {
       "id": "2026-11-25-treasury-yields-extend-fall-after-u-s-data-flurry:vix",
@@ -1084,7 +1105,14 @@
       "entryValue": 25082.201,
       "entryDisplay": "25,082",
       "openedAt": "2026-11-25T15:30:26.216Z",
-      "status": "open"
+      "status": "miss",
+      "markValue": 25951.63,
+      "markDisplay": "25,952",
+      "moveAbs": 869.4290000000001,
+      "movePct": 3.46631860577148,
+      "moveDisplay": "+3.47%",
+      "outcome": "Nasdaq 100 up +3.47% vs called down",
+      "settledAt": "2026-12-14T22:22:53.740Z"
     },
     {
       "id": "2026-11-25-the-morning-risk-report-china-s-huawei-convicted-of-fraud-in:vix",
@@ -1142,6 +1170,74 @@
       "entryValue": 25.84,
       "entryDisplay": "25.84",
       "openedAt": "2026-12-10T20:46:45.966Z",
+      "status": "open"
+    },
+    {
+      "id": "2026-12-14-gold-futures-extend-losses-on-fed-outlook-strong-u-s-dollar:dxy",
+      "storyId": "2026-12-14-gold-futures-extend-losses-on-fed-outlook-strong-u-s-dollar",
+      "instrumentKey": "dxy",
+      "instrumentLabel": "Dollar index",
+      "assetClass": "fx",
+      "direction": "up",
+      "statedDirection": "up",
+      "magnitude": "0.5% to 1%",
+      "horizon": "days",
+      "conviction": 3,
+      "rationale": "The US dollar is expected to strengthen further as interest rates rise.",
+      "entryValue": 105.908,
+      "entryDisplay": "105.91",
+      "openedAt": "2026-12-14T22:22:53.741Z",
+      "status": "open"
+    },
+    {
+      "id": "2026-12-14-u-s-treasury-yield-spread-narrows-to-two-year-low-on-prospec:ndx",
+      "storyId": "2026-12-14-u-s-treasury-yield-spread-narrows-to-two-year-low-on-prospec",
+      "instrumentKey": "ndx",
+      "instrumentLabel": "Nasdaq 100",
+      "assetClass": "equities",
+      "direction": "down",
+      "statedDirection": "down",
+      "magnitude": "1 to 2%",
+      "horizon": "days",
+      "conviction": 3,
+      "rationale": "Tech stocks may fall as higher rates make future earnings less attractive.",
+      "entryValue": 25951.63,
+      "entryDisplay": "25,952",
+      "openedAt": "2026-12-14T22:22:53.741Z",
+      "status": "open"
+    },
+    {
+      "id": "2026-12-14-u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow:ndx",
+      "storyId": "2026-12-14-u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow",
+      "instrumentKey": "ndx",
+      "instrumentLabel": "Nasdaq 100",
+      "assetClass": "equities",
+      "direction": "down",
+      "statedDirection": "down",
+      "magnitude": "2% to 4%",
+      "horizon": "weeks",
+      "conviction": 4,
+      "rationale": "Tech stocks are likely to continue falling due to investor concerns and higher rates.",
+      "entryValue": 25951.63,
+      "entryDisplay": "25,952",
+      "openedAt": "2026-12-14T22:22:53.741Z",
+      "status": "open"
+    },
+    {
+      "id": "2026-12-14-u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow:dxy",
+      "storyId": "2026-12-14-u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow",
+      "instrumentKey": "dxy",
+      "instrumentLabel": "Dollar index",
+      "assetClass": "fx",
+      "direction": "up",
+      "statedDirection": "up",
+      "magnitude": "0.5% to 1%",
+      "horizon": "weeks",
+      "conviction": 3,
+      "rationale": "The US dollar could strengthen as higher rates attract capital.",
+      "entryValue": 105.908,
+      "entryDisplay": "105.91",
+      "openedAt": "2026-12-14T22:22:53.741Z",
       "status": "open"
     }
   ]
