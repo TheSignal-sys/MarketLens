@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:04:12.932Z",
+  "updatedAt": "2026-12-16T15:55:35.526Z",
   "calls": [
     {
       "id": "demo-1",
@@ -550,7 +550,14 @@
       "entryValue": 89.6,
       "entryDisplay": "89.60",
       "openedAt": "2026-11-05T13:07:07.598Z",
-      "status": "open"
+      "status": "miss",
+      "markValue": 78.05,
+      "markDisplay": "78.05",
+      "moveAbs": -11.549999999999997,
+      "movePct": -12.890624999999996,
+      "moveDisplay": "-12.89%",
+      "outcome": "WTI crude down -12.89% vs called up",
+      "settledAt": "2026-12-16T15:55:35.526Z"
     },
     {
       "id": "2026-11-09-dow-futures-rally-600-points-as-oil-prices-drop-traders-brac:spx",
@@ -615,7 +622,14 @@
       "entryValue": 4090.4,
       "entryDisplay": "4090.40",
       "openedAt": "2026-11-10T10:01:49.660Z",
-      "status": "open"
+      "status": "miss",
+      "markValue": 3647.5,
+      "markDisplay": "3647.50",
+      "moveAbs": -442.9000000000001,
+      "movePct": -10.827791902992374,
+      "moveDisplay": "-10.83%",
+      "outcome": "Gold down -10.83% vs called up",
+      "settledAt": "2026-12-16T15:55:35.526Z"
     },
     {
       "id": "2026-11-10-gold-holds-above-4-100-on-softer-dollar-oil-prices:gold",
@@ -632,7 +646,14 @@
       "entryValue": 4090.4,
       "entryDisplay": "4090.40",
       "openedAt": "2026-11-10T10:01:49.660Z",
-      "status": "open"
+      "status": "miss",
+      "markValue": 3647.5,
+      "markDisplay": "3647.50",
+      "moveAbs": -442.9000000000001,
+      "movePct": -10.827791902992374,
+      "moveDisplay": "-10.83%",
+      "outcome": "Gold down -10.83% vs called up",
+      "settledAt": "2026-12-16T15:55:35.526Z"
     },
     {
       "id": "2026-11-10-a-key-report-for-where-inflation-stood-in-october-comes-out-:gold",
@@ -649,7 +670,14 @@
       "entryValue": 4090.4,
       "entryDisplay": "4090.40",
       "openedAt": "2026-11-10T10:01:49.660Z",
-      "status": "open"
+      "status": "hit",
+      "markValue": 3647.5,
+      "markDisplay": "3647.50",
+      "moveAbs": -442.9000000000001,
+      "movePct": -10.827791902992374,
+      "moveDisplay": "-10.83%",
+      "outcome": "Gold down -10.83% vs called down",
+      "settledAt": "2026-12-16T15:55:35.526Z"
     },
     {
       "id": "2026-11-10-the-stock-market-rally-keeps-spreading-beyond-big-tech-octob:gold",
@@ -666,7 +694,14 @@
       "entryValue": 4090.4,
       "entryDisplay": "4090.40",
       "openedAt": "2026-11-10T10:01:49.660Z",
-      "status": "open"
+      "status": "miss",
+      "markValue": 3647.5,
+      "markDisplay": "3647.50",
+      "moveAbs": -442.9000000000001,
+      "movePct": -10.827791902992374,
+      "moveDisplay": "-10.83%",
+      "outcome": "Gold down -10.83% vs called up",
+      "settledAt": "2026-12-16T15:55:35.526Z"
     },
     {
       "id": "2026-11-13-nvidia-scandal-howard-lutnick-under-pressure-over-alleged-la:vix",
@@ -1245,6 +1280,74 @@
       "entryValue": 105.908,
       "entryDisplay": "105.91",
       "openedAt": "2026-12-14T22:22:53.741Z",
+      "status": "open"
+    },
+    {
+      "id": "2026-12-16-gold-weighed-down-by-interest-rates-outlook:gold",
+      "storyId": "2026-12-16-gold-weighed-down-by-interest-rates-outlook",
+      "instrumentKey": "gold",
+      "instrumentLabel": "Gold",
+      "assetClass": "commodities",
+      "direction": "down",
+      "statedDirection": "down",
+      "magnitude": "2 to 4%",
+      "horizon": "weeks",
+      "conviction": 4,
+      "rationale": "Gold prices are likely to continue declining as rate hike expectations grow.",
+      "entryValue": 3647.5,
+      "entryDisplay": "3647.50",
+      "openedAt": "2026-12-16T15:55:35.526Z",
+      "status": "open"
+    },
+    {
+      "id": "2026-12-16-gold-prices-drop-amid-firmer-dollar-fed-rate-hike-expectatio:gold",
+      "storyId": "2026-12-16-gold-prices-drop-amid-firmer-dollar-fed-rate-hike-expectatio",
+      "instrumentKey": "gold",
+      "instrumentLabel": "Gold",
+      "assetClass": "commodities",
+      "direction": "down",
+      "statedDirection": "down",
+      "magnitude": "2.5 to 4%",
+      "horizon": "days",
+      "conviction": 4,
+      "rationale": "Gold prices are likely to continue falling as the dollar remains strong.",
+      "entryValue": 3647.5,
+      "entryDisplay": "3647.50",
+      "openedAt": "2026-12-16T15:55:35.526Z",
+      "status": "open"
+    },
+    {
+      "id": "2026-12-16-the-dow-and-nasdaq-have-erased-their-2026-gains-these-market:gold",
+      "storyId": "2026-12-16-the-dow-and-nasdaq-have-erased-their-2026-gains-these-market",
+      "instrumentKey": "gold",
+      "instrumentLabel": "Gold",
+      "assetClass": "commodities",
+      "direction": "down",
+      "statedDirection": "down",
+      "magnitude": "3 to 5%",
+      "horizon": "weeks",
+      "conviction": 3,
+      "rationale": "Gold prices may fall as higher rates make non-yielding assets less attractive.",
+      "entryValue": 3647.5,
+      "entryDisplay": "3647.50",
+      "openedAt": "2026-12-16T15:55:35.526Z",
+      "status": "open"
+    },
+    {
+      "id": "2026-12-16-oil-futures-pick-up-from-four-month-lows:wti",
+      "storyId": "2026-12-16-oil-futures-pick-up-from-four-month-lows",
+      "instrumentKey": "wti",
+      "instrumentLabel": "WTI crude",
+      "assetClass": "commodities",
+      "direction": "up",
+      "statedDirection": "up",
+      "magnitude": "1.5 to 3%",
+      "horizon": "days",
+      "conviction": 4,
+      "rationale": "Oil prices are likely to rise further as geopolitical risks persist.",
+      "entryValue": 78.05,
+      "entryDisplay": "78.05",
+      "openedAt": "2026-12-16T15:55:35.526Z",
       "status": "open"
     }
   ]
