@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:22:53.741Z",
+  "updatedAt": "2026-12-16T01:04:12.932Z",
   "calls": [
     {
       "id": "demo-1",
@@ -1170,7 +1170,14 @@
       "entryValue": 25.84,
       "entryDisplay": "25.84",
       "openedAt": "2026-12-10T20:46:45.966Z",
-      "status": "open"
+      "status": "miss",
+      "markValue": 25.4,
+      "markDisplay": "25.4",
+      "moveAbs": -0.4400000000000013,
+      "movePct": -1.7027863777089833,
+      "moveDisplay": "-1.70%",
+      "outcome": "VIX down -1.70% vs called up",
+      "settledAt": "2026-12-16T01:04:12.931Z"
     },
     {
       "id": "2026-12-14-gold-futures-extend-losses-on-fed-outlook-strong-u-s-dollar:dxy",
