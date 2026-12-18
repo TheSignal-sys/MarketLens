@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "date": "2026-12-17",
-  "dateLabel": "Thursday, 17 December 2026",
-  "generatedAt": "2026-12-17T11:37:07.817Z",
+  "date": "2026-12-18",
+  "dateLabel": "Friday, 18 December 2026",
+  "generatedAt": "2026-12-18T08:05:26.783Z",
   "model": "openai/gpt-4o",
   "marketRead": {
-    "headline": "Central Banks' Rate Decisions Dominate Markets",
-    "body": "Investors are focused on upcoming rate decisions from the ECB and BoE, which could impact bond yields and currency values. The EU-India trade deal may shift global trade dynamics, potentially affecting currency markets. Gold's slight rebound suggests uncertainty around central bank actions and their impact on inflation expectations.",
-    "regime": "central bank policy uncertainty"
+    "headline": "Central banks drive global rate adjustments",
+    "body": "The Bank of Japan's rate hike to a 31-year high signals a shift in global monetary policy, potentially affecting bond yields and currency valuations. European central banks are showing hesitation on further rate hikes, which could stabilise the euro and impact European equities. Tech stocks are rebounding as AI investments regain momentum, influencing broader equity markets.",
+    "regime": "central bank policy shifts"
   },
   "snapshot": {
     "quotes": [
@@ -16,24 +16,11 @@
         "label": "S&P 500",
         "group": "equities",
         "unit": "index",
-        "value": 6974.08,
-        "display": "6,974",
-        "change": -283.9899999999998,
-        "changePct": -3.9127481548125025,
-        "changeDisplay": "-3.91%",
-        "asOf": "2026-12-16",
-        "provider": "yahoo"
-      },
-      {
-        "key": "gold",
-        "label": "Gold",
-        "group": "commodities",
-        "unit": "usd",
-        "value": 3692.6,
-        "display": "3692.60",
-        "change": 3,
-        "changePct": 0.08130962705984389,
-        "changeDisplay": "+0.08%",
+        "value": 7196.6,
+        "display": "7,197",
+        "change": 150.03000000000065,
+        "changePct": 2.129120976588619,
+        "changeDisplay": "+2.13%",
         "asOf": "2026-12-17",
         "provider": "yahoo"
       }
@@ -43,202 +30,212 @@
         "provider": "stooq",
         "ok": false,
         "count": 0,
-        "ms": 393,
+        "ms": 509,
         "error": "Error: HTTP 404"
       },
       {
         "provider": "yahoo",
         "ok": true,
-        "count": 2,
-        "ms": 134,
+        "count": 1,
+        "ms": 95,
         "error": null
       },
       {
         "provider": "fred",
         "ok": false,
         "count": 0,
-        "ms": 0,
+        "ms": 1,
         "error": "no rows"
       }
     ],
-    "fetchedAt": "2026-12-17T11:36:48.003Z"
+    "fetchedAt": "2026-12-18T08:05:01.764Z"
   },
   "stories": [
     {
-      "id": "2026-12-17-treasury-european-bond-yields-rise-ahead-of-boe-ecb-rate-dec",
+      "id": "2026-12-18-japan-raises-rates-to-fresh-31-year-high-as-core-inflation-s",
       "rank": 1,
-      "editorNote": "Central bank rate decisions are crucial for multiple asset classes, including equities, bonds, and currencies.",
+      "editorNote": "The Bank of Japan's rate hike is a significant policy shift with wide-ranging effects on rates, currencies, and commodities.",
       "materiality": {
-        "score": 76.1,
+        "score": 77,
         "components": {
-          "corroboration": 21,
+          "corroboration": 30,
           "authority": 13,
-          "breadth": 13.5,
-          "salience": 18.7,
-          "recency": 9.9
+          "breadth": 9,
+          "salience": 15.3,
+          "recency": 9.7
         },
-        "distinctSources": 2,
+        "distinctSources": 4,
         "salienceTerms": [
-          "ecb",
-          "treasury",
-          "euro"
+          "bank of japan",
+          "inflation"
         ]
       },
       "sources": [
-        "WSJ Markets",
+        "CNBC",
+        "CNBC Economy",
+        "Financial Times",
         "Investing.com Economy"
       ],
       "links": [
         {
-          "name": "WSJ Markets",
-          "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
-          "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year"
+        },
+        {
+          "name": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year"
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+          "title": "Bank of Japan raises rates to 31-year high"
         },
         {
           "name": "Investing.com Economy",
-          "url": "https://www.investing.com/news/economy-news/tech-bounce-lifts-stocks-ahead-of-ecb-boe-rate-decisions-5092134",
-          "title": "Tech bounce lifts stocks ahead of ECB, BoE rate decisions"
+          "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498",
+          "title": "Bank of Japan raises rates to 31-year high, signals more hikes"
         }
       ],
       "headlines": [
-        "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
-        "Tech bounce lifts stocks ahead of ECB, BoE rate decisions"
+        "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+        "Bank of Japan raises rates to 31-year high",
+        "Bank of Japan raises rates to 31-year high, signals more hikes"
       ],
-      "newestAt": "2026-12-17T11:08:19.000Z",
-      "headline": "Bond Yields Rise as Tech Stocks Rebound Pre-ECB and BoE Decisions",
-      "standfirst": "U.S. Treasury and European bond yields increased as tech stocks rallied.",
+      "newestAt": "2026-12-18T07:00:25.000Z",
+      "headline": "Bank of Japan's Rate Hike Signals Global Policy Shift",
+      "standfirst": "The Bank of Japan raised interest rates to a 31-year high amid rising inflation.",
       "classification": {
         "eventType": "monetary-policy",
         "pricedIn": "partly-priced",
-        "pricedInRationale": "The market anticipated some yield movement due to upcoming central bank decisions, but the tech rally added an unexpected boost.",
-        "persistence": "days",
+        "pricedInRationale": "The market had anticipated some tightening, but the scale and signal for further hikes were unexpected.",
+        "persistence": "weeks",
         "regionFocus": [
-          "US",
-          "Europe"
+          "Japan",
+          "Global"
         ]
       },
       "whatHappened": {
-        "plain": "U.S. Treasury and European bond yields rose as investors shifted funds into tech stocks, anticipating central bank rate decisions. The tech sector's recovery reduced demand for the safety of bonds.",
-        "whyItMatters": "Bond yields influence borrowing costs and investment returns across the economy, affecting everything from mortgages to corporate financing.",
-        "detail": "The rise in bond yields reflects a shift in investor sentiment towards riskier assets, driven by expectations of stable or rising interest rates from the ECB and BoE."
+        "plain": "The Bank of Japan increased interest rates to their highest level in 31 years due to a rise in inflation. This is a significant move because it suggests a shift away from Japan's long-standing low-rate policy.",
+        "whyItMatters": "Investors should care because this change affects global interest rates, currency values, and potentially economic growth.",
+        "detail": "The rate hike reflects Japan's response to rising core inflation, aiming to stabilize prices by tightening monetary policy."
       },
       "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Other central banks may reconsider their rate policies.",
+              "detail": "The BOJ's move could prompt other central banks to reassess their stance, particularly if inflation pressures appear more persistent."
+            }
+          ],
+          "endpoint": "Global central banks",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "The yen strengthens against other currencies.",
+              "detail": "Higher rates increase the yen's yield, attracting investors and boosting its value."
+            },
+            {
+              "plain": "Japanese exports become more expensive.",
+              "detail": "A stronger yen raises the cost of Japanese goods abroad, potentially reducing export competitiveness."
+            }
+          ],
+          "endpoint": "Japanese exporters",
+          "strength": "moderate"
+        },
         {
           "channel": "discount-rate",
           "links": [
             {
-              "plain": "Bond yields rise as investors sell bonds.",
-              "detail": "Investors move out of bonds, pushing yields higher due to reduced demand."
-            },
-            {
-              "plain": "Higher yields increase borrowing costs for companies.",
-              "detail": "As bond yields form the benchmark for corporate debt, rising yields make new borrowing more expensive."
+              "plain": "Global bond yields rise.",
+              "detail": "Japan's rate hike raises the baseline yield, prompting a reassessment of global bond valuations."
             }
           ],
-          "endpoint": "corporate borrowers",
+          "endpoint": "Global bond markets",
           "strength": "strong"
-        },
-        {
-          "channel": "positioning",
-          "links": [
-            {
-              "plain": "Tech stocks rally as investors anticipate positive outcomes from central banks.",
-              "detail": "Investors increase exposure to tech stocks, expecting ECB and BoE to maintain accommodative policies."
-            },
-            {
-              "plain": "This rally reduces demand for bonds as a safe haven.",
-              "detail": "The shift towards equities decreases bond demand, further lifting yields."
-            }
-          ],
-          "endpoint": "equity investors",
-          "strength": "moderate"
         }
       ],
       "assetImpacts": [
         {
-          "assetClass": "rates",
-          "instrument": "US 10-year Treasury yield",
+          "assetClass": "fx",
+          "instrument": "Japanese yen",
           "direction": "up",
-          "magnitude": "5 to 10 basis points",
-          "horizon": "days",
+          "magnitude": "2 to 3%",
+          "horizon": "weeks",
           "conviction": 4,
           "order": 1,
-          "plain": "US 10-year Treasury yields are likely to increase due to reduced bond demand.",
-          "detail": "The tech stock rally and anticipation of central bank decisions are driving yields higher, as investors reduce bond holdings."
+          "plain": "The yen is likely to appreciate due to higher interest rates.",
+          "detail": "The BOJ's rate increase enhances the yen's return, attracting foreign capital and lifting its value."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "Global bond yields",
+          "direction": "up",
+          "magnitude": "10 to 20 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Bond yields globally may rise as investors adjust to higher rates.",
+          "detail": "Japan's policy shift signals a potential global trend, prompting investors to demand higher yields."
         },
         {
           "assetClass": "equities",
-          "instrument": "Tech sector stocks",
-          "direction": "up",
-          "magnitude": "2 to 4%",
-          "horizon": "days",
-          "conviction": 3,
-          "order": 1,
-          "plain": "Tech stocks are expected to rise as investors anticipate favourable central bank decisions.",
-          "detail": "Expectations of continued low rates from ECB and BoE support tech sector valuations, drawing investor interest."
-        },
-        {
-          "assetClass": "credit",
-          "instrument": "Corporate bonds",
-          "direction": "wider",
-          "magnitude": "10 to 20 basis points",
-          "horizon": "days",
+          "instrument": "Japanese exporters",
+          "direction": "down",
+          "magnitude": "3 to 5%",
+          "horizon": "weeks",
           "conviction": 3,
           "order": 2,
-          "plain": "Corporate bond spreads may widen as higher Treasury yields increase borrowing costs.",
-          "detail": "Rising benchmark yields lift corporate bond spreads, reflecting higher risk premiums demanded by investors."
+          "plain": "Shares in Japanese exporters might fall as a stronger yen hurts competitiveness.",
+          "detail": "A stronger yen increases export costs, potentially reducing profits for companies reliant on foreign sales."
         }
       ],
       "whatMarketMisses": {
-        "plain": "Investors may underestimate the potential for central banks to signal tighter future policy, which could further lift bond yields.",
-        "detail": "The market might not fully price in the risk of hawkish signals from the ECB or BoE, which could prompt a sharper rise in yields."
+        "plain": "Investors may underestimate the ripple effect of Japan's rate hike on emerging markets, where debt is often denominated in foreign currencies.",
+        "detail": "The yen's appreciation and higher global rates could strain emerging markets with significant foreign debt, leading to broader financial instability."
       },
       "falsifiers": [
-        "ECB or BoE unexpectedly cut rates",
-        "Tech stocks reverse gains significantly",
-        "Bond yields fall despite stable central bank outlook"
+        "Global inflation trends reverse, reducing the need for further rate hikes.",
+        "The yen weakens despite the rate hike, due to stronger moves in other currencies."
       ],
       "tradeExpression": [
         {
-          "idea": "Short US Treasuries",
-          "plain": "Sell US Treasuries to profit from rising yields driven by reduced bond demand.",
-          "instrument": "Short futures",
-          "risk": "If central banks signal dovish policies, yields may fall, causing losses."
+          "idea": "Long USD/JPY",
+          "plain": "Buy USD/JPY to profit from potential yen appreciation due to higher Japanese rates.",
+          "instrument": "FX spot or futures",
+          "risk": "The yen could weaken if global conditions change unexpectedly."
         }
       ],
       "watchNext": [
-        "ECB rate decision",
-        "BoE rate decision",
-        "US economic data releases"
+        "Next BOJ meeting for further rate guidance",
+        "Global inflation data releases",
+        "Emerging market debt performance"
       ],
       "glossary": [
         {
           "term": "basis point",
           "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        },
-        {
-          "term": "yield",
-          "plain": "The income return on an investment, expressed as a percentage of the investment's cost."
-        },
-        {
-          "term": "spread",
-          "plain": "The difference in yield between two different bonds, often reflecting credit risk."
         }
       ],
       "confidence": 3
     },
     {
-      "id": "2026-12-17-europe-s-major-central-banks-poised-to-follow-the-fed-with-y",
+      "id": "2026-12-18-europe-s-major-central-banks-poised-to-follow-the-fed-with-y",
       "rank": 2,
-      "editorNote": "The expectation of rate hikes by European central banks could significantly influence currency and bond markets.",
+      "editorNote": "European central banks' cooling on rate hikes affects rates and FX markets, with implications for European economic stability.",
       "materiality": {
-        "score": 69.8,
+        "score": 68.2,
         "components": {
           "corroboration": 21,
           "authority": 13,
           "breadth": 9,
           "salience": 20,
-          "recency": 6.8
+          "recency": 5.2
         },
         "distinctSources": 2,
         "salienceTerms": [
@@ -250,14 +247,14 @@
         ]
       },
       "sources": [
-        "CNBC",
+        "WSJ World",
         "CNBC Economy"
       ],
       "links": [
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-          "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes"
+          "name": "WSJ World",
+          "url": "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c?mod=rss_worldnews",
+          "title": "Why Europe’s Central Banks Are Cooling on Rate Hikes"
         },
         {
           "name": "CNBC Economy",
@@ -266,458 +263,141 @@
         }
       ],
       "headlines": [
+        "Why Europe’s Central Banks Are Cooling on Rate Hikes",
         "Europe’s major central banks poised to follow the Fed with year-end rate hikes"
       ],
-      "newestAt": "2026-12-17T00:01:01.000Z",
-      "headline": "European Rate Hikes to Pressure Bonds and Strengthen Euro",
-      "standfirst": "The Bank of England and ECB are expected to raise rates, impacting bonds and currencies.",
+      "newestAt": "2026-12-17T14:52:00.000Z",
+      "headline": "European Rate Hikes Signal Central Banks' Cautious Stance",
+      "standfirst": "The Bank of England and ECB plan modest rate hikes, reflecting a cautious approach.",
       "classification": {
         "eventType": "monetary-policy",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "Markets have anticipated the hikes but may not fully reflect the impact on future policy paths.",
+        "pricedIn": "expected",
+        "pricedInRationale": "Markets anticipated the rate hikes, as signaled by recent central bank communications.",
         "persistence": "weeks",
         "regionFocus": [
           "Europe"
         ]
       },
       "whatHappened": {
-        "plain": "The Bank of England and the European Central Bank are expected to increase interest rates by a quarter-point each. This will raise their key rates to 4.25% and 2.75%, respectively.",
-        "whyItMatters": "These rate hikes can influence borrowing costs and currency values, affecting economic growth and trade.",
-        "detail": "The anticipated rate hikes are part of ongoing efforts to combat inflation, impacting bond yields and currency exchange rates."
+        "plain": "The Bank of England and the European Central Bank are expected to raise interest rates by a quarter point each. This will bring their key rates to 4.25% and 2.75%, respectively.",
+        "whyItMatters": "These rate hikes indicate central banks' cautious stance amid economic uncertainties, impacting borrowing costs and currency values.",
+        "detail": "The expected rate hikes reflect a balance between controlling inflation and supporting growth, aligning with recent guidance from both central banks."
       },
       "chains": [
-        {
-          "channel": "discount-rate",
-          "links": [
-            {
-              "plain": "Higher rates increase government bond yields.",
-              "detail": "The rate hikes will push up the benchmark yields, as investors demand higher returns on government bonds."
-            },
-            {
-              "plain": "Rising yields make borrowing more expensive.",
-              "detail": "As government bond yields rise, the cost of borrowing for companies and consumers increases, potentially slowing economic activity."
-            }
-          ],
-          "endpoint": "bond markets",
-          "strength": "strong"
-        },
-        {
-          "channel": "fx-terms-of-trade",
-          "links": [
-            {
-              "plain": "The euro strengthens against other currencies.",
-              "detail": "Higher interest rates in the eurozone make euro-denominated assets more attractive, leading to increased demand for the currency."
-            },
-            {
-              "plain": "A stronger euro affects European exports.",
-              "detail": "As the euro appreciates, European goods become more expensive for foreign buyers, potentially reducing export volumes."
-            }
-          ],
-          "endpoint": "currency markets",
-          "strength": "moderate"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "rates",
-          "instrument": "German 10-year Bund yield",
-          "direction": "up",
-          "magnitude": "10 to 20 basis points",
-          "horizon": "days",
-          "conviction": 4,
-          "order": 1,
-          "plain": "German government bond yields are likely to rise as rates increase.",
-          "detail": "The ECB's rate hike will directly impact the German Bund yield, pushing it higher as investors adjust to the new interest rate environment."
-        },
-        {
-          "assetClass": "fx",
-          "instrument": "EUR/USD",
-          "direction": "up",
-          "magnitude": "1 to 2%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "The euro is expected to appreciate against the US dollar.",
-          "detail": "The interest rate differential between the eurozone and the US will narrow, boosting the euro as investors seek higher returns in Europe."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "European exporters",
-          "direction": "down",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Shares of European exporters may decline due to a stronger euro.",
-          "detail": "As the euro strengthens, European exporters face reduced competitiveness abroad, potentially impacting their revenue and share prices."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "Investors might underestimate the long-term impact of rate hikes on economic growth, as higher borrowing costs could slow down investment and consumer spending.",
-        "detail": "The market may not fully price in the potential drag on growth from sustained higher rates, which could dampen future economic activity."
-      },
-      "falsifiers": [
-        "If inflation data shows a significant decline, central banks may pause or reverse rate hikes.",
-        "A sudden economic downturn could force central banks to reconsider their tightening stance."
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Long EUR/USD",
-          "plain": "Buy the euro against the US dollar to benefit from expected euro appreciation.",
-          "instrument": "FX futures",
-          "risk": "If US economic data strengthens unexpectedly, the dollar could rebound, leading to losses."
-        }
-      ],
-      "watchNext": [
-        "Upcoming inflation reports in Europe and the US.",
-        "Statements from ECB and BoE officials on future policy direction."
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        },
-        {
-          "term": "yield",
-          "plain": "The return on an investment, typically expressed as an annual percentage."
-        },
-        {
-          "term": "interest rate differential",
-          "plain": "The difference in interest rates between two economies, which can influence currency exchange rates."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-17-india-and-eu-sign-mother-of-all-deals-as-trump-reshapes-glob",
-      "rank": 3,
-      "editorNote": "The EU-India trade deal introduces new dynamics in global trade, affecting currency markets and long-term trade flows.",
-      "materiality": {
-        "score": 67,
-        "components": {
-          "corroboration": 21,
-          "authority": 13,
-          "breadth": 4.5,
-          "salience": 20,
-          "recency": 8.5
-        },
-        "distinctSources": 2,
-        "salienceTerms": [
-          "tariff",
-          "war",
-          "euro"
-        ]
-      },
-      "sources": [
-        "WSJ World",
-        "BBC Business"
-      ],
-      "links": [
-        {
-          "name": "WSJ World",
-          "url": "https://www.wsj.com/world/europe/eu-india-sign-mother-of-all-deals-to-boost-trade-f3f5fda5?mod=rss_worldnews",
-          "title": "EU, India Sign &#x2018;Mother of All Deals’ to Boost Trade"
-        },
-        {
-          "name": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade"
-        }
-      ],
-      "headlines": [
-        "EU, India Sign &#x2018;Mother of All Deals’ to Boost Trade",
-        "India and EU sign 'mother of all deals' as Trump reshapes global trade"
-      ],
-      "newestAt": "2026-12-17T06:22:05.000Z",
-      "headline": "EU-India Trade Deal Shifts Global Trade Dynamics",
-      "standfirst": "India and the EU have signed a major trade agreement, affecting global trade patterns.",
-      "classification": {
-        "eventType": "geopolitical",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The market had anticipated a deal but not its full scope or immediate effects.",
-        "persistence": "lasting",
-        "regionFocus": [
-          "Europe",
-          "India",
-          "Global"
-        ]
-      },
-      "whatHappened": {
-        "plain": "India and the European Union have signed a landmark trade deal, which is being called the 'mother of all deals'. This agreement is set to open up markets between the two regions and reshape their economic ties.",
-        "whyItMatters": "This deal could alter global trade flows and impact currency markets, especially amid ongoing global trade tensions.",
-        "detail": "The EU-India trade agreement is significant as it may lead to increased trade volumes between the two regions, potentially affecting global supply chains and currency valuations."
-      },
-      "chains": [
-        {
-          "channel": "fx-terms-of-trade",
-          "links": [
-            {
-              "plain": "The EU-India deal could strengthen the Indian Rupee.",
-              "detail": "Increased trade with the EU may lead to higher demand for the Indian Rupee, appreciating its value."
-            },
-            {
-              "plain": "A stronger Rupee makes Indian exports more expensive.",
-              "detail": "As the Rupee appreciates, Indian goods become pricier for foreign buyers, potentially affecting export competitiveness."
-            }
-          ],
-          "endpoint": "Indian exporters",
-          "strength": "moderate"
-        },
-        {
-          "channel": "earnings",
-          "links": [
-            {
-              "plain": "European companies gain new market access in India.",
-              "detail": "The trade deal allows European firms to enter and expand in the Indian market, potentially boosting their revenues."
-            },
-            {
-              "plain": "Increased competition pressures Indian firms' profits.",
-              "detail": "As European companies enter the Indian market, local firms may face tighter competition, impacting their profit margins."
-            }
-          ],
-          "endpoint": "European and Indian companies",
-          "strength": "strong"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "fx",
-          "instrument": "Indian Rupee",
-          "direction": "up",
-          "magnitude": "1 to 2%",
-          "horizon": "weeks",
-          "conviction": 4,
-          "order": 1,
-          "plain": "The Indian Rupee is likely to appreciate due to increased trade flows with Europe.",
-          "detail": "The trade deal boosts demand for the Rupee as European firms increase transactions in India, supporting its appreciation."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "European exporters",
-          "direction": "up",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "European exporters may benefit from new market opportunities in India.",
-          "detail": "The trade agreement provides European companies with expanded access to Indian markets, potentially increasing their sales and stock prices."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "Indian consumer goods companies",
-          "direction": "down",
-          "magnitude": "1 to 3%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Indian consumer goods companies may face pressure from increased European competition.",
-          "detail": "With European firms entering the Indian market, local consumer goods companies may experience reduced market share and profit margins."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "Investors might underestimate the long-term impact of the deal on global supply chains, which could shift significantly as companies adjust to new trade routes.",
-        "detail": "The restructuring of supply chains due to the EU-India deal may lead to lasting changes in global trade patterns, affecting logistics and production costs."
-      },
-      "falsifiers": [
-        "A reversal or delay in the implementation of the trade deal",
-        "A significant change in US trade policy affecting EU-India trade"
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Long Indian Rupee",
-          "plain": "Buy Indian Rupee against a basket of currencies to benefit from its expected appreciation.",
-          "instrument": "fx forwards or options",
-          "risk": "A sudden change in Indian economic policy or global risk sentiment could weaken the Rupee."
-        }
-      ],
-      "watchNext": [
-        "Details on the implementation timeline of the EU-India trade deal",
-        "US trade policy developments",
-        "Central bank reactions in India and the EU"
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-17-bond-investors-aren-t-getting-paid-enough-for-deficit-risks-",
-      "rank": 4,
-      "editorNote": "Concerns about bond yields and AI debt markets highlight potential risks in fixed income investments.",
-      "materiality": {
-        "score": 65,
-        "components": {
-          "corroboration": 13,
-          "authority": 13,
-          "breadth": 9,
-          "salience": 20,
-          "recency": 10
-        },
-        "distinctSources": 1,
-        "salienceTerms": [
-          "inflation",
-          "deficit",
-          "war"
-        ]
-      },
-      "sources": [
-        "MarketWatch"
-      ],
-      "links": [
-        {
-          "name": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
-          "title": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is &#x2018;shaky,’ warns the founder of a $21 billion hedge fund"
-        }
-      ],
-      "headlines": [
-        "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is &#x2018;shaky,’ warns the founder of a $21 billion hedge fund"
-      ],
-      "newestAt": "2026-12-17T11:26:00.000Z",
-      "headline": "Bond Market Faces Pressure as Deficit Risks Rise",
-      "standfirst": "Bond investors are not being compensated enough for increasing deficit risks.",
-      "classification": {
-        "eventType": "macro-data",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The bond market has seen some adjustments, but the full impact of deficit risks is not fully reflected.",
-        "persistence": "weeks",
-        "regionFocus": [
-          "Global"
-        ]
-      },
-      "whatHappened": {
-        "plain": "A major hedge fund founder warned that bond investors are not being adequately compensated for the risks posed by rising deficits and persistent inflation. This comes amid concerns about the stability of AI-driven debt markets.",
-        "whyItMatters": "Investors may face losses if bond yields rise to reflect these risks, impacting portfolios globally.",
-        "detail": "The bond market is under scrutiny as deficits grow and inflation remains high, potentially leading to higher yields and volatility, particularly in AI-managed debt portfolios."
-      },
-      "chains": [
-        {
-          "channel": "discount-rate",
-          "links": [
-            {
-              "plain": "Bond yields may rise as investors demand more return for risk.",
-              "detail": "Increased deficit concerns push investors to require higher yields, raising the discount rate."
-            }
-          ],
-          "endpoint": "Global bond investors",
-          "strength": "strong"
-        },
         {
           "channel": "policy-reaction",
           "links": [
             {
-              "plain": "Central banks might delay rate cuts due to inflation concerns.",
-              "detail": "Persistent inflation and deficit risks could keep central banks cautious, impacting monetary policy decisions."
+              "plain": "Central banks signal a pause in aggressive rate hikes.",
+              "detail": "The modest rate increases suggest central banks might slow further hikes, awaiting more economic data."
             }
           ],
-          "endpoint": "Central banks",
+          "endpoint": "investors and borrowers",
+          "strength": "moderate"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "Euro and Pound may strengthen slightly against the Dollar.",
+              "detail": "The expected rate hikes could lead to mild appreciation in the Euro and Pound as yields become more attractive."
+            }
+          ],
+          "endpoint": "importers and exporters",
           "strength": "moderate"
         },
         {
           "channel": "credit",
           "links": [
             {
-              "plain": "Companies may face higher borrowing costs.",
-              "detail": "As bond yields rise, corporate borrowing costs increase, affecting companies with significant debt."
+              "plain": "Borrowing costs for companies may rise slightly.",
+              "detail": "Higher central bank rates increase the cost of new debt and refinancing for companies, especially those with variable-rate debt."
             }
           ],
-          "endpoint": "Highly leveraged companies",
+          "endpoint": "corporations with high debt levels",
           "strength": "strong"
         }
       ],
       "assetImpacts": [
         {
-          "assetClass": "rates",
-          "instrument": "US 10-year Treasury yield",
+          "assetClass": "fx",
+          "instrument": "Euro and Pound",
           "direction": "up",
-          "magnitude": "10 to 20 basis points",
-          "horizon": "weeks",
-          "conviction": 4,
+          "magnitude": "0.5 to 1%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The Euro and Pound are likely to gain slightly against the Dollar due to higher interest rates.",
+          "detail": "The anticipated rate hikes make the Euro and Pound more attractive, leading to modest appreciation against the Dollar."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "European government bonds",
+          "direction": "up",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "days",
+          "conviction": 3,
           "order": 1,
-          "plain": "US 10-year Treasury yields are likely to rise as investors demand higher returns for increased risks.",
-          "detail": "Deficit concerns and inflation pressures are expected to push US 10-year yields up by 10 to 20 basis points over the coming weeks."
+          "plain": "Yields on European government bonds are expected to rise slightly as rates increase.",
+          "detail": "The quarter-point rate hikes will likely push European government bond yields higher as investors adjust to the new rate environment."
         },
         {
           "assetClass": "credit",
-          "instrument": "High-yield corporate bonds",
+          "instrument": "European corporate bonds",
           "direction": "wider",
-          "magnitude": "15 to 30 basis points",
+          "magnitude": "5 to 10 basis points",
           "horizon": "weeks",
           "conviction": 3,
           "order": 2,
-          "plain": "Spreads on high-yield corporate bonds may widen as borrowing costs increase.",
-          "detail": "Rising Treasury yields and deficit concerns could lead to a 15 to 30 basis point widening in high-yield spreads."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "Financial sector stocks",
-          "direction": "down",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Financial stocks might decline as higher yields impact profitability.",
-          "detail": "Higher borrowing costs and potential delays in rate cuts could pressure financial sector earnings, leading to a 2 to 4% drop in stock prices."
+          "plain": "Credit spreads for European corporate bonds might widen as borrowing costs increase.",
+          "detail": "The increase in central bank rates could lead to wider spreads on corporate bonds as investors demand higher returns for increased risk."
         }
       ],
       "whatMarketMisses": {
-        "plain": "The market may underestimate the speed at which AI-driven debt markets could destabilize if yields rise sharply, leading to broader financial instability.",
-        "detail": "AI-managed debt portfolios might not be equipped to handle rapid yield increases, potentially causing liquidity issues and broader market disruptions."
+        "plain": "Investors may underestimate the potential for a prolonged pause in rate hikes if economic data weakens, which could lead to a shift in currency and bond market dynamics.",
+        "detail": "If upcoming economic data shows significant weakness, central banks might halt further hikes, affecting currency strength and bond yields."
       },
       "falsifiers": [
-        "Bond yields remain stable despite deficit concerns",
-        "Central banks cut rates sooner than expected",
-        "Inflation pressures ease significantly"
+        "Stronger-than-expected economic data prompting further rate hikes",
+        "A sudden rise in inflation leading to more aggressive central bank action"
       ],
       "tradeExpression": [
         {
-          "idea": "Short US Treasuries",
-          "plain": "Sell US Treasury futures to profit from expected yield increases.",
-          "instrument": "Sell US 10-year Treasury futures",
-          "risk": "Yields could fall if inflation pressures ease unexpectedly."
+          "idea": "Long Euro against Dollar",
+          "plain": "Buy Euros and sell Dollars to benefit from expected rate hikes in Europe.",
+          "instrument": "FX spot or futures",
+          "risk": "The main risk is if the ECB signals more hikes than expected, leading to a stronger Dollar."
         }
       ],
       "watchNext": [
-        "Upcoming central bank meetings",
-        "Inflation data releases",
-        "Government deficit announcements"
+        "Upcoming ECB and Bank of England meetings",
+        "European inflation and GDP data releases"
       ],
       "glossary": [
         {
           "term": "basis point",
           "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        },
-        {
-          "term": "yield",
-          "plain": "The income return on an investment, usually expressed as a percentage."
-        },
-        {
-          "term": "spread",
-          "plain": "The difference in yield between different types of bonds, indicating risk perception."
         }
       ],
       "confidence": 3
     },
     {
-      "id": "2026-12-17-gold-rebounds-but-remains-below-3-700-an-ounce",
-      "rank": 5,
-      "editorNote": "Gold's movement reflects market uncertainty regarding inflation and central bank policies, impacting commodities and inflation hedges.",
+      "id": "2026-12-18-tech-stocks-soar-as-investors-rush-back-in-to-ai",
+      "rank": 3,
+      "editorNote": "The resurgence in tech stocks driven by AI investments impacts equity markets broadly, suggesting a shift in investor sentiment.",
       "materiality": {
-        "score": 65.8,
+        "score": 58.3,
         "components": {
           "corroboration": 13,
           "authority": 13,
-          "breadth": 13.5,
-          "salience": 17,
-          "recency": 9.3
+          "breadth": 9,
+          "salience": 16.2,
+          "recency": 7.1
         },
         "distinctSources": 1,
         "salienceTerms": [
-          "treasury",
-          "gold",
+          "ppi",
+          "rally",
           "dollar"
         ]
       },
@@ -727,125 +407,432 @@
       "links": [
         {
           "name": "WSJ Markets",
-          "url": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
-          "title": "Gold Rebounds But Remains Below $3,700 an Ounce"
+          "url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9?mod=rss_markets_main",
+          "title": "Tech Stocks Soar as Investors Rush Back in to AI"
+        },
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main",
+          "title": "Tech Stocks Bounce Back"
         }
       ],
       "headlines": [
-        "Gold Rebounds But Remains Below $3,700 an Ounce"
+        "Tech Stocks Soar as Investors Rush Back in to AI",
+        "Tech Stocks Bounce Back"
       ],
-      "newestAt": "2026-12-17T09:16:00.000Z",
-      "headline": "Gold's Rebound Signals Inflation Concerns Amid Strong Dollar",
-      "standfirst": "Gold prices rose slightly but stayed below $3,700 an ounce.",
+      "newestAt": "2026-12-17T21:44:00.000Z",
+      "headline": "Tech Stocks Surge as AI Investments Drive Market Rally",
+      "standfirst": "Tech stocks have surged, with the Nasdaq jumping 4.1% due to renewed investor interest in AI.",
       "classification": {
-        "eventType": "macro-data",
+        "eventType": "flows",
         "pricedIn": "partly-priced",
-        "pricedInRationale": "The market had anticipated some impact from the strong dollar, but the extent of gold's rebound was unexpected.",
-        "persistence": "days",
+        "pricedInRationale": "The market had anticipated some recovery in tech, but the scale of AI-driven gains was larger than expected.",
+        "persistence": "weeks",
         "regionFocus": [
+          "US",
           "Global"
         ]
       },
       "whatHappened": {
-        "plain": "Gold prices increased after a recent dip caused by a strong dollar and rising Treasury yields. The price remains below $3,700 an ounce.",
-        "whyItMatters": "Gold's movement highlights ongoing market uncertainty about inflation and central bank actions, affecting commodities and inflation hedges.",
-        "detail": "Gold rebounded slightly after hitting a two-week low, influenced by the dollar's strength and higher Treasury yields. This reflects investor concerns about inflation and potential central bank policy shifts."
+        "plain": "Tech stocks have surged, with the Nasdaq jumping 4.1% over two days, marking its best stretch this year. This rally is driven by renewed investor interest in artificial intelligence.",
+        "whyItMatters": "The resurgence in tech stocks suggests a shift in investor sentiment towards AI, impacting broader equity markets.",
+        "detail": "Investors are reallocating capital into tech stocks due to optimism around AI, causing a significant rally in the Nasdaq."
       },
       "chains": [
         {
-          "channel": "policy-reaction",
+          "channel": "earnings",
           "links": [
             {
-              "plain": "Central banks may delay rate hikes due to inflation worries.",
-              "detail": "The slight rebound in gold suggests inflation concerns, which could make central banks more cautious about raising rates."
+              "plain": "Tech companies expect higher profits from AI advancements.",
+              "detail": "AI-related investments are projected to boost tech company revenues and margins, enhancing earnings outlooks."
+            },
+            {
+              "plain": "Higher tech earnings improve overall market sentiment.",
+              "detail": "Improved earnings projections in tech lift investor confidence across equity markets, driving broader market gains."
             }
           ],
-          "endpoint": "central banks",
-          "strength": "moderate"
+          "endpoint": "equity investors",
+          "strength": "strong"
         },
         {
           "channel": "discount-rate",
           "links": [
             {
-              "plain": "Higher Treasury yields make gold less attractive.",
-              "detail": "Rising Treasury yields increase the opportunity cost of holding non-yielding assets like gold."
+              "plain": "Bond yields rise as investors shift to equities.",
+              "detail": "The tech rally prompts a rotation from bonds to equities, pushing up government bond yields."
             },
             {
-              "plain": "This could lead to a temporary dip in gold prices.",
-              "detail": "As yields rise, investors may move away from gold, causing a short-term price decline."
+              "plain": "Higher bond yields increase borrowing costs for companies.",
+              "detail": "Rising yields translate into higher interest rates, affecting corporate financing conditions."
             }
           ],
-          "endpoint": "gold prices",
+          "endpoint": "corporate borrowers",
+          "strength": "moderate"
+        },
+        {
+          "channel": "positioning",
+          "links": [
+            {
+              "plain": "Investors adjust portfolios to increase tech exposure.",
+              "detail": "Portfolio rebalancing occurs as investors seek to capture gains from the tech rally, increasing tech allocations."
+            },
+            {
+              "plain": "This rebalancing creates volatility in non-tech sectors.",
+              "detail": "As capital flows into tech, other sectors experience outflows, causing price fluctuations and increased volatility."
+            }
+          ],
+          "endpoint": "non-tech sectors",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "equities",
+          "instrument": "Nasdaq Composite",
+          "direction": "up",
+          "magnitude": "3 to 5%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "The Nasdaq is likely to continue its upward trend as AI optimism remains strong.",
+          "detail": "Continued capital inflows into tech stocks should sustain the Nasdaq's rally, driven by AI investment enthusiasm."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "10 to 20 basis points",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Bond yields are expected to rise as investors move money into stocks.",
+          "detail": "The shift from bonds to equities in response to tech gains is likely to push US 10-year yields higher."
+        },
+        {
+          "assetClass": "credit",
+          "instrument": "US Corporate Bonds",
+          "direction": "wider",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Corporate bond spreads may widen as borrowing costs rise.",
+          "detail": "Higher government bond yields increase the cost of corporate borrowing, leading to wider credit spreads."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors might be underestimating the potential for regulatory pushback on AI, which could impact tech valuations.",
+        "detail": "The market may not fully price in the risk of regulatory scrutiny on AI developments, which could dampen tech sector valuations."
+      },
+      "falsifiers": [
+        "Tech earnings reports do not meet elevated expectations.",
+        "Bond yields remain stable despite equity inflows.",
+        "Regulatory actions on AI emerge sooner than anticipated."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long Nasdaq via futures",
+          "plain": "Buy Nasdaq futures to capitalize on the continued tech rally driven by AI investments.",
+          "instrument": "Nasdaq futures",
+          "risk": "A reversal in tech sentiment or unexpected regulatory hurdles could lead to losses."
+        }
+      ],
+      "watchNext": [
+        "Upcoming tech company earnings reports",
+        "Federal Reserve meeting outcomes",
+        "Regulatory announcements related to AI"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-18-federal-reserve-board-invites-comment-on-proposal-to-update-",
+      "rank": 4,
+      "editorNote": "The Federal Reserve's proposal to update banking regulations could affect financial institutions and their operational thresholds.",
+      "materiality": {
+        "score": 68.8,
+        "components": {
+          "corroboration": 13,
+          "authority": 20,
+          "breadth": 9,
+          "salience": 20,
+          "recency": 6.8
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "federal reserve",
+          "regulat",
+          "dollar"
+        ]
+      },
+      "sources": [
+        "Federal Reserve"
+      ],
+      "links": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+          "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy"
+        }
+      ],
+      "headlines": [
+        "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy"
+      ],
+      "newestAt": "2026-12-17T20:30:00.000Z",
+      "headline": "Fed's Proposal to Update Banking Thresholds May Impact Borrowing Costs",
+      "standfirst": "The Federal Reserve plans to adjust banking regulation thresholds to match economic changes.",
+      "classification": {
+        "eventType": "regulatory",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market has anticipated some regulatory adjustments but specifics of threshold changes are new.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The Federal Reserve has proposed changes to over 20 fixed-dollar thresholds in banking regulations, inviting public comment. These changes aim to align regulatory limits with the current economic environment.",
+        "whyItMatters": "Adjusting these thresholds could alter how banks operate, potentially affecting their lending practices and the broader financial system.",
+        "detail": "The Fed's proposal to update fixed-dollar thresholds reflects inflation and economic growth, impacting bank capital requirements and lending limits."
+      },
+      "chains": [
+        {
+          "channel": "credit",
+          "links": [
+            {
+              "plain": "Banks may change their lending criteria.",
+              "detail": "Adjustments to regulatory thresholds might lead banks to modify their loan approval processes, affecting credit availability."
+            },
+            {
+              "plain": "Borrowing costs could rise for consumers.",
+              "detail": "If banks tighten lending criteria, consumers may face higher interest rates on loans due to increased risk premiums."
+            }
+          ],
+          "endpoint": "Consumers and businesses seeking loans",
+          "strength": "moderate"
+        },
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Banks might see a change in profit margins.",
+              "detail": "Changes in regulatory thresholds could impact banks' net interest margins, affecting their profitability."
+            }
+          ],
+          "endpoint": "Banking sector profitability",
+          "strength": "strong"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "credit",
+          "instrument": "US corporate bond spreads",
+          "direction": "wider",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 2,
+          "plain": "Corporate bond spreads might widen as banks adjust lending practices, increasing borrowing costs.",
+          "detail": "As banks respond to new regulatory thresholds, the perceived risk in corporate lending could rise, leading to wider spreads."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US bank stocks",
+          "direction": "mixed",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Bank stocks may experience volatility as investors assess the impact of regulatory changes.",
+          "detail": "Investors will react to potential changes in bank profitability and lending practices, causing mixed movements in bank stock valuations."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate how these regulatory changes could lead to a significant shift in bank lending strategies, affecting smaller businesses' access to credit.",
+        "detail": "The market might not fully appreciate the extent to which altered thresholds could constrain small business lending, impacting growth sectors reliant on bank financing."
+      },
+      "falsifiers": [
+        "Banks do not adjust lending criteria following threshold changes.",
+        "Corporate bond spreads remain stable despite regulatory updates.",
+        "Bank profitability remains unaffected by the new thresholds."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long US bank volatility",
+          "plain": "Buy options on US bank stocks to profit from expected volatility due to regulatory changes.",
+          "instrument": "options on US bank ETFs",
+          "risk": "Bank stocks may remain stable if regulatory changes have less impact than expected."
+        }
+      ],
+      "watchNext": [
+        "Public comments on the Fed's proposal",
+        "Fed's final decision on threshold adjustments",
+        "Quarterly earnings reports from major US banks"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-18-exxonmobil-partners-reach-final-investment-decision-on-13-85",
+      "rank": 5,
+      "editorNote": "ExxonMobil's investment decision in Papua LNG has implications for commodity markets and energy sector investments.",
+      "materiality": {
+        "score": 56.1,
+        "components": {
+          "corroboration": 21,
+          "authority": 13,
+          "breadth": 9,
+          "salience": 5.1,
+          "recency": 8
+        },
+        "distinctSources": 2,
+        "salienceTerms": [
+          "lng"
+        ]
+      },
+      "sources": [
+        "WSJ Markets",
+        "WSJ World"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main",
+          "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project"
+        },
+        {
+          "name": "WSJ World",
+          "url": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_worldnews",
+          "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project"
+        }
+      ],
+      "headlines": [
+        "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project"
+      ],
+      "newestAt": "2026-12-18T00:51:00.000Z",
+      "headline": "ExxonMobil's Papua LNG Project Shifts Global Energy Dynamics",
+      "standfirst": "ExxonMobil has approved a $13.85 billion investment in the Papua LNG project.",
+      "classification": {
+        "eventType": "corporate",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some investment in LNG projects, but the scale and specifics of this project were not fully priced in.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "Global",
+          "Asia-Pacific"
+        ]
+      },
+      "whatHappened": {
+        "plain": "ExxonMobil and its partners have decided to invest $13.85 billion in the Papua LNG project. The project will produce around 6 million tons of LNG annually.",
+        "whyItMatters": "This investment could impact global LNG supply and influence energy market dynamics, affecting prices and energy sector investments.",
+        "detail": "The decision by ExxonMobil represents a significant capital commitment to LNG, highlighting the strategic importance of natural gas in the global energy mix."
+      },
+      "chains": [
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Increased LNG supply could lower global LNG prices.",
+              "detail": "The additional 6 million tons of LNG annually may exert downward pressure on prices due to increased supply."
+            },
+            {
+              "plain": "Lower LNG prices could reduce revenues for other LNG producers.",
+              "detail": "As prices decrease, profit margins for existing LNG producers might shrink, affecting their earnings."
+            }
+          ],
+          "endpoint": "Global LNG producers",
           "strength": "strong"
         },
         {
           "channel": "fx-terms-of-trade",
           "links": [
             {
-              "plain": "A strong dollar makes gold more expensive for foreign buyers.",
-              "detail": "The dollar's strength increases the cost of gold in other currencies, potentially reducing demand."
+              "plain": "Papua New Guinea's currency might strengthen due to increased LNG exports.",
+              "detail": "The boost in LNG exports could improve Papua New Guinea's trade balance, potentially strengthening its currency."
             }
           ],
-          "endpoint": "international gold buyers",
+          "endpoint": "Papua New Guinea's currency",
           "strength": "moderate"
+        },
+        {
+          "channel": "substitution",
+          "links": [
+            {
+              "plain": "Other energy sources might see reduced demand as LNG becomes more competitive.",
+              "detail": "As LNG supply increases and prices potentially fall, demand for alternative energy sources like coal or oil could decrease."
+            }
+          ],
+          "endpoint": "Alternative energy sources",
+          "strength": "speculative"
         }
       ],
       "assetImpacts": [
         {
           "assetClass": "commodities",
-          "instrument": "Gold",
+          "instrument": "Global LNG prices",
           "direction": "down",
-          "magnitude": "0.5 to 1%",
-          "horizon": "days",
-          "conviction": 4,
-          "order": 1,
-          "plain": "Gold prices might fall slightly due to rising Treasury yields.",
-          "detail": "As Treasury yields rise, the opportunity cost of holding gold increases, likely leading to a small price drop."
-        },
-        {
-          "assetClass": "rates",
-          "instrument": "US 10-year Treasury yield",
-          "direction": "up",
-          "magnitude": "5 to 10 basis points",
-          "horizon": "days",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
           "conviction": 3,
           "order": 2,
-          "plain": "US Treasury yields may rise slightly as inflation concerns persist.",
-          "detail": "Continued inflation worries could push yields higher as investors demand more return for inflation risk."
+          "plain": "LNG prices are likely to decrease as supply increases from the new project.",
+          "detail": "The additional supply from Papua LNG is expected to exert downward pressure on global LNG prices."
         },
         {
           "assetClass": "fx",
-          "instrument": "US Dollar Index",
+          "instrument": "Papua New Guinea Kina",
           "direction": "up",
-          "magnitude": "0.3 to 0.5%",
-          "horizon": "days",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
           "conviction": 3,
           "order": 2,
-          "plain": "The dollar might strengthen further, affecting gold prices.",
-          "detail": "A stronger dollar makes gold more expensive in other currencies, potentially reducing demand and impacting prices."
+          "plain": "Papua New Guinea's currency might appreciate due to improved trade balance from LNG exports.",
+          "detail": "The increase in LNG exports could strengthen the Kina as the trade balance improves."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "Global LNG producers",
+          "direction": "down",
+          "magnitude": "1 to 3%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Shares of other LNG producers might fall due to anticipated lower prices and margins.",
+          "detail": "As LNG prices decline, profit margins for other producers could compress, impacting their stock prices."
         }
       ],
       "whatMarketMisses": {
-        "plain": "Investors might underestimate the impact of central bank caution on inflation, which could delay expected rate hikes.",
-        "detail": "The market may not fully appreciate how inflation concerns could lead central banks to postpone rate hikes, affecting asset valuations."
+        "plain": "Investors may not fully appreciate the long-term strategic shift towards LNG as a bridge fuel in the global energy transition. This project underscores the growing importance of LNG in reducing carbon emissions compared to coal and oil.",
+        "detail": "The market might underestimate the role of LNG in transitioning to a lower-carbon future, where it serves as a cleaner alternative to more carbon-intensive fuels."
       },
       "falsifiers": [
-        "Central banks signal an imminent rate hike despite inflation concerns.",
-        "Gold prices rise above $3,700 despite a strong dollar.",
-        "Treasury yields fall unexpectedly, reducing pressure on gold."
+        "LNG prices increase despite the new supply.",
+        "Papua New Guinea's currency does not strengthen following increased exports.",
+        "Global demand for alternative energy sources remains unchanged."
       ],
       "tradeExpression": [
         {
-          "idea": "Short Gold",
-          "plain": "Sell gold futures to profit from expected price declines due to rising yields.",
-          "instrument": "Gold futures",
-          "risk": "Gold prices could rise if inflation fears intensify."
+          "idea": "Short Global LNG Producers",
+          "plain": "Sell shares of global LNG producers to profit from potential declines in LNG prices.",
+          "instrument": "Short equity positions or put options on major LNG producers",
+          "risk": "LNG prices might not decrease as expected if global demand outpaces supply."
         }
       ],
       "watchNext": [
-        "Upcoming central bank meetings for policy signals.",
-        "US inflation data releases.",
-        "Movements in the US Dollar Index."
+        "Announcements of additional LNG projects by other major energy companies",
+        "Changes in global LNG demand forecasts",
+        "Papua New Guinea's trade balance reports"
       ],
       "glossary": [
         {
@@ -857,7 +844,7 @@
     }
   ],
   "diagnostics": {
-    "articlesIngested": 178,
+    "articlesIngested": 185,
     "clustersConsidered": 25,
     "feeds": [
       {
@@ -865,8 +852,8 @@
         "name": "Federal Reserve",
         "ok": true,
         "parsed": 20,
-        "fresh": 0,
-        "ms": 119,
+        "fresh": 3,
+        "ms": 212,
         "error": null
       },
       {
@@ -875,7 +862,7 @@
         "ok": true,
         "parsed": 15,
         "fresh": 0,
-        "ms": 82,
+        "ms": 161,
         "error": null
       },
       {
@@ -883,8 +870,8 @@
         "name": "European Central Bank",
         "ok": true,
         "parsed": 15,
-        "fresh": 0,
-        "ms": 480,
+        "fresh": 2,
+        "ms": 431,
         "error": null
       },
       {
@@ -893,7 +880,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 290,
+        "ms": 495,
         "error": "HTTP 404"
       },
       {
@@ -902,7 +889,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 265,
+        "ms": 455,
         "error": "HTTP 404"
       },
       {
@@ -911,16 +898,16 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 170,
+        "ms": 316,
         "error": "HTTP 403"
       },
       {
         "id": "eia",
         "name": "US EIA",
         "ok": true,
-        "parsed": 18,
-        "fresh": 0,
-        "ms": 248,
+        "parsed": 19,
+        "fresh": 1,
+        "ms": 356,
         "error": null
       },
       {
@@ -929,7 +916,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 188,
+        "ms": 454,
         "error": null
       },
       {
@@ -938,7 +925,7 @@
         "ok": true,
         "parsed": 30,
         "fresh": 0,
-        "ms": 274,
+        "ms": 414,
         "error": null
       },
       {
@@ -947,7 +934,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 0,
-        "ms": 277,
+        "ms": 514,
         "error": null
       },
       {
@@ -955,17 +942,17 @@
         "name": "WSJ Markets",
         "ok": true,
         "parsed": 61,
-        "fresh": 34,
-        "ms": 287,
+        "fresh": 35,
+        "ms": 512,
         "error": null
       },
       {
         "id": "wsj-world",
         "name": "WSJ World",
         "ok": true,
-        "parsed": 75,
-        "fresh": 27,
-        "ms": 292,
+        "parsed": 72,
+        "fresh": 24,
+        "ms": 538,
         "error": null
       },
       {
@@ -974,7 +961,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 306,
+        "ms": 657,
         "error": "HTTP 404"
       },
       {
@@ -983,7 +970,7 @@
         "ok": true,
         "parsed": 30,
         "fresh": 30,
-        "ms": 434,
+        "ms": 1142,
         "error": null
       },
       {
@@ -991,26 +978,26 @@
         "name": "CNBC Economy",
         "ok": true,
         "parsed": 30,
-        "fresh": 4,
-        "ms": 429,
+        "fresh": 5,
+        "ms": 973,
         "error": null
       },
       {
         "id": "ft",
         "name": "Financial Times",
         "ok": true,
-        "parsed": 10,
-        "fresh": 10,
-        "ms": 742,
+        "parsed": 9,
+        "fresh": 9,
+        "ms": 1183,
         "error": null
       },
       {
         "id": "bbc-biz",
         "name": "BBC Business",
         "ok": true,
-        "parsed": 50,
-        "fresh": 25,
-        "ms": 434,
+        "parsed": 52,
+        "fresh": 29,
+        "ms": 748,
         "error": null
       },
       {
@@ -1019,7 +1006,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 360,
+        "ms": 703,
         "error": "HTTP 403"
       },
       {
@@ -1027,8 +1014,8 @@
         "name": "Investing.com FX",
         "ok": true,
         "parsed": 10,
-        "fresh": 8,
-        "ms": 421,
+        "fresh": 7,
+        "ms": 749,
         "error": null
       },
       {
@@ -1037,7 +1024,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 427,
+        "ms": 3786,
         "error": null
       },
       {
@@ -1046,7 +1033,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 430,
+        "ms": 750,
         "error": null
       },
       {
@@ -1055,7 +1042,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 1164,
+        "ms": 3874,
         "error": "HTTP 404"
       },
       {
@@ -1064,7 +1051,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 432,
+        "ms": 749,
         "error": null
       }
     ],
@@ -1073,31 +1060,31 @@
         "provider": "stooq",
         "ok": false,
         "count": 0,
-        "ms": 393,
+        "ms": 509,
         "error": "Error: HTTP 404"
       },
       {
         "provider": "yahoo",
         "ok": true,
-        "count": 2,
-        "ms": 134,
+        "count": 1,
+        "ms": 95,
         "error": null
       },
       {
         "provider": "fred",
         "ok": false,
         "count": 0,
-        "ms": 0,
+        "ms": 1,
         "error": "no rows"
       }
     ],
     "usage": {
       "calls": 6,
-      "inputTokens": 12744,
-      "outputTokens": 5839,
-      "estimatedCostUsd": 0.0903
+      "inputTokens": 12678,
+      "outputTokens": 5777,
+      "estimatedCostUsd": 0.0895
     },
-    "runtimeMs": 21633
+    "runtimeMs": 30050
   },
   "scorecardSummary": {
     "total": 62,
