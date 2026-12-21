@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "date": "2026-12-18",
-  "dateLabel": "Friday, 18 December 2026",
-  "generatedAt": "2026-12-18T11:12:31.549Z",
+  "date": "2026-12-21",
+  "dateLabel": "Monday, 21 December 2026",
+  "generatedAt": "2026-12-21T12:53:45.546Z",
   "model": "openai/gpt-4o",
   "marketRead": {
-    "headline": "Central banks' rate decisions shape market outlook",
-    "body": "Central banks in Europe and Japan are adjusting their rate policies, signalling a shift in monetary strategies that could impact global markets. The Federal Reserve's proposal to update banking regulations may influence future economic conditions. Meanwhile, geopolitical tensions in the Middle East are affecting oil prices, with potential implications for inflation and energy stocks.",
-    "regime": "monetary policy shifts"
+    "headline": "Inflation Data and Fed Outlook Drive Markets",
+    "body": "Gold and the US dollar are reacting to upcoming US inflation data and a hawkish Federal Reserve outlook, potentially affecting rates and commodities. The easing of the US Dollar Index after recent gains suggests a shift in currency markets, impacting equities and international trade. Eurozone bond yields are rising due to ECB rate hike expectations, indicating a broader shift in European monetary policy.",
+    "regime": "inflation and central bank policy focus"
   },
   "snapshot": {
     "quotes": [],
@@ -16,14 +16,14 @@
         "provider": "stooq",
         "ok": false,
         "count": 0,
-        "ms": 515,
+        "ms": 520,
         "error": "Error: HTTP 404"
       },
       {
         "provider": "yahoo",
         "ok": false,
         "count": 0,
-        "ms": 541,
+        "ms": 468,
         "error": "no rows"
       },
       {
@@ -34,598 +34,156 @@
         "error": "no rows"
       }
     ],
-    "fetchedAt": "2026-12-18T11:12:08.376Z"
+    "fetchedAt": "2026-12-21T12:53:12.007Z"
   },
   "stories": [
     {
-      "id": "2026-12-18-europe-s-major-central-banks-poised-to-follow-the-fed-with-y",
+      "id": "2026-12-21-gold-falls-ahead-of-u-s-inflation-data",
       "rank": 1,
-      "editorNote": "European central banks' cooling on rate hikes signals a significant shift in monetary policy affecting rates and FX markets.",
+      "editorNote": "Gold's movement ahead of US inflation data indicates significant market anticipation affecting both commodities and rates.",
       "materiality": {
-        "score": 67.4,
+        "score": 72.9,
         "components": {
           "corroboration": 21,
           "authority": 13,
           "breadth": 9,
           "salience": 20,
-          "recency": 4.4
+          "recency": 9.9
         },
         "distinctSources": 2,
         "salienceTerms": [
           "fed",
-          "ecb",
-          "bank of england",
-          "rate hike",
-          "euro"
-        ]
-      },
-      "sources": [
-        "WSJ World",
-        "CNBC Economy"
-      ],
-      "links": [
-        {
-          "name": "WSJ World",
-          "url": "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c?mod=rss_worldnews",
-          "title": "Why Europe’s Central Banks Are Cooling on Rate Hikes"
-        },
-        {
-          "name": "CNBC Economy",
-          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-          "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes"
-        }
-      ],
-      "headlines": [
-        "Why Europe’s Central Banks Are Cooling on Rate Hikes",
-        "Europe’s major central banks poised to follow the Fed with year-end rate hikes"
-      ],
-      "newestAt": "2026-12-17T14:52:00.000Z",
-      "headline": "Europe's Central Banks Signal Caution on Rate Hikes",
-      "standfirst": "European central banks are considering slowing down rate hikes, despite expectations of upcoming increases.",
-      "classification": {
-        "eventType": "monetary-policy",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "Markets anticipated some hikes but are now adjusting to signals of a slower pace.",
-        "persistence": "weeks",
-        "regionFocus": [
-          "Europe"
-        ]
-      },
-      "whatHappened": {
-        "plain": "European central banks are expected to raise interest rates soon, but they are also signaling a potential slowdown in future hikes. This shift indicates a change in their approach to managing inflation and economic growth.",
-        "whyItMatters": "Investors need to adjust their expectations for future interest rates, which affects borrowing costs and investment returns.",
-        "detail": "The ECB and Bank of England are likely to implement quarter-point rate hikes, but recent statements suggest they may pause or reduce the pace of future increases. This reflects concerns about economic growth and inflation dynamics."
-      },
-      "chains": [
-        {
-          "channel": "policy-reaction",
-          "links": [
-            {
-              "plain": "Central banks signal fewer rate hikes ahead.",
-              "detail": "Statements from ECB and BOE officials indicate a more cautious approach to tightening monetary policy."
-            },
-            {
-              "plain": "Investors adjust expectations for future rate paths.",
-              "detail": "Market participants recalibrate their models to reflect a slower pace of rate increases, impacting yield curves."
-            }
-          ],
-          "endpoint": "bond markets",
-          "strength": "strong"
-        },
-        {
-          "channel": "credit",
-          "links": [
-            {
-              "plain": "Borrowing costs may stabilize or decrease.",
-              "detail": "With fewer rate hikes expected, corporate and consumer loan rates may not rise as much as previously anticipated."
-            },
-            {
-              "plain": "Companies with high debt benefit from stable rates.",
-              "detail": "Firms with significant leverage see reduced pressure on interest expenses, supporting their financial stability."
-            }
-          ],
-          "endpoint": "corporate borrowers",
-          "strength": "moderate"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "rates",
-          "instrument": "European government bonds",
-          "direction": "down",
-          "magnitude": "5 to 10 basis points",
-          "horizon": "weeks",
-          "conviction": 4,
-          "order": 1,
-          "plain": "European bond yields are likely to decrease as rate hike expectations cool.",
-          "detail": "The anticipated slowdown in rate hikes leads to a repricing of bond yields, reflecting lower future interest rate expectations."
-        },
-        {
-          "assetClass": "credit",
-          "instrument": "European corporate bonds",
-          "direction": "tighter",
-          "magnitude": "10 to 20 basis points",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Credit spreads for European companies may narrow as borrowing costs stabilize.",
-          "detail": "Reduced rate hike expectations improve the credit outlook for leveraged companies, leading to tighter spreads."
-        },
-        {
-          "assetClass": "fx",
-          "instrument": "EUR/USD",
-          "direction": "down",
-          "magnitude": "1% to 2%",
-          "horizon": "days",
-          "conviction": 3,
-          "order": 2,
-          "plain": "The euro might weaken against the dollar if rate hikes slow.",
-          "detail": "A slower pace of rate increases in Europe compared to the US could lead to a depreciation of the euro relative to the dollar."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "Investors might underestimate the potential for central banks to reverse course and cut rates if economic conditions worsen, which could lead to a rapid shift in asset prices.",
-        "detail": "The market may not fully price in the risk of rate cuts if economic growth falters, leading to a sharp adjustment in interest rate expectations."
-      },
-      "falsifiers": [
-        "Stronger-than-expected economic data leading to renewed rate hike signals.",
-        "Central bank officials publicly committing to more aggressive monetary tightening."
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Long European government bonds",
-          "plain": "Buy European government bonds to benefit from potential yield declines.",
-          "instrument": "cash bonds or futures",
-          "risk": "Unexpectedly strong economic data could push yields higher, leading to losses."
-        }
-      ],
-      "watchNext": [
-        "Upcoming ECB and BOE meetings for policy updates.",
-        "Inflation and growth data releases from major European economies."
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-18-japan-lifts-interest-rate-again-ending-the-year-with-most-hi",
-      "rank": 2,
-      "editorNote": "Japan's interest rate hikes mark a notable change in its long-standing monetary policy, impacting rates and FX.",
-      "materiality": {
-        "score": 59.7,
-        "components": {
-          "corroboration": 13,
-          "authority": 13,
-          "breadth": 4.5,
-          "salience": 20,
-          "recency": 9.2
-        },
-        "distinctSources": 1,
-        "salienceTerms": [
-          "boj",
-          "interest rate",
+          "hawkish",
           "inflation",
-          "apple"
+          "gold"
         ]
       },
       "sources": [
-        "BBC Business"
+        "WSJ Markets",
+        "Investing.com Commodities"
       ],
       "links": [
         {
-          "name": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989"
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main",
+          "title": "Gold Falls Ahead of U.S. Inflation Data"
+        },
+        {
+          "name": "Investing.com Commodities",
+          "url": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
+          "title": "Gold dips ahead of fresh U.S. inflation data; hawkish Fed outlook in focus"
         }
       ],
       "headlines": [
-        "Japan lifts interest rate again, ending the year with most hikes since 1989"
+        "Gold Falls Ahead of U.S. Inflation Data",
+        "Gold dips ahead of fresh U.S. inflation data; hawkish Fed outlook in focus"
       ],
-      "newestAt": "2026-12-18T08:12:12.000Z",
-      "headline": "Japan's Rate Hikes Signal Shift in Monetary Policy Approach",
-      "standfirst": "Japan raised interest rates for the third time this year to tackle inflation.",
+      "newestAt": "2026-12-21T12:41:22.000Z",
+      "headline": "Gold Prices Drop as Markets Await U.S. Inflation Data",
+      "standfirst": "Gold prices fell as markets await key U.S. inflation data due this week.",
       "classification": {
-        "eventType": "monetary-policy",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The market anticipated some rate hikes, but the pace and number surprised many.",
-        "persistence": "weeks",
+        "eventType": "macro-data",
+        "pricedIn": "expected",
+        "pricedInRationale": "Gold's decline reflects market anticipation of inflation data, which is a known event.",
+        "persistence": "days",
         "regionFocus": [
-          "Japan",
+          "US",
           "Global"
         ]
       },
       "whatHappened": {
-        "plain": "Japan's central bank increased interest rates for the third time this year, marking a significant shift in its approach to managing inflation.",
-        "whyItMatters": "This change affects borrowing costs and currency valuations, impacting both domestic and international markets.",
-        "detail": "The Bank of Japan's rate hikes reflect a departure from its historically low-rate policy, aiming to curb inflationary pressures."
+        "plain": "Gold prices dropped as investors await U.S. inflation data expected this week. This data could influence the Federal Reserve's monetary policy decisions.",
+        "whyItMatters": "Gold is sensitive to interest rate expectations, which are influenced by inflation data. Investors adjust positions based on anticipated policy changes.",
+        "detail": "The decline in gold reflects positioning ahead of potential shifts in interest rate expectations driven by upcoming inflation data."
       },
       "chains": [
-        {
-          "channel": "fx-terms-of-trade",
-          "links": [
-            {
-              "plain": "Higher rates make the yen more attractive to investors.",
-              "detail": "The rate hikes increase the yield on yen-denominated assets, driving demand for the currency."
-            },
-            {
-              "plain": "A stronger yen makes Japanese exports more expensive.",
-              "detail": "The appreciation of the yen increases the cost of Japanese goods abroad, potentially reducing export volumes."
-            }
-          ],
-          "endpoint": "Japanese exporters",
-          "strength": "strong"
-        },
-        {
-          "channel": "credit",
-          "links": [
-            {
-              "plain": "Borrowing costs for Japanese companies rise.",
-              "detail": "The increase in interest rates raises the cost of capital for businesses, particularly those with significant debt."
-            },
-            {
-              "plain": "Companies may reduce investment due to higher costs.",
-              "detail": "With more expensive borrowing, firms might cut back on capital expenditures to preserve cash flow."
-            }
-          ],
-          "endpoint": "Japanese corporates",
-          "strength": "moderate"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "fx",
-          "instrument": "Japanese yen",
-          "direction": "up",
-          "magnitude": "2 to 3%",
-          "horizon": "weeks",
-          "conviction": 4,
-          "order": 1,
-          "plain": "The yen is likely to strengthen as higher rates attract more foreign capital.",
-          "detail": "The rate hikes improve the carry appeal of the yen, leading to increased demand and appreciation."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "Japanese exporters",
-          "direction": "down",
-          "magnitude": "3 to 5%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Exporters may see share prices fall due to a stronger yen making their products less competitive abroad.",
-          "detail": "The yen's appreciation pressures exporters' margins, likely leading to downward revisions in earnings forecasts."
-        },
-        {
-          "assetClass": "credit",
-          "instrument": "Japanese corporate bonds",
-          "direction": "wider",
-          "magnitude": "10 to 20 basis points",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Corporate bond spreads might widen as higher rates increase default risk.",
-          "detail": "As borrowing costs rise, companies with higher leverage may face increased financial strain, leading to wider credit spreads."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "Investors may underestimate the long-term impact of Japan's policy shift on global currency markets. The yen's strength could influence other central banks' decisions, especially in Asia.",
-        "detail": "The sustained yen appreciation could trigger competitive devaluations or policy adjustments in neighbouring economies, altering regional FX dynamics."
-      },
-      "falsifiers": [
-        "Japanese inflation unexpectedly falls, reducing the need for further rate hikes.",
-        "Global economic conditions deteriorate, prompting a return to accommodative policies by the BoJ."
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Long Japanese yen",
-          "plain": "Buy the yen against the US dollar to benefit from the interest rate differential.",
-          "instrument": "FX spot or futures",
-          "risk": "The yen weakens if global risk appetite shifts or if the BoJ signals a pause in rate hikes."
-        }
-      ],
-      "watchNext": [
-        "Upcoming BoJ meeting minutes for future policy clues",
-        "Trade balance data to assess the impact on exports"
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-18-federal-reserve-board-invites-comment-on-proposal-to-update-",
-      "rank": 3,
-      "editorNote": "The Federal Reserve's proposal to update banking regulations could have lasting effects on the financial sector.",
-      "materiality": {
-        "score": 67.9,
-        "components": {
-          "corroboration": 13,
-          "authority": 20,
-          "breadth": 9,
-          "salience": 20,
-          "recency": 5.9
-        },
-        "distinctSources": 1,
-        "salienceTerms": [
-          "fed",
-          "federal reserve",
-          "regulat",
-          "dollar"
-        ]
-      },
-      "sources": [
-        "Federal Reserve"
-      ],
-      "links": [
-        {
-          "name": "Federal Reserve",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-          "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy"
-        }
-      ],
-      "headlines": [
-        "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy"
-      ],
-      "newestAt": "2026-12-17T20:30:00.000Z",
-      "headline": "Fed's Proposal to Update Banking Thresholds May Impact Lending Costs",
-      "standfirst": "The Federal Reserve seeks comments on updating banking regulation thresholds.",
-      "classification": {
-        "eventType": "regulatory",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The market has anticipated regulatory updates, but the specifics of threshold changes are not fully absorbed.",
-        "persistence": "weeks",
-        "regionFocus": [
-          "US"
-        ]
-      },
-      "whatHappened": {
-        "plain": "The Federal Reserve has invited public comments on a proposal to update over 20 fixed-dollar thresholds in banking regulations. These thresholds are being revised to better align with current economic conditions.",
-        "whyItMatters": "Updating these thresholds could affect lending practices and costs, influencing the financial sector's operations.",
-        "detail": "The Fed's proposal aims to adjust regulatory thresholds that have become outdated due to inflation and economic growth, potentially impacting banks' capital and lending strategies."
-      },
-      "chains": [
-        {
-          "channel": "credit",
-          "links": [
-            {
-              "plain": "Higher thresholds may ease lending restrictions.",
-              "detail": "If thresholds increase, banks may face fewer regulatory constraints, allowing for more flexible lending terms."
-            },
-            {
-              "plain": "Easier lending could lead to increased borrowing by businesses.",
-              "detail": "With relaxed thresholds, businesses might access credit more readily, spurring investment and expansion."
-            }
-          ],
-          "endpoint": "US businesses",
-          "strength": "moderate"
-        },
         {
           "channel": "policy-reaction",
           "links": [
             {
-              "plain": "The Fed's move could signal a shift towards more accommodative policies.",
-              "detail": "Updating thresholds may indicate the Fed's willingness to adapt regulations to support economic growth, influencing future policy decisions."
+              "plain": "Investors expect inflation data to influence Fed policy.",
+              "detail": "Traders anticipate that the inflation print will guide the Fed's interest rate path, affecting gold's appeal as a non-yielding asset."
             },
             {
-              "plain": "This could affect future interest rate decisions.",
-              "detail": "If the Fed perceives that regulatory easing supports growth, it might delay rate hikes."
+              "plain": "A hawkish Fed outlook could lead to higher interest rates.",
+              "detail": "If inflation is high, the Fed may signal more rate hikes, reducing gold's attractiveness compared to interest-bearing assets."
             }
           ],
-          "endpoint": "US interest rates",
-          "strength": "speculative"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "credit",
-          "instrument": "US corporate bonds",
-          "direction": "tighter",
-          "magnitude": "5 to 10 basis points",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Corporate bond spreads may tighten as easier lending conditions improve credit availability.",
-          "detail": "As banks face less restrictive thresholds, improved credit conditions could lower risk premiums on corporate debt."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "US regional banks",
-          "direction": "up",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Regional bank stocks may rise due to potential increases in lending activity.",
-          "detail": "Higher thresholds could enable regional banks to expand their loan portfolios, boosting profitability and stock performance."
-        },
-        {
-          "assetClass": "rates",
-          "instrument": "US 10-year Treasury yield",
-          "direction": "mixed",
-          "magnitude": "0 to 5 basis points",
-          "horizon": "weeks",
-          "conviction": 2,
-          "order": 2,
-          "plain": "Treasury yields may see mixed movements as markets assess the regulatory impact on growth.",
-          "detail": "Uncertainty about the long-term economic impact of threshold changes could lead to fluctuating demand for safe-haven assets like Treasuries."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "Investors might underestimate how these regulatory changes could lead to a more competitive lending environment, potentially squeezing margins for banks not positioned to adapt quickly.",
-        "detail": "The market may not fully appreciate the competitive pressures that could arise from banks aggressively expanding their lending operations due to eased regulatory constraints."
-      },
-      "falsifiers": [
-        "If banks do not change their lending practices despite threshold updates.",
-        "If the Fed signals no further regulatory or policy easing.",
-        "If economic data suggests tightening credit conditions despite regulatory changes."
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Long US regional banks",
-          "plain": "Buy US regional bank stocks to benefit from potential increases in lending activity.",
-          "instrument": "Equities, cash",
-          "risk": "If regulatory changes do not lead to increased lending, regional bank stocks may underperform."
-        }
-      ],
-      "watchNext": [
-        "Fed's final decision on threshold updates.",
-        "Upcoming US economic data releases.",
-        "Statements from major US banks on lending strategies."
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        },
-        {
-          "term": "spread",
-          "plain": "The difference in yield between two bonds, often reflecting credit risk."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-18-brent-oil-holds-near-90-as-iranian-tanker-attacks-spread-bey",
-      "rank": 4,
-      "editorNote": "Iranian tanker attacks are escalating geopolitical risks, influencing oil prices and potentially affecting inflation.",
-      "materiality": {
-        "score": 64.9,
-        "components": {
-          "corroboration": 13,
-          "authority": 13,
-          "breadth": 9,
-          "salience": 20,
-          "recency": 9.9
-        },
-        "distinctSources": 1,
-        "salienceTerms": [
-          "strait",
-          "spread",
-          "oil",
-          "brent"
-        ]
-      },
-      "sources": [
-        "CNBC"
-      ],
-      "links": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-          "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz"
-        }
-      ],
-      "headlines": [
-        "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz"
-      ],
-      "newestAt": "2026-12-18T10:57:12.000Z",
-      "headline": "Iranian Tanker Attacks Threaten Oil Supply, Boost Prices",
-      "standfirst": "Iranian attacks on oil tankers are raising concerns about supply disruptions.",
-      "classification": {
-        "eventType": "geopolitical",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The market has priced in some risk premium due to recent attacks, but further escalation is not fully accounted for.",
-        "persistence": "weeks",
-        "regionFocus": [
-          "Global",
-          "Middle East"
-        ]
-      },
-      "whatHappened": {
-        "plain": "Iranian attacks on oil tankers have expanded beyond the Strait of Hormuz, causing oil prices to hold near $90. This has increased fears of supply disruptions.",
-        "whyItMatters": "This escalation raises geopolitical risks, potentially affecting global oil supply and inflation.",
-        "detail": "The attacks threaten a critical chokepoint for global oil transport, prompting traders to factor in higher risk premiums."
-      },
-      "chains": [
-        {
-          "channel": "supply-shock",
-          "links": [
-            {
-              "plain": "Oil supply fears push prices higher.",
-              "detail": "Concerns about disrupted supply routes cause traders to bid up oil futures."
-            },
-            {
-              "plain": "Higher oil prices increase inflation expectations.",
-              "detail": "Rising energy costs feed into broader consumer prices, raising inflation forecasts."
-            }
-          ],
-          "endpoint": "global consumers",
+          "endpoint": "Gold investors",
           "strength": "strong"
         },
         {
-          "channel": "policy-reaction",
+          "channel": "discount-rate",
           "links": [
             {
-              "plain": "Central banks may delay rate cuts.",
-              "detail": "Persistent inflationary pressures from higher oil prices could prompt central banks to maintain or raise rates."
+              "plain": "Higher expected rates may push bond yields up.",
+              "detail": "Anticipation of rate hikes increases government bond yields, raising the opportunity cost of holding gold."
+            },
+            {
+              "plain": "Rising yields make gold less appealing.",
+              "detail": "As bond yields rise, the relative attractiveness of non-yielding assets like gold decreases, prompting selling."
             }
           ],
-          "endpoint": "central banks",
+          "endpoint": "Bond and gold markets",
           "strength": "moderate"
         }
       ],
       "assetImpacts": [
         {
           "assetClass": "commodities",
-          "instrument": "Brent crude oil",
-          "direction": "up",
-          "magnitude": "3 to 5%",
-          "horizon": "weeks",
+          "instrument": "Gold",
+          "direction": "down",
+          "magnitude": "1% to 2%",
+          "horizon": "days",
           "conviction": 4,
           "order": 1,
-          "plain": "Brent crude prices are likely to rise due to supply concerns.",
-          "detail": "Supply disruptions in a key transport route add a risk premium to oil prices."
+          "plain": "Gold prices are likely to fall as investors adjust to potential Fed rate hikes.",
+          "detail": "Gold's decline is driven by repositioning ahead of possible tighter monetary policy, reducing its appeal relative to interest-bearing assets."
         },
         {
           "assetClass": "rates",
           "instrument": "US 10-year Treasury yield",
           "direction": "up",
           "magnitude": "5 to 10 basis points",
-          "horizon": "weeks",
+          "horizon": "days",
           "conviction": 3,
           "order": 2,
-          "plain": "US Treasury yields may rise as inflation expectations increase.",
-          "detail": "Higher inflation expectations from rising oil prices could push yields up as investors demand higher returns."
+          "plain": "Bond yields may rise if the Fed signals more rate hikes.",
+          "detail": "Yields could increase as traders price in tighter monetary policy following the inflation data release."
         },
         {
           "assetClass": "equities",
-          "instrument": "European airlines",
+          "instrument": "US growth stocks",
           "direction": "down",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
+          "magnitude": "1% to 2%",
+          "horizon": "days",
           "conviction": 3,
           "order": 2,
-          "plain": "European airline stocks might fall due to increased fuel costs.",
-          "detail": "Higher oil prices raise operational costs for airlines, pressuring profit margins."
+          "plain": "Growth stocks could decline as higher rates make future earnings less attractive.",
+          "detail": "Higher discount rates from rising yields reduce the present value of future cash flows, pressuring growth stock valuations."
         }
       ],
       "whatMarketMisses": {
-        "plain": "Investors may underestimate the potential for further escalation in the region, which could lead to even more significant supply disruptions and price spikes.",
-        "detail": "The market may not fully price in the risk of broader conflict or additional sanctions impacting oil exports."
+        "plain": "Markets may underestimate the Fed's willingness to keep rates higher for longer if inflation remains persistent, impacting gold and bond markets.",
+        "detail": "Traders might not fully price in the potential for the Fed to maintain a hawkish stance, which could lead to further gold and bond market adjustments."
       },
       "falsifiers": [
-        "A diplomatic resolution reduces tensions and stabilizes oil supply.",
-        "A significant drop in global oil demand offsets supply concerns.",
-        "Central banks signal a willingness to overlook short-term inflation spikes."
+        "Inflation data comes in significantly below expectations.",
+        "The Fed signals a dovish shift despite high inflation.",
+        "Gold demand spikes due to geopolitical tensions."
       ],
       "tradeExpression": [
         {
-          "idea": "Long Brent crude futures",
-          "plain": "Buy Brent crude futures to profit from potential price increases due to supply risks.",
-          "instrument": "futures",
-          "risk": "A resolution to the conflict could lead to a rapid decrease in oil prices."
+          "idea": "Short Gold Futures",
+          "plain": "Sell gold futures to profit from expected price declines as rates rise.",
+          "instrument": "Gold futures",
+          "risk": "Gold prices could rise if inflation data disappoints or geopolitical tensions increase."
         }
       ],
       "watchNext": [
-        "OPEC meetings for production policy updates",
-        "US-Iran diplomatic developments",
-        "Reports of further tanker attacks"
+        "U.S. inflation data release",
+        "Federal Reserve's next policy meeting",
+        "Bond market reactions to inflation data"
       ],
       "glossary": [
         {
@@ -636,9 +194,9 @@
       "confidence": 3
     },
     {
-      "id": "2026-12-18-gold-on-track-for-weekly-loss-on-fed-rate-hike-outlook",
-      "rank": 5,
-      "editorNote": "Gold's weekly loss amid Fed rate-hike outlook reflects broader market sentiment on interest rates and commodities.",
+      "id": "2026-12-21-u-s-pce-inflation-data-could-move-treasury-yields-dollar",
+      "rank": 2,
+      "editorNote": "US PCE inflation data's potential impact on Treasury yields and the dollar is crucial for rates and FX markets.",
       "materiality": {
         "score": 64.5,
         "components": {
@@ -650,10 +208,10 @@
         },
         "distinctSources": 1,
         "salienceTerms": [
-          "fed",
-          "federal reserve",
-          "rate hike",
-          "gold"
+          "inflation",
+          "pce",
+          "treasury",
+          "dollar"
         ]
       },
       "sources": [
@@ -662,20 +220,173 @@
       "links": [
         {
           "name": "WSJ Markets",
-          "url": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
-          "title": "Gold on Track for Weekly Loss on Fed Rate-Hike Outlook"
+          "url": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
+          "title": "U.S. PCE Inflation Data Could Move Treasury Yields, Dollar"
         }
       ],
       "headlines": [
-        "Gold on Track for Weekly Loss on Fed Rate-Hike Outlook"
+        "U.S. PCE Inflation Data Could Move Treasury Yields, Dollar"
       ],
-      "newestAt": "2026-12-18T09:16:00.000Z",
-      "headline": "Gold Prices Drop as Fed Rate Hike Expectations Rise",
-      "standfirst": "Gold prices fell due to expectations of further interest-rate hikes by the Federal Reserve.",
+      "newestAt": "2026-12-21T11:02:00.000Z",
+      "headline": "Upcoming US PCE Data Set to Influence Treasury Yields and Dollar",
+      "standfirst": "US PCE inflation data could shift Treasury yields and the dollar significantly.",
+      "classification": {
+        "eventType": "macro-data",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "Markets expect some movement from the PCE data, but the extent of the impact is uncertain.",
+        "persistence": "days",
+        "regionFocus": [
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The US personal consumption expenditures (PCE) inflation data is due on Wednesday. This data can influence Treasury yields and the dollar.",
+        "whyItMatters": "Investors are keenly watching this data as it affects expectations for future interest rate changes and currency movements.",
+        "detail": "The PCE data is a key indicator for the Federal Reserve's inflation outlook, potentially altering market expectations for interest rate policy."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Higher PCE data could lead to expectations of tighter monetary policy.",
+              "detail": "If PCE inflation is higher than expected, the Fed may consider raising interest rates sooner."
+            }
+          ],
+          "endpoint": "central bank policy expectations",
+          "strength": "strong"
+        },
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Treasury yields may rise if markets expect rate hikes.",
+              "detail": "Higher inflation expectations can drive up Treasury yields as investors demand higher returns."
+            }
+          ],
+          "endpoint": "US Treasury market",
+          "strength": "moderate"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "A stronger dollar could result from higher yields.",
+              "detail": "Rising US yields make dollar-denominated assets more attractive, boosting the currency."
+            }
+          ],
+          "endpoint": "currency markets",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Treasury yields are likely to rise as investors anticipate higher rates.",
+          "detail": "Stronger-than-expected PCE data would increase expectations for Fed rate hikes, pushing up yields."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "US Dollar Index",
+          "direction": "up",
+          "magnitude": "0.5 to 1%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The dollar could strengthen as higher yields attract foreign investment.",
+          "detail": "A rise in US yields relative to other countries can lead to capital flows into the dollar, appreciating its value."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US growth stocks",
+          "direction": "down",
+          "magnitude": "1 to 2%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Higher yields may pressure growth stocks as borrowing costs rise.",
+          "detail": "Growth stocks, which are sensitive to interest rates, could see declines as higher yields increase discount rates."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the impact of rising yields on emerging market currencies, which could face depreciation pressures.",
+        "detail": "Higher US yields could lead to capital outflows from emerging markets, weakening their currencies as investors seek higher returns in the US."
+      },
+      "falsifiers": [
+        "PCE data comes in lower than expected",
+        "Fed signals no change in policy despite data",
+        "Global risk-off sentiment drives yields lower"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long USD",
+          "plain": "Buy the US dollar, anticipating it will rise on higher yields.",
+          "instrument": "Buy USD futures",
+          "risk": "If yields do not rise as expected, the dollar may weaken."
+        }
+      ],
+      "watchNext": [
+        "Fed meeting minutes",
+        "Next month's CPI data",
+        "Global central bank policy announcements"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "PCE inflation",
+          "plain": "A measure of price changes in consumer goods and services, reflecting inflation."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-21-u-s-dollar-index-eases-back-after-string-of-weekly-gains",
+      "rank": 3,
+      "editorNote": "The US Dollar Index easing back affects multiple asset classes, including equities and international trade.",
+      "materiality": {
+        "score": 63.1,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 13.5,
+          "salience": 13.6,
+          "recency": 10
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "dollar"
+        ]
+      },
+      "sources": [
+        "WSJ Markets"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
+          "title": "U.S. Dollar Index Eases Back After String of Weekly Gains"
+        }
+      ],
+      "headlines": [
+        "U.S. Dollar Index Eases Back After String of Weekly Gains"
+      ],
+      "newestAt": "2026-12-21T12:47:00.000Z",
+      "headline": "US Dollar Weakness Signals Potential Shift in Interest Rate Expectations",
+      "standfirst": "The US Dollar Index fell after weeks of gains, hinting at a possible shift in interest rate expectations for 2027.",
       "classification": {
         "eventType": "monetary-policy",
         "pricedIn": "partly-priced",
-        "pricedInRationale": "The market had anticipated some rate hikes, but the extent of future hikes is still being evaluated.",
+        "pricedInRationale": "The market had anticipated some easing in the dollar, but the extent of the shift suggests further adjustments are possible.",
         "persistence": "weeks",
         "regionFocus": [
           "US",
@@ -683,113 +394,424 @@
         ]
       },
       "whatHappened": {
-        "plain": "Gold prices are set to end the week lower as investors anticipate more interest-rate hikes by the Federal Reserve. This expectation is causing a shift in market sentiment.",
-        "whyItMatters": "Investors need to understand how rate hikes can impact commodity prices, including gold, which is often seen as a hedge against inflation.",
-        "detail": "Gold's decline reflects expectations of tighter monetary policy, which typically strengthens the dollar and raises real yields, reducing gold's appeal."
+        "plain": "The US Dollar Index, which measures the dollar against a basket of other currencies, fell after several weeks of gains. This move suggests that investors are reassessing their expectations for US interest rates in 2027.",
+        "whyItMatters": "A weaker dollar can influence global trade dynamics and impact the cost of imports and exports, affecting company profits and economic growth.",
+        "detail": "The decline in the US Dollar Index indicates a potential recalibration of market expectations regarding the Federal Reserve's interest rate path in 2027, as the current rate cycle may be perceived as fully priced."
+      },
+      "chains": [
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "A weaker dollar makes US exports cheaper.",
+              "detail": "A decline in the US Dollar Index lowers the relative cost of US goods abroad, enhancing competitiveness."
+            },
+            {
+              "plain": "Cheaper exports boost US manufacturing.",
+              "detail": "Increased demand for US goods due to favorable exchange rates can lead to higher production and profits for US manufacturers."
+            }
+          ],
+          "endpoint": "US manufacturing sector",
+          "strength": "strong"
+        },
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "The Fed may reconsider its rate plans if the dollar weakens further.",
+              "detail": "A sustained decline in the dollar could prompt the Federal Reserve to adjust its interest rate strategy to stabilize the currency."
+            },
+            {
+              "plain": "Interest rate expectations shift, affecting bond yields.",
+              "detail": "A change in perceived Fed policy could lead to adjustments in bond yields as investors recalibrate their expectations for future interest rates."
+            }
+          ],
+          "endpoint": "US bond market",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "fx",
+          "instrument": "US Dollar Index",
+          "direction": "down",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "The US Dollar Index is likely to continue its decline as rate expectations adjust.",
+          "detail": "The dollar's recent weakness suggests a re-evaluation of the Fed's rate trajectory, leading to further downside pressure."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "down",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "US Treasury yields may fall if the market anticipates a slower pace of rate hikes.",
+          "detail": "A weaker dollar and potential Fed policy adjustments could lead to lower yields as investors seek safety in bonds."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US manufacturing stocks",
+          "direction": "up",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "US manufacturing stocks could rise due to improved export competitiveness.",
+          "detail": "A weaker dollar enhances the competitiveness of US exports, potentially boosting manufacturing sector profits and stock prices."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may not fully appreciate the potential for a weaker dollar to lead to a more dovish Fed stance, which could further lower interest rates and support equity markets.",
+        "detail": "The market may underestimate the feedback loop between a declining dollar and Fed policy adjustments that could result in a more accommodative monetary stance."
+      },
+      "falsifiers": [
+        "The US Dollar Index rebounds strongly, indicating renewed confidence in US economic strength.",
+        "The Federal Reserve signals a more aggressive rate hike path despite the dollar's weakness.",
+        "US manufacturing data shows a decline, contradicting the expected export boost."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long US Manufacturing Stocks",
+          "plain": "Buy US manufacturing stocks to benefit from improved export conditions due to a weaker dollar.",
+          "instrument": "equity ETF or individual stocks",
+          "risk": "The dollar strengthens unexpectedly, reducing export competitiveness."
+        }
+      ],
+      "watchNext": [
+        "Upcoming Federal Reserve meetings for clues on interest rate policy.",
+        "US trade balance data to assess the impact of a weaker dollar on exports.",
+        "Manufacturing PMI reports for signs of increased activity."
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "US Dollar Index",
+          "plain": "A measure of the value of the US dollar relative to a basket of foreign currencies."
+        },
+        {
+          "term": "Federal Reserve",
+          "plain": "The central bank of the United States, responsible for monetary policy."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-21-eurozone-bond-yields-rise-amid-ecb-rate-hike-bets-renewed-ri",
+      "rank": 4,
+      "editorNote": "Rising Eurozone bond yields amid ECB rate hike bets signal a shift in European monetary policy affecting rates and FX.",
+      "materiality": {
+        "score": 58.7,
+        "components": {
+          "corroboration": 13,
+          "authority": 7,
+          "breadth": 9,
+          "salience": 20,
+          "recency": 9.7
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "ecb",
+          "rate hike",
+          "euro"
+        ]
+      },
+      "sources": [
+        "Investing.com Economy"
+      ],
+      "links": [
+        {
+          "name": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/eurozone-bond-yields-rise-amid-ecb-rate-hike-bets-renewed-risk-appetite-5097894",
+          "title": "Eurozone bond yields rise amid ECB rate hike bets, renewed risk appetite"
+        }
+      ],
+      "headlines": [
+        "Eurozone bond yields rise amid ECB rate hike bets, renewed risk appetite"
+      ],
+      "newestAt": "2026-12-21T11:38:23.000Z",
+      "headline": "Eurozone Bond Yields Rise on ECB Rate Hike Bets",
+      "standfirst": "Eurozone bond yields are rising as investors anticipate ECB interest rate hikes.",
+      "classification": {
+        "eventType": "monetary-policy",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "Markets had anticipated some rate hikes, but the pace and extent are still uncertain.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "Europe"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Eurozone bond yields are increasing as investors expect the European Central Bank (ECB) to raise interest rates. This shift is driven by renewed risk appetite and expectations of tighter monetary policy.",
+        "whyItMatters": "Rising bond yields indicate higher borrowing costs for governments and can influence other interest rates, impacting economic growth and investment decisions.",
+        "detail": "The anticipation of ECB rate hikes is pushing bond yields higher, reflecting market expectations for tighter monetary policy as the ECB responds to inflationary pressures."
       },
       "chains": [
         {
           "channel": "policy-reaction",
           "links": [
             {
-              "plain": "The Fed is expected to raise interest rates further.",
-              "detail": "Rising inflation pressures prompt the Fed to consider additional rate hikes to maintain price stability."
+              "plain": "Investors expect the ECB to raise interest rates.",
+              "detail": "Market participants are pricing in a more aggressive ECB stance on monetary policy, anticipating rate hikes to combat inflation."
+            },
+            {
+              "plain": "Higher interest rates could slow down economic growth.",
+              "detail": "Increased borrowing costs from higher rates may dampen consumer spending and business investment, slowing economic activity."
             }
           ],
-          "endpoint": "US dollar",
+          "endpoint": "Eurozone economy",
           "strength": "strong"
         },
         {
           "channel": "discount-rate",
           "links": [
             {
-              "plain": "Higher rates increase bond yields.",
-              "detail": "As the Fed hikes rates, government bond yields rise, making bonds more attractive relative to gold."
-            }
-          ],
-          "endpoint": "US Treasury yields",
-          "strength": "moderate"
-        },
-        {
-          "channel": "substitution",
-          "links": [
+              "plain": "Higher bond yields increase the cost of borrowing.",
+              "detail": "As government bond yields rise, the cost of capital for businesses and consumers also increases, affecting investment decisions."
+            },
             {
-              "plain": "Investors shift from gold to higher-yielding assets.",
-              "detail": "With rising yields, investors reallocate from non-yielding assets like gold to bonds or equities offering better returns."
+              "plain": "This impacts corporate profitability.",
+              "detail": "Higher borrowing costs can squeeze profit margins, especially for companies with significant debt burdens."
             }
           ],
-          "endpoint": "gold market",
-          "strength": "strong"
+          "endpoint": "European corporations",
+          "strength": "moderate"
         }
       ],
       "assetImpacts": [
         {
-          "assetClass": "commodities",
-          "instrument": "Gold",
-          "direction": "down",
-          "magnitude": "1.5 to 3%",
+          "assetClass": "rates",
+          "instrument": "Eurozone 10-year government bonds",
+          "direction": "up",
+          "magnitude": "10 to 20 basis points",
           "horizon": "weeks",
           "conviction": 4,
           "order": 1,
-          "plain": "Gold prices are likely to decline as interest rates rise, making gold less attractive.",
-          "detail": "Higher real yields increase the opportunity cost of holding gold, leading to a price drop."
+          "plain": "Eurozone government bond yields are expected to rise due to anticipated ECB rate hikes.",
+          "detail": "With markets pricing in ECB tightening, yields on 10-year Eurozone government bonds are likely to increase as investors demand higher returns."
         },
         {
-          "assetClass": "rates",
-          "instrument": "US 10-year Treasury yield",
+          "assetClass": "equities",
+          "instrument": "European financial stocks",
           "direction": "up",
-          "magnitude": "8 to 15 basis points",
+          "magnitude": "2 to 4%",
           "horizon": "weeks",
           "conviction": 3,
           "order": 2,
-          "plain": "US Treasury yields are expected to rise as the Fed hikes rates.",
-          "detail": "Rate hikes lead to higher discount rates, pushing up yields on US Treasuries."
+          "plain": "European financial stocks may benefit from higher interest rates, boosting their profitability.",
+          "detail": "Banks and financial institutions could see improved net interest margins as rates rise, supporting their stock prices."
         },
         {
           "assetClass": "fx",
-          "instrument": "US dollar",
+          "instrument": "EUR/USD",
           "direction": "up",
           "magnitude": "1 to 2%",
           "horizon": "weeks",
           "conviction": 3,
           "order": 2,
-          "plain": "The US dollar is likely to strengthen as interest rates increase.",
-          "detail": "Higher rates attract foreign capital, boosting demand for the dollar and its value."
+          "plain": "The euro could strengthen against the dollar as ECB rate hikes make euro-denominated assets more attractive.",
+          "detail": "Expectations of tighter ECB policy relative to the Fed could lead to euro appreciation, driven by capital flows seeking higher returns."
         }
       ],
       "whatMarketMisses": {
-        "plain": "Many investors may underestimate the speed at which the Fed could raise rates, potentially leading to sharper adjustments in asset prices.",
-        "detail": "The market might not fully price in the aggressive pace of rate hikes, leading to volatility in interest-sensitive assets."
+        "plain": "The market may underestimate the impact of higher borrowing costs on smaller Eurozone economies, which could face more significant growth challenges.",
+        "detail": "Investors might not fully appreciate the differential impact of rising yields on peripheral Eurozone countries, which could experience heightened fiscal pressures."
       },
       "falsifiers": [
-        "The Fed signals a pause or slowdown in rate hikes.",
-        "Inflation data shows a significant decline, reducing rate hike pressures.",
-        "Gold demand surges unexpectedly due to geopolitical tensions."
+        "ECB signals a slower pace of rate hikes than expected",
+        "Inflation data shows a significant decline, reducing rate hike expectations",
+        "Geopolitical tensions lead to a flight to safety, lowering bond yields"
       ],
       "tradeExpression": [
         {
-          "idea": "Short Gold Futures",
-          "plain": "Sell gold futures to profit from expected price declines due to rising rates.",
-          "instrument": "Gold futures",
-          "risk": "Gold prices could rise if inflation expectations increase or geopolitical risks escalate."
+          "idea": "Long European financials",
+          "plain": "Buy European financial stocks to benefit from rising interest rates.",
+          "instrument": "Equity futures on European bank indices",
+          "risk": "The main risk is if the ECB does not raise rates as expected, limiting the profitability boost for banks."
         }
       ],
       "watchNext": [
-        "Upcoming Fed meetings and statements",
-        "US inflation data releases",
-        "Global geopolitical developments"
+        "Upcoming ECB meeting and statements",
+        "Eurozone inflation and economic growth data",
+        "US Federal Reserve policy announcements"
       ],
       "glossary": [
         {
           "term": "basis point",
           "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "yield",
+          "plain": "The interest rate paid by a bond, usually expressed as a percentage of its face value."
+        },
+        {
+          "term": "net interest margin",
+          "plain": "The difference between the interest income generated by banks and the amount of interest paid out to their lenders."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-21-is-santa-real-goldman-sachs-says-these-forces-could-drive-a-",
+      "rank": 5,
+      "editorNote": "Goldman Sachs' prediction of a year-end stock-market rally could influence equities and investor sentiment.",
+      "materiality": {
+        "score": 64,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 13.5,
+          "salience": 15.3,
+          "recency": 9.2
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "volatility",
+          "rally",
+          "gold"
+        ]
+      },
+      "sources": [
+        "MarketWatch"
+      ],
+      "links": [
+        {
+          "name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories",
+          "title": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year."
+        }
+      ],
+      "headlines": [
+        "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year."
+      ],
+      "newestAt": "2026-12-21T10:00:00.000Z",
+      "headline": "Year-end stock rally likely as cash flows into markets",
+      "standfirst": "Goldman Sachs predicts a stock-market rally driven by several supportive factors.",
+      "classification": {
+        "eventType": "flows",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "Investors have anticipated some year-end rally, but the extent of cash inflows is uncertain.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Goldman Sachs forecasts a stock-market rally towards the end of the year, citing factors like reduced volatility and cash moving from the sidelines into equities.",
+        "whyItMatters": "A rally could boost investor confidence and drive up stock prices, impacting portfolios and investment strategies.",
+        "detail": "Goldman Sachs highlights a confluence of lower volatility, ample liquidity, and seasonal trends as catalysts for a potential rally in global equity markets."
+      },
+      "chains": [
+        {
+          "channel": "positioning",
+          "links": [
+            {
+              "plain": "Investors move cash into stocks, pushing prices up.",
+              "detail": "Increased equity inflows from cash positions create buying pressure, lifting stock prices."
+            },
+            {
+              "plain": "Higher stock prices lead to more buying as investors fear missing out.",
+              "detail": "Momentum from rising prices triggers further buying due to FOMO, amplifying the rally."
+            }
+          ],
+          "endpoint": "global equities",
+          "strength": "strong"
+        },
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Higher stock prices improve company valuations.",
+              "detail": "Rising equity prices enhance market capitalization, boosting perceived company value."
+            },
+            {
+              "plain": "Improved valuations may lead to increased corporate investment.",
+              "detail": "Stronger market valuations encourage companies to invest in growth, expecting higher returns."
+            }
+          ],
+          "endpoint": "corporate investment",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "equities",
+          "instrument": "Global stock indices",
+          "direction": "up",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Global stock indices are likely to rise by 2 to 4% over the coming weeks.",
+          "detail": "Increased cash inflows and seasonal trends are expected to lift global equity indices by 2 to 4%."
+        },
+        {
+          "assetClass": "vol",
+          "instrument": "Equity volatility indices",
+          "direction": "down",
+          "magnitude": "2 to 5 points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Equity volatility indices may decrease by 2 to 5 points as market sentiment improves.",
+          "detail": "As equities rally, reduced uncertainty and risk aversion are likely to lower volatility indices by 2 to 5 points."
+        },
+        {
+          "assetClass": "credit",
+          "instrument": "Corporate bond spreads",
+          "direction": "tighter",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Corporate bond spreads could tighten by 5 to 10 basis points as equity markets strengthen.",
+          "detail": "Improved equity valuations and investor confidence are expected to narrow corporate bond spreads by 5 to 10 basis points."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors might underestimate the impact of cash inflows on smaller markets, which could see outsized gains compared to major indices.",
+        "detail": "Smaller markets may experience disproportionate rallies as cash inflows target underappreciated opportunities, which the market may not fully anticipate."
+      },
+      "falsifiers": [
+        "A sudden increase in market volatility",
+        "Unexpected geopolitical tensions",
+        "Negative economic data releases"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long global equities",
+          "plain": "Buy global equity ETFs to capture the expected rally driven by cash inflows.",
+          "instrument": "ETFs, futures",
+          "risk": "The main risk is a market correction due to unforeseen negative events."
+        }
+      ],
+      "watchNext": [
+        "Upcoming central bank meetings",
+        "Quarterly earnings reports",
+        "Geopolitical developments"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "FOMO",
+          "plain": "Fear of missing out, a psychological phenomenon where investors buy assets to avoid missing potential gains."
         }
       ],
       "confidence": 3
     }
   ],
   "diagnostics": {
-    "articlesIngested": 183,
+    "articlesIngested": 118,
     "clustersConsidered": 25,
     "feeds": [
       {
@@ -797,8 +819,8 @@
         "name": "Federal Reserve",
         "ok": true,
         "parsed": 20,
-        "fresh": 3,
-        "ms": 233,
+        "fresh": 0,
+        "ms": 135,
         "error": null
       },
       {
@@ -807,7 +829,7 @@
         "ok": true,
         "parsed": 15,
         "fresh": 0,
-        "ms": 165,
+        "ms": 107,
         "error": null
       },
       {
@@ -816,7 +838,7 @@
         "ok": true,
         "parsed": 15,
         "fresh": 3,
-        "ms": 692,
+        "ms": 597,
         "error": null
       },
       {
@@ -825,7 +847,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 679,
+        "ms": 731,
         "error": "HTTP 404"
       },
       {
@@ -834,7 +856,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 757,
+        "ms": 540,
         "error": "HTTP 404"
       },
       {
@@ -843,16 +865,16 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 506,
+        "ms": 454,
         "error": "HTTP 403"
       },
       {
         "id": "eia",
         "name": "US EIA",
         "ok": true,
-        "parsed": 19,
-        "fresh": 1,
-        "ms": 618,
+        "parsed": 20,
+        "fresh": 0,
+        "ms": 530,
         "error": null
       },
       {
@@ -861,7 +883,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 598,
+        "ms": 523,
         "error": null
       },
       {
@@ -870,7 +892,7 @@
         "ok": true,
         "parsed": 30,
         "fresh": 0,
-        "ms": 598,
+        "ms": 521,
         "error": null
       },
       {
@@ -879,7 +901,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 0,
-        "ms": 610,
+        "ms": 603,
         "error": null
       },
       {
@@ -887,17 +909,17 @@
         "name": "WSJ Markets",
         "ok": true,
         "parsed": 61,
-        "fresh": 33,
-        "ms": 619,
+        "fresh": 23,
+        "ms": 603,
         "error": null
       },
       {
         "id": "wsj-world",
         "name": "WSJ World",
         "ok": true,
-        "parsed": 71,
-        "fresh": 24,
-        "ms": 630,
+        "parsed": 72,
+        "fresh": 10,
+        "ms": 862,
         "error": null
       },
       {
@@ -906,7 +928,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 814,
+        "ms": 788,
         "error": "HTTP 404"
       },
       {
@@ -914,8 +936,8 @@
         "name": "CNBC",
         "ok": true,
         "parsed": 30,
-        "fresh": 30,
-        "ms": 897,
+        "fresh": 23,
+        "ms": 882,
         "error": null
       },
       {
@@ -923,8 +945,8 @@
         "name": "CNBC Economy",
         "ok": true,
         "parsed": 30,
-        "fresh": 5,
-        "ms": 890,
+        "fresh": 0,
+        "ms": 913,
         "error": null
       },
       {
@@ -933,7 +955,7 @@
         "ok": true,
         "parsed": 9,
         "fresh": 9,
-        "ms": 1360,
+        "ms": 1604,
         "error": null
       },
       {
@@ -941,8 +963,8 @@
         "name": "BBC Business",
         "ok": true,
         "parsed": 49,
-        "fresh": 29,
-        "ms": 772,
+        "fresh": 11,
+        "ms": 847,
         "error": null
       },
       {
@@ -951,7 +973,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 794,
+        "ms": 904,
         "error": "HTTP 403"
       },
       {
@@ -959,8 +981,8 @@
         "name": "Investing.com FX",
         "ok": true,
         "parsed": 10,
-        "fresh": 6,
-        "ms": 835,
+        "fresh": 2,
+        "ms": 992,
         "error": null
       },
       {
@@ -968,8 +990,8 @@
         "name": "Investing.com Commodities",
         "ok": true,
         "parsed": 10,
-        "fresh": 10,
-        "ms": 831,
+        "fresh": 7,
+        "ms": 998,
         "error": null
       },
       {
@@ -978,7 +1000,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 831,
+        "ms": 996,
         "error": null
       },
       {
@@ -987,7 +1009,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 2769,
+        "ms": 1439,
         "error": "HTTP 404"
       },
       {
@@ -996,7 +1018,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 830,
+        "ms": 996,
         "error": null
       }
     ],
@@ -1005,14 +1027,14 @@
         "provider": "stooq",
         "ok": false,
         "count": 0,
-        "ms": 515,
+        "ms": 520,
         "error": "Error: HTTP 404"
       },
       {
         "provider": "yahoo",
         "ok": false,
         "count": 0,
-        "ms": 541,
+        "ms": 468,
         "error": "no rows"
       },
       {
@@ -1025,11 +1047,11 @@
     ],
     "usage": {
       "calls": 6,
-      "inputTokens": 12538,
-      "outputTokens": 5603,
-      "estimatedCostUsd": 0.0874
+      "inputTokens": 12468,
+      "outputTokens": 5970,
+      "estimatedCostUsd": 0.0909
     },
-    "runtimeMs": 27494
+    "runtimeMs": 36214
   },
   "scorecardSummary": {
     "total": 62,
