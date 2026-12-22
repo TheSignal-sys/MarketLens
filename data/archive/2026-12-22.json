@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "date": "2026-12-22",
+  "dateLabel": "Tuesday, 22 December 2026",
+  "generatedAt": "2026-12-22T12:36:21.721Z",
+  "model": "openai/gpt-4o",
+  "marketRead": {
+    "headline": "AI Export Controls and Dollar Stability Dominate",
+    "body": "The US Congress's new AI export restrictions are hitting chip stocks, with potential long-term impacts on global tech supply chains. Meanwhile, the dollar's stability ahead of US inflation data is influencing gold prices and FX markets. Eurozone bond yields are rising on ECB rate hike expectations, suggesting a shift in European monetary policy outlook.",
+    "regime": "policy-driven volatility"
+  },
+  "snapshot": {
+    "quotes": [],
+    "report": [
+      {
+        "provider": "stooq",
+        "ok": false,
+        "count": 0,
+        "ms": 740,
+        "error": "Error: HTTP 404"
+      },
+      {
+        "provider": "yahoo",
+        "ok": false,
+        "count": 0,
+        "ms": 102,
+        "error": "no rows"
+      },
+      {
+        "provider": "fred",
+        "ok": false,
+        "count": 0,
+        "ms": 0,
+        "error": "no rows"
+      }
+    ],
+    "fetchedAt": "2026-12-22T12:36:02.488Z"
+  },
+  "stories": [
+    {
+      "id": "2026-12-22-chip-stocks-fall-after-house-passes-bill-tightening-ai-expor",
+      "rank": 1,
+      "editorNote": "AI export controls have significant implications for tech stocks and global supply chains.",
+      "materiality": {
+        "score": 68,
+        "components": {
+          "corroboration": 21,
+          "authority": 13,
+          "breadth": 4.5,
+          "salience": 19.6,
+          "recency": 10
+        },
+        "distinctSources": 2,
+        "salienceTerms": [
+          "export controls",
+          "war",
+          "chip"
+        ]
+      },
+      "sources": [
+        "CNBC",
+        "Financial Times"
+      ],
+      "links": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "title": "Chip stocks fall after House passes bill tightening AI export controls"
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+          "title": "Chip stocks fall on US export curbs"
+        }
+      ],
+      "headlines": [
+        "Chip stocks fall after House passes bill tightening AI export controls",
+        "Chip stocks fall on US export curbs"
+      ],
+      "newestAt": "2026-12-22T12:26:53.000Z",
+      "headline": "Chip Stocks Hit as US Tightens AI Export Controls",
+      "standfirst": "US House passes bill restricting AI exports, impacting chipmakers.",
+      "classification": {
+        "eventType": "regulatory",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "Markets anticipated some regulatory tightening, but the specifics of the bill were not fully expected.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US",
+          "China",
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The US House of Representatives passed a bill that tightens controls on AI technology exports, particularly affecting chipmakers. This move aims to curb China's access to advanced AI technologies.",
+        "whyItMatters": "This legislation could disrupt supply chains and lead to increased costs for chipmakers, impacting their profitability and encouraging China to develop its own alternatives.",
+        "detail": "The bill's passage signals a significant shift in US trade policy, targeting technology exports to China, which could lead to a reconfiguration of global chip supply chains."
+      },
+      "chains": [
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "US chipmakers may face reduced revenues from China.",
+              "detail": "With tighter export controls, US chipmakers could lose a significant market, leading to lower sales and profits."
+            },
+            {
+              "plain": "Chinese firms may accelerate development of domestic chip technologies.",
+              "detail": "Facing restricted access to US technology, Chinese companies might increase investment in local R&D to reduce dependency on US imports."
+            }
+          ],
+          "endpoint": "US and Chinese chipmakers",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "The US dollar may strengthen as trade tensions rise.",
+              "detail": "Increased regulatory barriers could make US assets more attractive, boosting demand for the dollar."
+            },
+            {
+              "plain": "The Chinese yuan may weaken due to potential economic disruptions.",
+              "detail": "Reduced access to US technology could slow China's economic growth, putting downward pressure on the yuan."
+            }
+          ],
+          "endpoint": "US dollar and Chinese yuan",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "equities",
+          "instrument": "US chipmakers",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "US chip stocks are likely to fall as the market reacts to potential revenue losses.",
+          "detail": "Investors are pricing in the impact of reduced sales to China, leading to a sell-off in chipmaker stocks."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "US dollar",
+          "direction": "up",
+          "magnitude": "0.5 to 1%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The US dollar may rise as investors seek safe-haven assets amid trade tensions.",
+          "detail": "The regulatory changes could increase demand for US assets, strengthening the dollar."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "Chinese yuan",
+          "direction": "down",
+          "magnitude": "0.5 to 1%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The yuan might weaken due to economic uncertainties from the export controls.",
+          "detail": "Potential disruptions in China's tech sector could lead to a depreciation of the yuan."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the speed at which China can develop its own chip technology. If China accelerates its domestic R&D, it could mitigate the impact of US export controls faster than expected.",
+        "detail": "The market might not fully price in China's capacity to innovate and substitute US technology, which could buffer the negative effects of the export restrictions."
+      },
+      "falsifiers": [
+        "China announces significant technological breakthroughs in chip manufacturing",
+        "US softens its stance on export controls",
+        "No significant drop in US chipmaker earnings"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short US Chipmakers",
+          "plain": "Sell US chipmaker stocks due to expected revenue declines from export restrictions.",
+          "instrument": "short equity futures",
+          "risk": "If US-China relations improve, chipmaker stocks could rebound."
+        }
+      ],
+      "watchNext": [
+        "Chinese government responses",
+        "US Senate's stance on the bill",
+        "Earnings reports from major US chipmakers"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-22-dollar-trades-steady-ahead-of-u-s-data",
+      "rank": 2,
+      "editorNote": "Dollar stability affects multiple asset classes, including commodities and FX.",
+      "materiality": {
+        "score": 77.4,
+        "components": {
+          "corroboration": 21,
+          "authority": 13,
+          "breadth": 13.5,
+          "salience": 20,
+          "recency": 9.9
+        },
+        "distinctSources": 2,
+        "salienceTerms": [
+          "fed",
+          "inflation",
+          "gold",
+          "dollar"
+        ]
+      },
+      "sources": [
+        "WSJ Markets",
+        "Investing.com Commodities"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main",
+          "title": "Dollar Trades Steady Ahead of U.S. Data"
+        },
+        {
+          "name": "Investing.com Commodities",
+          "url": "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265",
+          "title": "Gold prices fall as dollar steadies ahead of U.S. inflation data"
+        }
+      ],
+      "headlines": [
+        "Dollar Trades Steady Ahead of U.S. Data",
+        "Gold prices fall as dollar steadies ahead of U.S. inflation data"
+      ],
+      "newestAt": "2026-12-22T12:16:00.000Z",
+      "headline": "Gold Prices Dip as Dollar Holds Steady Before Inflation Data",
+      "standfirst": "The dollar remained stable as investors awaited U.S. inflation figures.",
+      "classification": {
+        "eventType": "macro-data",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated the dollar's stability, but the full impact on gold prices is still unfolding.",
+        "persistence": "days",
+        "regionFocus": [
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The dollar did not move much as investors were waiting for U.S. economic data. This data could give clues about future Federal Reserve decisions.",
+        "whyItMatters": "The dollar's stability influences other markets, like gold, which fell in price.",
+        "detail": "The dollar's stability reflects investor caution ahead of U.S. inflation data, which could impact expectations for Fed policy shifts."
+      },
+      "chains": [
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "A stable dollar makes gold less attractive.",
+              "detail": "With the dollar holding steady, the opportunity cost of holding non-yielding assets like gold increases, reducing its appeal."
+            },
+            {
+              "plain": "Gold prices fall as a result.",
+              "detail": "The steadiness of the dollar, combined with anticipation of inflation data, pressures gold prices downward as investors adjust positions."
+            }
+          ],
+          "endpoint": "gold investors",
+          "strength": "moderate"
+        },
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Stable dollar suggests no immediate Fed action.",
+              "detail": "The lack of movement in the dollar indicates that investors do not expect immediate changes in Fed policy until further data is available."
+            },
+            {
+              "plain": "Bond yields remain stable.",
+              "detail": "With no anticipated Fed action, government bond yields are likely to stay stable in the short term."
+            }
+          ],
+          "endpoint": "bond market participants",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "commodities",
+          "instrument": "gold",
+          "direction": "down",
+          "magnitude": "1.0 to 2.0%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 1,
+          "plain": "Gold prices are likely to decrease as the dollar holds steady.",
+          "detail": "The stable dollar reduces the attractiveness of gold as an alternative asset, leading to a price decline."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "USD",
+          "direction": "stable",
+          "magnitude": "0%",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "The U.S. dollar is expected to remain stable until new data is released.",
+          "detail": "Investors are holding positions steady in anticipation of U.S. inflation data, keeping the dollar stable."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "stable",
+          "magnitude": "0 to 2 basis points",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "U.S. Treasury yields are likely to stay stable in the short term.",
+          "detail": "With no immediate Fed policy changes expected, bond yields should remain largely unchanged."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may be underestimating the potential for the inflation data to significantly shift expectations about future Fed actions, which could lead to more volatility in both the dollar and gold.",
+        "detail": "The market may not fully appreciate the extent to which upcoming inflation data could alter Fed policy expectations, potentially triggering larger moves in currency and commodity markets."
+      },
+      "falsifiers": [
+        "U.S. inflation data shows unexpected results, causing a sharp dollar movement.",
+        "The Federal Reserve makes an unexpected policy announcement.",
+        "Geopolitical events lead to sudden shifts in market sentiment."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short Gold",
+          "plain": "Sell gold futures to profit from expected price declines due to dollar stability.",
+          "instrument": "Sell gold futures",
+          "risk": "If inflation data surprises, gold prices could rebound sharply."
+        }
+      ],
+      "watchNext": [
+        "U.S. inflation data release",
+        "Federal Reserve meeting minutes",
+        "Geopolitical developments affecting market sentiment"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-22-eurozone-bond-yields-climb-amid-ecb-rate-hike-expectations",
+      "rank": 3,
+      "editorNote": "Rising Eurozone bond yields indicate a potential shift in ECB policy, affecting rates and FX.",
+      "materiality": {
+        "score": 58.8,
+        "components": {
+          "corroboration": 13,
+          "authority": 7,
+          "breadth": 9,
+          "salience": 20,
+          "recency": 9.8
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "ecb",
+          "rate hike",
+          "euro"
+        ]
+      },
+      "sources": [
+        "Investing.com Economy"
+      ],
+      "links": [
+        {
+          "name": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/eurozone-bond-yields-climb-amid-ecb-rate-hike-expectations-5100010",
+          "title": "Eurozone bond yields climb amid ECB rate hike expectations"
+        }
+      ],
+      "headlines": [
+        "Eurozone bond yields climb amid ECB rate hike expectations"
+      ],
+      "newestAt": "2026-12-22T11:47:13.000Z",
+      "headline": "Eurozone Bond Yields Rise on ECB Rate Hike Expectations",
+      "standfirst": "Eurozone bond yields are climbing as investors anticipate a rate hike from the ECB.",
+      "classification": {
+        "eventType": "monetary-policy",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market has already adjusted for some likelihood of a rate hike, but further yield increases suggest more is expected.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "Europe"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Bond yields in the Eurozone are increasing because investors think the European Central Bank (ECB) will raise interest rates soon.",
+        "whyItMatters": "Rising bond yields can make borrowing more expensive and affect the value of the euro, impacting both businesses and consumers.",
+        "detail": "The increase in Eurozone bond yields reflects market expectations that the ECB will tighten monetary policy by raising rates, responding to inflation pressures."
+      },
+      "chains": [
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Higher bond yields make borrowing more expensive.",
+              "detail": "As bond yields rise, the cost of borrowing increases, impacting investment decisions and consumer spending."
+            },
+            {
+              "plain": "Companies may reduce expansion plans.",
+              "detail": "With higher borrowing costs, companies might delay or scale back investment projects, affecting growth prospects."
+            }
+          ],
+          "endpoint": "Eurozone companies",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "The euro might strengthen against other currencies.",
+              "detail": "Higher yields can attract foreign investment, increasing demand for euros and pushing up its value."
+            },
+            {
+              "plain": "Eurozone exports could become more expensive.",
+              "detail": "A stronger euro makes Eurozone goods more costly abroad, potentially reducing export competitiveness."
+            }
+          ],
+          "endpoint": "Eurozone exporters",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "rates",
+          "instrument": "Eurozone 10-year bond yield",
+          "direction": "up",
+          "magnitude": "10 to 20 basis points",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Eurozone bond yields are likely to rise further as rate hike expectations solidify.",
+          "detail": "With the ECB expected to raise rates, bond yields should increase to reflect the higher cost of money."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "EUR/USD",
+          "direction": "up",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The euro might appreciate against the dollar due to higher yields attracting investment.",
+          "detail": "As Eurozone yields rise, capital inflows could strengthen the euro, making it more valuable relative to the dollar."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "Eurozone exporters",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Eurozone exporters could face headwinds as a stronger euro makes their goods more expensive abroad.",
+          "detail": "A stronger euro may reduce export competitiveness, pressuring the earnings of Eurozone companies reliant on foreign sales."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the impact of higher borrowing costs on consumer spending, which could lead to slower economic growth than expected.",
+        "detail": "The market might not fully appreciate how increased borrowing costs could dampen consumer demand, potentially leading to a weaker economic outlook."
+      },
+      "falsifiers": [
+        "ECB signals no rate hike",
+        "Eurozone inflation data shows significant decline",
+        "Global risk-off event boosts bond demand"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long Eurozone Bond Yields",
+          "plain": "Consider selling Eurozone bonds to profit from expected yield increases.",
+          "instrument": "futures",
+          "risk": "If the ECB does not raise rates, bond yields could fall, leading to losses."
+        }
+      ],
+      "watchNext": [
+        "Upcoming ECB meeting",
+        "Eurozone inflation reports",
+        "Global economic indicators"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "yield",
+          "plain": "The income return on an investment, such as the interest or dividends received from holding a particular security."
+        },
+        {
+          "term": "monetary policy",
+          "plain": "Actions by a central bank to influence the availability and cost of money and credit to help promote national economic goals."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-22-eu-natural-gas-storage-levels-are-the-lowest-since-2012",
+      "rank": 4,
+      "editorNote": "Low EU natural gas storage levels could impact energy prices and economic stability.",
+      "materiality": {
+        "score": 65.5,
+        "components": {
+          "corroboration": 13,
+          "authority": 20,
+          "breadth": 13.5,
+          "salience": 15.3,
+          "recency": 3.7
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "natural gas",
+          "inventor",
+          "euro"
+        ]
+      },
+      "sources": [
+        "US EIA"
+      ],
+      "links": [
+        {
+          "name": "US EIA",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+          "title": "EU natural gas storage levels are the lowest since 2012"
+        }
+      ],
+      "headlines": [
+        "EU natural gas storage levels are the lowest since 2012"
+      ],
+      "newestAt": "2026-12-21T14:00:00.000Z",
+      "headline": "Low EU Gas Storage Threatens Energy Prices This Winter",
+      "standfirst": "EU natural gas storage levels are at their lowest since 2012.",
+      "classification": {
+        "eventType": "supply-shock",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market has partially absorbed the impact of low storage levels, as reflected in recent gas price movements.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "Europe"
+        ]
+      },
+      "whatHappened": {
+        "plain": "EU natural gas inventories are at their lowest for this time of year since 2012. Slow refill rates left storage 75% full by October 31, down from 81% in 2025.",
+        "whyItMatters": "Low gas storage could lead to higher energy prices and economic instability in Europe.",
+        "detail": "The EU's natural gas storage is critically low, which could strain supply and drive up prices as demand peaks in winter."
+      },
+      "chains": [
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Higher gas prices increase costs for European manufacturers.",
+              "detail": "Rising gas prices elevate input costs for energy-intensive industries, squeezing profit margins."
+            }
+          ],
+          "endpoint": "European manufacturers",
+          "strength": "strong"
+        },
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Rising energy costs may prompt central banks to reconsider interest rate hikes.",
+              "detail": "Central banks might delay rate hikes to avoid exacerbating economic strain from higher energy costs."
+            }
+          ],
+          "endpoint": "European central banks",
+          "strength": "moderate"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "Higher energy costs could weaken the euro.",
+              "detail": "Increased import costs from higher energy prices may deteriorate the eurozone's trade balance, pressuring the euro."
+            }
+          ],
+          "endpoint": "Euro",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "commodities",
+          "instrument": "European natural gas",
+          "direction": "up",
+          "magnitude": "5 to 10%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Natural gas prices in Europe are likely to rise due to low storage levels.",
+          "detail": "With storage at historical lows, any supply disruptions or demand spikes could significantly lift gas prices."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "European industrials",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Higher energy costs may hurt European industrial stocks.",
+          "detail": "Increased energy expenses can compress margins for industrials, leading to potential stock price declines."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "EUR/USD",
+          "direction": "down",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The euro might weaken against the dollar due to higher energy import costs.",
+          "detail": "Rising energy prices could worsen the eurozone's trade balance, putting downward pressure on the euro."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the potential for prolonged high energy prices to trigger broader economic slowdowns in Europe.",
+        "detail": "The market might not fully price in the risk of sustained energy price shocks leading to reduced consumer spending and industrial output."
+      },
+      "falsifiers": [
+        "An unexpected mild winter reducing energy demand",
+        "Rapid increases in LNG imports boosting supply",
+        "Government interventions to cap energy prices"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short European industrials",
+          "plain": "Sell European industrial stocks to profit from potential margin pressures due to rising energy costs.",
+          "instrument": "short equity futures",
+          "risk": "A sudden drop in energy prices could reverse the expected impact on industrials."
+        }
+      ],
+      "watchNext": [
+        "Weather forecasts for Europe",
+        "EU energy policy announcements",
+        "European Central Bank meetings"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-22-federal-reserve-board-announces-that-its-additional-capital-",
+      "rank": 5,
+      "editorNote": "The Fed's decision on capital requirements affects major banks and financial stability.",
+      "materiality": {
+        "score": 59.3,
+        "components": {
+          "corroboration": 13,
+          "authority": 20,
+          "breadth": 4.5,
+          "salience": 16.2,
+          "recency": 5.7
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "federal reserve"
+        ]
+      },
+      "sources": [
+        "Federal Reserve"
+      ],
+      "links": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect"
+        }
+      ],
+      "headlines": [
+        "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect"
+      ],
+      "newestAt": "2026-12-21T21:00:00.000Z",
+      "headline": "Fed Maintains Capital Requirements, Awaiting New Rule",
+      "standfirst": "The Federal Reserve will keep capital requirements for major banks at 2026 levels until the end of 2027.",
+      "classification": {
+        "eventType": "regulatory",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market anticipated stability in capital requirements but was uncertain about the duration.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The Federal Reserve announced it will maintain the current additional capital requirements for the largest and most complex banks until the end of 2027. This decision will remain in place until a new rule revising these requirements is implemented.",
+        "whyItMatters": "This affects the financial stability of major banks and their ability to lend, impacting broader economic conditions.",
+        "detail": "The Fed's decision to hold capital requirements steady provides regulatory certainty to banks, which can affect their balance sheet management and lending strategies."
+      },
+      "chains": [
+        {
+          "channel": "credit",
+          "links": [
+            {
+              "plain": "Banks maintain current lending practices.",
+              "detail": "With stable capital requirements, banks are less pressured to adjust their lending standards or capital allocation."
+            },
+            {
+              "plain": "Corporate borrowing costs remain stable.",
+              "detail": "Stable bank capital requirements mean banks are unlikely to change loan pricing, keeping corporate credit spreads steady."
+            }
+          ],
+          "endpoint": "corporate borrowers",
+          "strength": "moderate"
+        },
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Fed's regulatory stance signals no immediate rate change.",
+              "detail": "By maintaining capital requirements, the Fed signals a stable regulatory environment, reducing the likelihood of near-term interest rate shifts."
+            }
+          ],
+          "endpoint": "interest rate expectations",
+          "strength": "strong"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "credit",
+          "instrument": "US corporate credit spreads",
+          "direction": "stable",
+          "magnitude": "0 to 5 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Corporate credit spreads are likely to remain stable as bank lending practices do not change.",
+          "detail": "With unchanged capital requirements, banks are not incentivized to alter loan pricing, keeping credit spreads narrow."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "stable",
+          "magnitude": "0 to 5 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Treasury yields are expected to remain stable as the Fed's decision reduces uncertainty.",
+          "detail": "The Fed's regulatory decision suggests a steady policy outlook, anchoring Treasury yields."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US bank stocks",
+          "direction": "up",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Bank stocks may rise due to regulatory stability and unchanged capital requirements.",
+          "detail": "With no increase in capital requirements, banks have more flexibility in capital deployment, potentially boosting stock performance."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may not fully appreciate the longer-term implications of regulatory stability on banks' strategic planning and capital allocation decisions. This could lead to underestimating the potential for increased lending activity and profitability in the banking sector.",
+        "detail": "The market may overlook how stable capital requirements allow banks to plan more effectively, potentially leading to increased lending and higher returns on equity."
+      },
+      "falsifiers": [
+        "A sudden shift in Fed policy or unexpected economic data prompting a rate change.",
+        "Banks announcing changes in lending practices despite stable capital requirements.",
+        "Regulatory developments indicating an earlier implementation of new capital rules."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long US bank stocks",
+          "plain": "Buy US bank stocks to benefit from regulatory stability and potential lending growth.",
+          "instrument": "Cash equities or bank-focused ETFs",
+          "risk": "A change in Fed policy or economic conditions that negatively impacts banks."
+        }
+      ],
+      "watchNext": [
+        "Upcoming Fed meetings for any changes in monetary policy.",
+        "Bank earnings reports to gauge lending activity and profitability.",
+        "Regulatory announcements regarding the timeline for new capital rules."
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    }
+  ],
+  "diagnostics": {
+    "articlesIngested": 160,
+    "clustersConsidered": 25,
+    "feeds": [
+      {
+        "id": "fed",
+        "name": "Federal Reserve",
+        "ok": true,
+        "parsed": 20,
+        "fresh": 1,
+        "ms": 105,
+        "error": null
+      },
+      {
+        "id": "fed-fomc",
+        "name": "Federal Reserve (Monetary)",
+        "ok": true,
+        "parsed": 15,
+        "fresh": 0,
+        "ms": 73,
+        "error": null
+      },
+      {
+        "id": "ecb",
+        "name": "European Central Bank",
+        "ok": true,
+        "parsed": 15,
+        "fresh": 2,
+        "ms": 635,
+        "error": null
+      },
+      {
+        "id": "boe",
+        "name": "Bank of England",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 624,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "imf",
+        "name": "IMF",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 370,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "bls",
+        "name": "US Bureau of Labor Statistics",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 370,
+        "error": "HTTP 403"
+      },
+      {
+        "id": "eia",
+        "name": "US EIA",
+        "ok": true,
+        "parsed": 21,
+        "fresh": 1,
+        "ms": 525,
+        "error": null
+      },
+      {
+        "id": "mw-top",
+        "name": "MarketWatch",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 444,
+        "error": null
+      },
+      {
+        "id": "mw-pulse",
+        "name": "MarketWatch Market Pulse",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 0,
+        "ms": 481,
+        "error": null
+      },
+      {
+        "id": "mw-rt",
+        "name": "MarketWatch Real-time",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 0,
+        "ms": 477,
+        "error": null
+      },
+      {
+        "id": "wsj-markets",
+        "name": "WSJ Markets",
+        "ok": true,
+        "parsed": 61,
+        "fresh": 33,
+        "ms": 535,
+        "error": null
+      },
+      {
+        "id": "wsj-world",
+        "name": "WSJ World",
+        "ok": true,
+        "parsed": 71,
+        "fresh": 22,
+        "ms": 535,
+        "error": null
+      },
+      {
+        "id": "yahoo-fin",
+        "name": "Yahoo Finance",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 572,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "cnbc-top",
+        "name": "CNBC",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 28,
+        "ms": 686,
+        "error": null
+      },
+      {
+        "id": "cnbc-econ",
+        "name": "CNBC Economy",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 1,
+        "ms": 692,
+        "error": null
+      },
+      {
+        "id": "ft",
+        "name": "Financial Times",
+        "ok": true,
+        "parsed": 11,
+        "fresh": 11,
+        "ms": 1301,
+        "error": null
+      },
+      {
+        "id": "bbc-biz",
+        "name": "BBC Business",
+        "ok": true,
+        "parsed": 50,
+        "fresh": 15,
+        "ms": 661,
+        "error": null
+      },
+      {
+        "id": "guardian-biz",
+        "name": "Guardian Business",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 628,
+        "error": "HTTP 403"
+      },
+      {
+        "id": "inv-fx",
+        "name": "Investing.com FX",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 6,
+        "ms": 704,
+        "error": null
+      },
+      {
+        "id": "inv-cmdty",
+        "name": "Investing.com Commodities",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 691,
+        "error": null
+      },
+      {
+        "id": "inv-econ",
+        "name": "Investing.com Economy",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 697,
+        "error": null
+      },
+      {
+        "id": "inv-bonds",
+        "name": "Investing.com Bonds",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 847,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "inv-stock",
+        "name": "Investing.com Equities",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 710,
+        "error": null
+      }
+    ],
+    "marketProviders": [
+      {
+        "provider": "stooq",
+        "ok": false,
+        "count": 0,
+        "ms": 740,
+        "error": "Error: HTTP 404"
+      },
+      {
+        "provider": "yahoo",
+        "ok": false,
+        "count": 0,
+        "ms": 102,
+        "error": "no rows"
+      },
+      {
+        "provider": "fred",
+        "ok": false,
+        "count": 0,
+        "ms": 0,
+        "error": "no rows"
+      }
+    ],
+    "usage": {
+      "calls": 6,
+      "inputTokens": 12537,
+      "outputTokens": 5684,
+      "estimatedCostUsd": 0.0882
+    },
+    "runtimeMs": 21491
+  },
+  "scorecardSummary": {
+    "total": 62,
+    "open": 19,
+    "flat": 2,
+    "hits": 15,
+    "misses": 26,
+    "settled": 41,
+    "hitRate": 36.6,
+    "byClass": {
+      "rates": {
+        "hits": 4,
+        "total": 10,
+        "rate": 40
+      },
+      "commodities": {
+        "hits": 2,
+        "total": 8,
+        "rate": 25
+      },
+      "fx": {
+        "hits": 1,
+        "total": 2,
+        "rate": 50
+      },
+      "vol": {
+        "hits": 4,
+        "total": 8,
+        "rate": 50
+      },
+      "credit": {
+        "hits": 1,
+        "total": 1,
+        "rate": 100
+      },
+      "equities": {
+        "hits": 3,
+        "total": 12,
+        "rate": 25
+      }
+    },
+    "byConviction": {
+      "3": {
+        "hits": 11,
+        "total": 29,
+        "rate": 37.9
+      },
+      "4": {
+        "hits": 4,
+        "total": 12,
+        "rate": 33.3
+      }
+    }
+  }
+}
