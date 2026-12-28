@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:06:26.163Z",
+  "updatedAt": "2026-12-28T14:07:23.049Z",
   "calls": [
     {
       "id": "demo-1",
@@ -1243,7 +1243,14 @@
       "entryValue": 105.908,
       "entryDisplay": "105.91",
       "openedAt": "2026-12-14T22:22:53.741Z",
-      "status": "open"
+      "status": "hit",
+      "markValue": 106.413,
+      "markDisplay": "106.41",
+      "moveAbs": 0.5049999999999955,
+      "movePct": 0.47682894587754976,
+      "moveDisplay": "+0.48%",
+      "outcome": "Dollar index up +0.48% vs called up",
+      "settledAt": "2026-12-28T14:07:23.048Z"
     },
     {
       "id": "2026-12-14-u-s-treasury-yield-spread-narrows-to-two-year-low-on-prospec:ndx",
@@ -1294,7 +1301,12 @@
       "entryValue": 105.908,
       "entryDisplay": "105.91",
       "openedAt": "2026-12-14T22:22:53.741Z",
-      "status": "open"
+      "status": "open",
+      "markValue": 106.413,
+      "markDisplay": "106.41",
+      "moveAbs": 0.5049999999999955,
+      "movePct": 0.47682894587754976,
+      "moveDisplay": "+0.48%"
     },
     {
       "id": "2026-12-16-gold-weighed-down-by-interest-rates-outlook:gold",
@@ -1394,6 +1406,23 @@
       "entryValue": 3692.6,
       "entryDisplay": "3692.60",
       "openedAt": "2026-12-17T11:37:07.815Z",
+      "status": "open"
+    },
+    {
+      "id": "2026-12-28-gold-falls-amid-expectations-for-more-rate-hikes:dxy",
+      "storyId": "2026-12-28-gold-falls-amid-expectations-for-more-rate-hikes",
+      "instrumentKey": "dxy",
+      "instrumentLabel": "Dollar index",
+      "assetClass": "fx",
+      "direction": "up",
+      "statedDirection": "up",
+      "magnitude": "0.5 to 1%",
+      "horizon": "weeks",
+      "conviction": 3,
+      "rationale": "The dollar is expected to rise further as rate hike expectations grow.",
+      "entryValue": 106.413,
+      "entryDisplay": "106.41",
+      "openedAt": "2026-12-28T14:07:23.048Z",
       "status": "open"
     }
   ]

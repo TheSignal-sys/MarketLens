@@ -1,0 +1,1159 @@
+{
+  "version": 1,
+  "date": "2026-12-28",
+  "dateLabel": "Monday, 28 December 2026",
+  "generatedAt": "2026-12-28T14:07:23.050Z",
+  "model": "openai/gpt-4o",
+  "marketRead": {
+    "headline": "Geopolitical tensions and rate hike expectations dominate",
+    "body": "The US strike on Cuba has increased oil prices and caused stock futures to drop, reflecting geopolitical tensions impacting multiple asset classes. Expectations for further Federal Reserve rate hikes are putting downward pressure on gold and supporting the dollar, indicating persistent monetary policy concerns. These developments suggest a market environment focused on geopolitical risks and central bank actions, with investors adjusting portfolios accordingly.",
+    "regime": "geopolitical tensions and rate hike expectations"
+  },
+  "snapshot": {
+    "quotes": [
+      {
+        "key": "dxy",
+        "label": "Dollar index",
+        "group": "fx",
+        "unit": "index",
+        "value": 106.413,
+        "display": "106.41",
+        "change": 0.30299999999999727,
+        "changePct": 0.28555272830081735,
+        "changeDisplay": "+0.29%",
+        "asOf": "2026-12-28",
+        "provider": "yahoo"
+      }
+    ],
+    "report": [
+      {
+        "provider": "stooq",
+        "ok": false,
+        "count": 0,
+        "ms": 492,
+        "error": "Error: HTTP 404"
+      },
+      {
+        "provider": "yahoo",
+        "ok": true,
+        "count": 1,
+        "ms": 471,
+        "error": null
+      },
+      {
+        "provider": "fred",
+        "ok": false,
+        "count": 0,
+        "ms": 0,
+        "error": "no rows"
+      }
+    ],
+    "fetchedAt": "2026-12-28T14:07:02.060Z"
+  },
+  "stories": [
+    {
+      "id": "2026-12-28-oil-rises-after-u-s-strike-on-cuba",
+      "rank": 1,
+      "editorNote": "The US strike on Cuba has immediate and broad implications for commodities and equities, affecting oil prices and stock futures.",
+      "materiality": {
+        "score": 69.6,
+        "components": {
+          "corroboration": 26,
+          "authority": 13,
+          "breadth": 4.5,
+          "salience": 16.2,
+          "recency": 9.9
+        },
+        "distinctSources": 3,
+        "salienceTerms": [
+          "strike",
+          "repo",
+          "oil"
+        ]
+      },
+      "sources": [
+        "WSJ Markets",
+        "WSJ World",
+        "Investing.com Commodities"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main",
+          "title": "Oil Rises After U.S. Strike on Cuba"
+        },
+        {
+          "name": "WSJ World",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews",
+          "title": "Oil Rises After U.S. Strike on Cuba"
+        },
+        {
+          "name": "Investing.com Commodities",
+          "url": "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234",
+          "title": "Oil futures stabilise after spike from US strike on Cuba"
+        }
+      ],
+      "headlines": [
+        "Oil Rises After U.S. Strike on Cuba",
+        "Oil futures stabilise after spike from US strike on Cuba"
+      ],
+      "newestAt": "2026-12-28T13:54:23.000Z",
+      "headline": "Oil Prices Rise After U.S. Strike on Cuba, Impacting Global Markets",
+      "standfirst": "A U.S. military strike on Cuba has caused oil prices to rise.",
+      "classification": {
+        "eventType": "geopolitical",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "Initial reactions have been absorbed, but secondary effects on markets are still unfolding.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "Global",
+          "US",
+          "Latin America"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The United States conducted a military strike on Cuba, which led to a rise in oil prices. This event has implications for global markets, particularly in commodities and equities.",
+        "whyItMatters": "The strike affects oil supply perceptions and geopolitical stability, influencing investor sentiment and market dynamics.",
+        "detail": "The U.S. strike on Cuba has introduced geopolitical risk, driving oil prices higher due to concerns over potential supply disruptions and broader regional instability."
+      },
+      "chains": [
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "Higher oil prices increase costs for oil-importing countries.",
+              "detail": "Rising oil prices worsen the trade balance for countries reliant on oil imports, leading to currency depreciation pressures."
+            },
+            {
+              "plain": "Weaker currencies in oil-importing countries lead to inflationary pressures.",
+              "detail": "Depreciating currencies make imported goods more expensive, increasing inflation and potentially affecting monetary policy."
+            }
+          ],
+          "endpoint": "Emerging market currencies",
+          "strength": "moderate"
+        },
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Oil companies benefit from higher prices, boosting profits.",
+              "detail": "Increased oil prices improve revenue and margins for oil producers, enhancing earnings outlooks."
+            },
+            {
+              "plain": "Higher oil prices raise costs for transportation and manufacturing companies.",
+              "detail": "Increased fuel costs compress margins for companies with significant transportation and energy expenses."
+            }
+          ],
+          "endpoint": "Oil companies and industrial sectors",
+          "strength": "strong"
+        },
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Central banks may delay rate cuts due to inflation concerns.",
+              "detail": "Rising oil prices contribute to inflation, which could prompt central banks to maintain or increase interest rates to control price stability."
+            }
+          ],
+          "endpoint": "Central banks",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "commodities",
+          "instrument": "Brent crude oil",
+          "direction": "up",
+          "magnitude": "3 to 5%",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Oil prices are likely to rise due to supply concerns following the strike.",
+          "detail": "The geopolitical risk premium has increased, leading to higher crude oil prices as markets anticipate potential supply disruptions."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "Emerging market currencies",
+          "direction": "down",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Emerging market currencies may weaken due to higher oil import costs.",
+          "detail": "Increased oil prices could pressure trade balances, leading to depreciation in currencies of oil-importing emerging markets."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "Global airline stocks",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Airline stocks might fall as higher fuel costs impact profitability.",
+          "detail": "Rising oil prices increase operating costs for airlines, potentially squeezing margins and leading to stock declines."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the long-term geopolitical instability this strike introduces, which could have sustained impacts on regional trade and investment flows.",
+        "detail": "The market might not fully price in the prolonged geopolitical tensions and their effects on supply chains and regional economic growth."
+      },
+      "falsifiers": [
+        "A swift resolution to the conflict that stabilizes oil supply perceptions.",
+        "Central banks indicating a willingness to overlook short-term inflation spikes.",
+        "Emerging market currencies showing resilience despite higher oil prices."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long Brent crude futures",
+          "plain": "Buy Brent crude futures expecting prices to rise due to geopolitical tensions.",
+          "instrument": "Futures",
+          "risk": "De-escalation of tensions could lead to a rapid decline in oil prices."
+        }
+      ],
+      "watchNext": [
+        "Statements from OPEC regarding oil supply adjustments.",
+        "Economic data releases from major oil-importing countries.",
+        "Central bank meetings discussing monetary policy adjustments."
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-28-stock-market-today-stock-futures-drop-after-u-s-strikes-cuba",
+      "rank": 2,
+      "editorNote": "The impact on stock futures from the US strike on Cuba and AI chip curbs highlights significant geopolitical and technological tensions.",
+      "materiality": {
+        "score": 63.7,
+        "components": {
+          "corroboration": 21,
+          "authority": 13,
+          "breadth": 4.5,
+          "salience": 15.3,
+          "recency": 9.9
+        },
+        "distinctSources": 2,
+        "salienceTerms": [
+          "strike",
+          "semiconductor",
+          "chip"
+        ]
+      },
+      "sources": [
+        "WSJ Markets",
+        "Investing.com Equities"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main",
+          "title": "Stock Market Today: Stock Futures Drop After U.S. Strikes Cuba"
+        },
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+          "title": "Stock Futures Fall After Trump Says U.S. Struck Cuba"
+        },
+        {
+          "name": "Investing.com Equities",
+          "url": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
+          "title": "U.S. stock futures fall as Cuba strikes, AI chip curbs weigh on tech shares"
+        }
+      ],
+      "headlines": [
+        "Stock Market Today: Stock Futures Drop After U.S. Strikes Cuba",
+        "Stock Futures Fall After Trump Says U.S. Struck Cuba",
+        "U.S. stock futures fall as Cuba strikes, AI chip curbs weigh on tech shares"
+      ],
+      "newestAt": "2026-12-28T13:53:34.000Z",
+      "headline": "US Strike on Cuba and Chip Curbs Weigh on Markets",
+      "standfirst": "US stock futures fell after a US strike on Cuba and AI chip curbs.",
+      "classification": {
+        "eventType": "geopolitical",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The initial market reaction has occurred, but further implications are being assessed.",
+        "persistence": "days",
+        "regionFocus": [
+          "US",
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The US conducted a military strike on Cuba, and President Trump did not veto a bill imposing restrictions on AI chip exports. This led to a drop in US stock futures.",
+        "whyItMatters": "These events increase geopolitical risk and impact the technology sector, affecting investor sentiment and stock valuations.",
+        "detail": "The geopolitical tension from the US strike on Cuba adds uncertainty to global markets, while the chip export restrictions could hinder revenue growth for US semiconductor companies."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Central banks may delay rate cuts due to geopolitical uncertainty.",
+              "detail": "Heightened geopolitical risks may prompt central banks to adopt a cautious stance, delaying any planned rate cuts to assess economic impacts."
+            }
+          ],
+          "endpoint": "Interest rate expectations",
+          "strength": "moderate"
+        },
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Tech companies face potential revenue loss from chip export restrictions.",
+              "detail": "US semiconductor firms could see a decline in sales to international markets due to the new export restrictions on AI chips."
+            }
+          ],
+          "endpoint": "US technology sector",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "The dollar strengthens as geopolitical risks rise.",
+              "detail": "Increased geopolitical tension boosts demand for safe-haven assets, leading to a stronger US dollar as investors seek stability."
+            }
+          ],
+          "endpoint": "US dollar",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "equities",
+          "instrument": "US technology sector",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Tech stocks are likely to fall due to export restrictions impacting earnings.",
+          "detail": "The restriction on AI chip exports directly affects US tech firms' revenue streams, leading to a repricing of their stocks."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "US dollar",
+          "direction": "up",
+          "magnitude": "0.5 to 1%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The dollar is expected to strengthen amid rising geopolitical tensions.",
+          "detail": "Investors are likely to increase their holdings in the US dollar as a safe-haven asset, driving its value higher."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "down",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Treasury yields might fall as investors seek safe assets amid geopolitical risks.",
+          "detail": "The flight to safety could lead to increased demand for US Treasuries, pushing yields lower as bond prices rise."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the long-term impact of chip export restrictions on global technology supply chains, which could lead to more persistent disruptions and revenue shortfalls.",
+        "detail": "The market may not fully price in the potential for prolonged supply chain disruptions and competitive disadvantages for US tech firms due to the export restrictions."
+      },
+      "falsifiers": [
+        "Rapid de-escalation of US-Cuba tensions",
+        "Reversal or delay of chip export restrictions",
+        "Unexpected central bank interventions"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short US tech sector",
+          "plain": "Sell US tech stocks to hedge against earnings risks from export restrictions.",
+          "instrument": "Sell Nasdaq futures",
+          "risk": "If geopolitical tensions ease or restrictions are lifted, tech stocks could rebound."
+        }
+      ],
+      "watchNext": [
+        "Statements from central banks regarding rate policy",
+        "Updates on US-Cuba diplomatic relations",
+        "Reactions from major US tech companies"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-28-gold-falls-amid-expectations-for-more-rate-hikes",
+      "rank": 3,
+      "editorNote": "Gold's decline amid rate hike expectations affects rates, FX, and commodities, showing persistent monetary policy concerns.",
+      "materiality": {
+        "score": 66.4,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 13.5,
+          "salience": 20,
+          "recency": 6.9
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "fed",
+          "federal reserve",
+          "rate hike",
+          "gold",
+          "dollar"
+        ]
+      },
+      "sources": [
+        "WSJ Markets"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main",
+          "title": "Gold Falls Amid Expectations for More Rate Hikes"
+        }
+      ],
+      "headlines": [
+        "Gold Falls Amid Expectations for More Rate Hikes"
+      ],
+      "newestAt": "2026-12-28T02:52:00.000Z",
+      "headline": "Gold Drops as Fed Rate Hike Expectations Strengthen Dollar",
+      "standfirst": "Gold prices fell due to expectations of more Federal Reserve rate hikes and a stronger U.S. dollar.",
+      "classification": {
+        "eventType": "monetary-policy",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some rate hikes, but the extent of the dollar's strength suggests further rate hikes are being priced in.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US",
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Gold prices fell as investors expect the Federal Reserve to continue raising interest rates. A stronger U.S. dollar also contributed to the drop in gold prices.",
+        "whyItMatters": "Gold is often seen as a hedge against inflation and currency weakness, so its decline reflects changing expectations about monetary policy and economic conditions.",
+        "detail": "The anticipation of further Fed rate hikes has strengthened the dollar, making gold less attractive as a non-yielding asset. This shift is impacting investor positioning in commodities and currencies."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "The Fed is expected to raise rates more aggressively.",
+              "detail": "Market participants are adjusting their expectations for the Fed's rate path, anticipating more hikes to combat inflation."
+            },
+            {
+              "plain": "Higher rates make the dollar more attractive.",
+              "detail": "As interest rates rise, the yield on dollar-denominated assets increases, boosting demand for the currency."
+            }
+          ],
+          "endpoint": "U.S. dollar",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "A stronger dollar makes gold more expensive for foreign buyers.",
+              "detail": "As the dollar appreciates, the cost of gold in other currencies increases, reducing demand from international buyers."
+            }
+          ],
+          "endpoint": "Gold prices",
+          "strength": "moderate"
+        },
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Rising rates increase the cost of borrowing.",
+              "detail": "Higher rates raise the discount rate, impacting valuations of assets sensitive to interest rate changes."
+            }
+          ],
+          "endpoint": "Bond yields",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "commodities",
+          "instrument": "Gold",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Gold prices are likely to continue falling as rate hike expectations strengthen the dollar.",
+          "detail": "With the dollar gaining strength and interest rates expected to rise, gold's appeal as a non-yielding asset diminishes, leading to further price declines."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "U.S. dollar index",
+          "direction": "up",
+          "magnitude": "0.5 to 1%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The dollar is expected to rise further as rate hike expectations grow.",
+          "detail": "As the Fed signals more aggressive rate hikes, demand for the dollar increases, pushing the index higher."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Yields on US Treasuries are likely to rise as the Fed continues to hike rates.",
+          "detail": "Higher expected interest rates increase the baseline return on government bonds, leading to rising yields."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the impact of a stronger dollar on emerging markets, which could face increased pressure from rising borrowing costs and currency depreciation.",
+        "detail": "A stronger dollar can lead to capital outflows from emerging markets, increasing their borrowing costs and putting pressure on local currencies."
+      },
+      "falsifiers": [
+        "The Fed signals a pause in rate hikes.",
+        "Inflation data shows a significant decline.",
+        "The U.S. dollar weakens unexpectedly."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short Gold",
+          "plain": "Sell gold futures to profit from expected price declines due to a stronger dollar and rate hikes.",
+          "instrument": "Gold futures",
+          "risk": "If inflation rises unexpectedly, gold prices could rebound."
+        }
+      ],
+      "watchNext": [
+        "Upcoming Federal Reserve meeting minutes",
+        "U.S. inflation data releases",
+        "Emerging market currency movements"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-28-treasury-yields-hold-above-5-as-dollar-draws-demand-from-chi",
+      "rank": 4,
+      "editorNote": "Treasury yields holding above 5% due to geopolitical tensions and chip curbs indicates sustained demand for safe-haven assets.",
+      "materiality": {
+        "score": 58.8,
+        "components": {
+          "corroboration": 13,
+          "authority": 7,
+          "breadth": 9,
+          "salience": 20,
+          "recency": 9.8
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "treasury",
+          "strike",
+          "chip",
+          "dollar"
+        ]
+      },
+      "sources": [
+        "Investing.com Equities"
+      ],
+      "links": [
+        {
+          "name": "Investing.com Equities",
+          "url": "https://www.investing.com/news/stock-market-news/euro-yields-ease-off-3week-highs-as-tech-friction-and-softer-oil-buoy-5104295",
+          "title": "Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes"
+        }
+      ],
+      "headlines": [
+        "Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes"
+      ],
+      "newestAt": "2026-12-28T13:25:28.000Z",
+      "headline": "Treasury Yields Rise as Geopolitical Tensions Boost Safe-Haven Demand",
+      "standfirst": "Treasury yields remain above 5% due to chip curbs and Cuba strikes.",
+      "classification": {
+        "eventType": "geopolitical",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The initial rise in yields reflects some anticipation of geopolitical risks, but further developments could lead to additional repricing.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US",
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Treasury yields are holding above 5% as geopolitical tensions, including chip curbs and strikes in Cuba, increase demand for safe-haven assets like the US dollar.",
+        "whyItMatters": "Investors are seeking safety due to uncertainties, which could affect borrowing costs and investment decisions globally.",
+        "detail": "The geopolitical tensions have led to a flight to quality, pushing US Treasury yields higher as investors seek the safety of government bonds."
+      },
+      "chains": [
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Higher Treasury yields increase borrowing costs for companies.",
+              "detail": "As US Treasury yields rise, the cost of capital for companies increases, impacting their investment and expansion plans."
+            },
+            {
+              "plain": "Companies may delay investment due to higher costs.",
+              "detail": "With increased borrowing costs, firms might postpone or scale back capital expenditures, affecting growth prospects."
+            }
+          ],
+          "endpoint": "corporate investment",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "A stronger dollar makes US exports more expensive.",
+              "detail": "The rising dollar, driven by safe-haven demand, increases the cost of US goods abroad, potentially reducing export competitiveness."
+            },
+            {
+              "plain": "US export growth could slow down.",
+              "detail": "As US goods become pricier internationally, the growth rate of US exports might decelerate, impacting trade balances."
+            }
+          ],
+          "endpoint": "US trade balance",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "8 to 15 basis points",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "US 10-year Treasury yields are likely to rise as investors seek safety amid geopolitical tensions.",
+          "detail": "Increased demand for US Treasuries as a safe haven asset is expected to push yields higher, particularly in the 10-year maturity."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "US dollar",
+          "direction": "up",
+          "magnitude": "0.5 to 1.2%",
+          "horizon": "days",
+          "conviction": 3,
+          "order": 1,
+          "plain": "The US dollar is expected to strengthen as investors turn to safe-haven assets.",
+          "detail": "Safe-haven flows are likely to support the dollar, with geopolitical tensions providing a catalyst for further appreciation."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US exporters",
+          "direction": "down",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "US exporters might face pressure due to a stronger dollar making their goods more expensive abroad.",
+          "detail": "As the dollar appreciates, US exporters could see reduced demand for their products, potentially impacting their share prices."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the longer-term impact of sustained high Treasury yields on corporate investment and economic growth.",
+        "detail": "The persistently high yields could lead to a more pronounced slowdown in corporate capital expenditures, affecting broader economic activity."
+      },
+      "falsifiers": [
+        "A resolution to the geopolitical tensions that reduces safe-haven demand.",
+        "Central banks intervening to lower yields.",
+        "A significant reversal in the dollar's strength."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long US Treasuries",
+          "plain": "Buy US Treasuries to benefit from continued safe-haven demand.",
+          "instrument": "Long US 10-year Treasury futures",
+          "risk": "Geopolitical tensions easing could reduce demand for Treasuries."
+        }
+      ],
+      "watchNext": [
+        "Developments in US-China chip trade policies",
+        "Resolution of strikes in Cuba",
+        "Federal Reserve's next policy meeting"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-28-japan-s-megabanks-are-betting-billions-on-india-s-credit-boo",
+      "rank": 5,
+      "editorNote": "Japan's investment in India's credit market reflects a strategic shift in global credit dynamics, with potential long-term implications.",
+      "materiality": {
+        "score": 60.7,
+        "components": {
+          "corroboration": 21,
+          "authority": 13,
+          "breadth": 9,
+          "salience": 11,
+          "recency": 6.6
+        },
+        "distinctSources": 2,
+        "salienceTerms": [
+          "credit",
+          "dollar"
+        ]
+      },
+      "sources": [
+        "CNBC",
+        "CNBC Economy"
+      ],
+      "links": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "title": "Japan’s megabanks are betting billions on India’s credit boom"
+        },
+        {
+          "name": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "title": "Japan’s megabanks are betting billions on India’s credit boom"
+        }
+      ],
+      "headlines": [
+        "Japan’s megabanks are betting billions on India’s credit boom"
+      ],
+      "newestAt": "2026-12-28T02:01:54.000Z",
+      "headline": "Japan's Banks Fuel India's Credit Growth, Shifting Global Dynamics",
+      "standfirst": "Japan's major banks are investing heavily in India's credit market.",
+      "classification": {
+        "eventType": "flows",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market has seen some anticipation of Japan's interest in India, but the scale of investment is larger than expected.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "Japan",
+          "India",
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Japan's biggest banks are investing billions in India's credit market as they see growth opportunities there. Western banks are more cautious about entering the Indian market.",
+        "whyItMatters": "This investment marks a shift in global credit dynamics, indicating confidence in India's economic growth and potential for high returns.",
+        "detail": "Japan's megabanks are reallocating capital to India, betting on its expanding credit market, while Western banks remain hesitant due to regulatory and market risks."
+      },
+      "chains": [
+        {
+          "channel": "credit",
+          "links": [
+            {
+              "plain": "Japanese banks lend more in India.",
+              "detail": "Japan's banks increase credit supply in India, lowering borrowing costs."
+            },
+            {
+              "plain": "Indian companies can borrow more easily.",
+              "detail": "With increased credit availability, Indian firms find it easier to finance expansion."
+            },
+            {
+              "plain": "Indian economic growth accelerates.",
+              "detail": "Easier access to credit boosts investment and consumption, supporting GDP growth."
+            }
+          ],
+          "endpoint": "Indian economy",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "Increased investment strengthens the Indian Rupee.",
+              "detail": "Capital inflows from Japan support the Rupee, improving India's trade terms."
+            },
+            {
+              "plain": "Stronger Rupee affects India's export competitiveness.",
+              "detail": "A stronger currency makes Indian exports more expensive, potentially reducing demand."
+            }
+          ],
+          "endpoint": "Indian exporters",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "fx",
+          "instrument": "Indian Rupee",
+          "direction": "up",
+          "magnitude": "1.5 to 3%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "The Indian Rupee is likely to appreciate due to increased capital inflows from Japan.",
+          "detail": "Japanese investments increase demand for the Rupee, leading to its appreciation against major currencies."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "Indian financial sector stocks",
+          "direction": "up",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Indian financial stocks could see gains as credit availability boosts economic activity.",
+          "detail": "Increased lending capacity and economic growth prospects enhance earnings potential for Indian banks and financial institutions."
+        },
+        {
+          "assetClass": "credit",
+          "instrument": "Indian corporate bonds",
+          "direction": "tighter",
+          "magnitude": "10 to 20 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Indian corporate bond spreads may tighten as credit conditions improve.",
+          "detail": "With more credit available, the perceived risk of Indian corporate debt decreases, narrowing spreads."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the long-term impact of Japanese investment on India's financial infrastructure and its potential to shift regional economic power.",
+        "detail": "The strategic nature of these investments could lead to sustained growth in India's financial sector, altering regional economic dynamics."
+      },
+      "falsifiers": [
+        "A significant regulatory change in India deterring foreign investment",
+        "A sudden shift in Japanese banks' strategy away from India"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long Indian Rupee",
+          "plain": "Buy Indian Rupee against the US Dollar, anticipating appreciation from capital inflows.",
+          "instrument": "FX spot or forward contracts",
+          "risk": "The Rupee could depreciate if capital inflows do not materialize as expected."
+        }
+      ],
+      "watchNext": [
+        "India's next GDP growth figures",
+        "Japanese bank earnings reports",
+        "Regulatory changes in India's financial sector"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "credit spreads",
+          "plain": "The difference in yield between a corporate bond and a government bond of similar maturity, reflecting credit risk."
+        },
+        {
+          "term": "GDP",
+          "plain": "Gross Domestic Product, a measure of a country's economic output."
+        }
+      ],
+      "confidence": 3
+    }
+  ],
+  "diagnostics": {
+    "articlesIngested": 119,
+    "clustersConsidered": 25,
+    "feeds": [
+      {
+        "id": "fed",
+        "name": "Federal Reserve",
+        "ok": true,
+        "parsed": 20,
+        "fresh": 0,
+        "ms": 101,
+        "error": null
+      },
+      {
+        "id": "fed-fomc",
+        "name": "Federal Reserve (Monetary)",
+        "ok": true,
+        "parsed": 15,
+        "fresh": 0,
+        "ms": 72,
+        "error": null
+      },
+      {
+        "id": "ecb",
+        "name": "European Central Bank",
+        "ok": true,
+        "parsed": 15,
+        "fresh": 0,
+        "ms": 474,
+        "error": null
+      },
+      {
+        "id": "boe",
+        "name": "Bank of England",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 747,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "imf",
+        "name": "IMF",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 309,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "bls",
+        "name": "US Bureau of Labor Statistics",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 267,
+        "error": "HTTP 403"
+      },
+      {
+        "id": "eia",
+        "name": "US EIA",
+        "ok": true,
+        "parsed": 21,
+        "fresh": 0,
+        "ms": 307,
+        "error": null
+      },
+      {
+        "id": "mw-top",
+        "name": "MarketWatch",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 371,
+        "error": null
+      },
+      {
+        "id": "mw-pulse",
+        "name": "MarketWatch Market Pulse",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 0,
+        "ms": 370,
+        "error": null
+      },
+      {
+        "id": "mw-rt",
+        "name": "MarketWatch Real-time",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 0,
+        "ms": 394,
+        "error": null
+      },
+      {
+        "id": "wsj-markets",
+        "name": "WSJ Markets",
+        "ok": true,
+        "parsed": 61,
+        "fresh": 23,
+        "ms": 396,
+        "error": null
+      },
+      {
+        "id": "wsj-world",
+        "name": "WSJ World",
+        "ok": true,
+        "parsed": 70,
+        "fresh": 18,
+        "ms": 403,
+        "error": null
+      },
+      {
+        "id": "yahoo-fin",
+        "name": "Yahoo Finance",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 459,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "cnbc-top",
+        "name": "CNBC",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 18,
+        "ms": 619,
+        "error": null
+      },
+      {
+        "id": "cnbc-econ",
+        "name": "CNBC Economy",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 2,
+        "ms": 615,
+        "error": null
+      },
+      {
+        "id": "ft",
+        "name": "Financial Times",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 903,
+        "error": null
+      },
+      {
+        "id": "bbc-biz",
+        "name": "BBC Business",
+        "ok": true,
+        "parsed": 50,
+        "fresh": 10,
+        "ms": 620,
+        "error": null
+      },
+      {
+        "id": "guardian-biz",
+        "name": "Guardian Business",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 486,
+        "error": "HTTP 403"
+      },
+      {
+        "id": "inv-fx",
+        "name": "Investing.com FX",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 2,
+        "ms": 551,
+        "error": null
+      },
+      {
+        "id": "inv-cmdty",
+        "name": "Investing.com Commodities",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 6,
+        "ms": 555,
+        "error": null
+      },
+      {
+        "id": "inv-econ",
+        "name": "Investing.com Economy",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 554,
+        "error": null
+      },
+      {
+        "id": "inv-bonds",
+        "name": "Investing.com Bonds",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 688,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "inv-stock",
+        "name": "Investing.com Equities",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 567,
+        "error": null
+      }
+    ],
+    "marketProviders": [
+      {
+        "provider": "stooq",
+        "ok": false,
+        "count": 0,
+        "ms": 492,
+        "error": "Error: HTTP 404"
+      },
+      {
+        "provider": "yahoo",
+        "ok": true,
+        "count": 1,
+        "ms": 471,
+        "error": null
+      },
+      {
+        "provider": "fred",
+        "ok": false,
+        "count": 0,
+        "ms": 0,
+        "error": "no rows"
+      }
+    ],
+    "usage": {
+      "calls": 6,
+      "inputTokens": 12545,
+      "outputTokens": 5990,
+      "estimatedCostUsd": 0.0913
+    },
+    "runtimeMs": 22939
+  },
+  "scorecardSummary": {
+    "total": 63,
+    "open": 19,
+    "flat": 2,
+    "hits": 16,
+    "misses": 26,
+    "settled": 42,
+    "hitRate": 38.1,
+    "byClass": {
+      "rates": {
+        "hits": 4,
+        "total": 10,
+        "rate": 40
+      },
+      "commodities": {
+        "hits": 2,
+        "total": 8,
+        "rate": 25
+      },
+      "fx": {
+        "hits": 2,
+        "total": 3,
+        "rate": 66.7
+      },
+      "vol": {
+        "hits": 4,
+        "total": 8,
+        "rate": 50
+      },
+      "credit": {
+        "hits": 1,
+        "total": 1,
+        "rate": 100
+      },
+      "equities": {
+        "hits": 3,
+        "total": 12,
+        "rate": 25
+      }
+    },
+    "byConviction": {
+      "3": {
+        "hits": 12,
+        "total": 30,
+        "rate": 40
+      },
+      "4": {
+        "hits": 4,
+        "total": 12,
+        "rate": 33.3
+      }
+    }
+  }
+}
