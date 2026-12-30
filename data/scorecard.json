@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:27:37.390Z",
+  "updatedAt": "2026-12-30T12:45:25.682Z",
   "calls": [
     {
       "id": "demo-1",
@@ -1423,6 +1423,40 @@
       "entryValue": 106.413,
       "entryDisplay": "106.41",
       "openedAt": "2026-12-28T14:07:23.048Z",
+      "status": "open"
+    },
+    {
+      "id": "2026-12-30-treasury-and-european-yields-rise-on-improved-risk-sentiment:gbpusd",
+      "storyId": "2026-12-30-treasury-and-european-yields-rise-on-improved-risk-sentiment",
+      "instrumentKey": "gbpusd",
+      "instrumentLabel": "GBP/USD",
+      "assetClass": "fx",
+      "direction": "down",
+      "statedDirection": "down",
+      "magnitude": "0.5 to 1%",
+      "horizon": "weeks",
+      "conviction": 3,
+      "rationale": "The GBP may weaken against the USD as risk sentiment shifts and oil prices rise.",
+      "entryValue": 1.2716,
+      "entryDisplay": "1.2716",
+      "openedAt": "2026-12-30T12:45:25.682Z",
+      "status": "open"
+    },
+    {
+      "id": "2026-12-30-sterling-today-pound-hits-52-week-low-as-dollar-rallies-on-f:gbpusd",
+      "storyId": "2026-12-30-sterling-today-pound-hits-52-week-low-as-dollar-rallies-on-f",
+      "instrumentKey": "gbpusd",
+      "instrumentLabel": "GBP/USD",
+      "assetClass": "fx",
+      "direction": "down",
+      "statedDirection": "down",
+      "magnitude": "1.0 to 2.0%",
+      "horizon": "weeks",
+      "conviction": 4,
+      "rationale": "The pound is likely to continue weakening against the dollar as rate hike expectations firm.",
+      "entryValue": 1.2716,
+      "entryDisplay": "1.2716",
+      "openedAt": "2026-12-30T12:45:25.682Z",
       "status": "open"
     }
   ]
