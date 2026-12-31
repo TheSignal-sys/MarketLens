@@ -1,44 +1,30 @@
 {
   "version": 1,
-  "date": "2026-12-30",
-  "dateLabel": "Wednesday, 30 December 2026",
-  "generatedAt": "2026-12-30T12:45:25.684Z",
+  "date": "2026-12-31",
+  "dateLabel": "Thursday, 31 December 2026",
+  "generatedAt": "2026-12-31T13:00:21.416Z",
   "model": "openai/gpt-4o",
   "marketRead": {
-    "headline": "Dollar Strength and Fed Minutes Shape Markets",
-    "body": "The dollar's rise to a 22-month high reflects strong expectations for continued Fed hawkishness, impacting currencies and commodities. Treasury yields are climbing as investors anticipate the Fed's minutes, suggesting persistent inflation concerns. European stock markets are buoyant, driven by improved risk sentiment and oil price gains, but face potential volatility from upcoming Fed insights.",
-    "regime": "Fed-driven market dynamics"
+    "headline": "Geopolitical tensions and Fed policy drive markets",
+    "body": "Oil prices are surging as reports suggest the US may conduct new strikes on Iran, which could lead to sustained volatility in energy markets. The Federal Reserve's hawkish stance is keeping upward pressure on US Treasury yields and the dollar, impacting global currency and commodity markets. Tariffs on refined copper imports are likely to affect industrial metals and related equities, adding to market uncertainty as the year ends.",
+    "regime": "geopolitical tensions and monetary policy shifts"
   },
   "snapshot": {
-    "quotes": [
-      {
-        "key": "gbpusd",
-        "label": "GBP/USD",
-        "group": "fx",
-        "unit": "fx4",
-        "value": 1.2716,
-        "display": "1.2716",
-        "change": -0.0033999999999998476,
-        "changePct": -0.26666666666665473,
-        "changeDisplay": "-0.27%",
-        "asOf": "2026-12-30",
-        "provider": "yahoo"
-      }
-    ],
+    "quotes": [],
     "report": [
       {
         "provider": "stooq",
         "ok": false,
         "count": 0,
-        "ms": 733,
+        "ms": 729,
         "error": "Error: HTTP 404"
       },
       {
         "provider": "yahoo",
-        "ok": true,
-        "count": 1,
-        "ms": 126,
-        "error": null
+        "ok": false,
+        "count": 0,
+        "ms": 210,
+        "error": "no rows"
       },
       {
         "provider": "fred",
@@ -48,154 +34,161 @@
         "error": "no rows"
       }
     ],
-    "fetchedAt": "2026-12-30T12:45:05.742Z"
+    "fetchedAt": "2026-12-31T13:00:01.933Z"
   },
   "stories": [
     {
-      "id": "2026-12-30-dollar-hovers-near-22-month-high-before-minutes-on-track-for",
+      "id": "2026-12-31-oil-prices-jump-6-on-report-trump-is-weighing-major-new-stri",
       "rank": 1,
-      "editorNote": "The dollar's strength and its impact on multiple asset classes indicate significant market shifts.",
+      "editorNote": "The potential US strikes on Iran could have lasting effects on oil prices and geopolitical stability.",
       "materiality": {
-        "score": 66,
+        "score": 68.1,
         "components": {
           "corroboration": 21,
-          "authority": 7,
-          "breadth": 9,
-          "salience": 19.6,
-          "recency": 9.5
+          "authority": 13,
+          "breadth": 4.5,
+          "salience": 20,
+          "recency": 9.6
         },
         "distinctSources": 2,
         "salienceTerms": [
-          "fed",
-          "dollar",
-          "yen"
+          "strike",
+          "repo",
+          "oil",
+          "crude",
+          "brent",
+          "wti"
         ]
       },
       "sources": [
-        "Investing.com FX",
-        "Investing.com Economy"
+        "CNBC",
+        "Investing.com Commodities"
       ],
       "links": [
         {
-          "name": "Investing.com FX",
-          "url": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
-          "title": "Dollar hovers near 22-month high before minutes, on track for decade-best year"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+          "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
         },
         {
-          "name": "Investing.com Economy",
-          "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
-          "title": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms"
+          "name": "Investing.com Commodities",
+          "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
+          "title": "Oil prices up 6% after report that US is weighing new Iran strikes"
         }
       ],
       "headlines": [
-        "Dollar hovers near 22-month high before minutes, on track for decade-best year",
-        "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms"
+        "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+        "Oil prices up 6% after report that US is weighing new Iran strikes"
       ],
-      "newestAt": "2026-12-30T10:53:03.000Z",
-      "headline": "Dollar Strength Nears Record, Pressures Global Markets",
-      "standfirst": "The US dollar is near a 22-month high, impacting global currency and bond markets.",
+      "newestAt": "2026-12-31T11:42:17.000Z",
+      "headline": "Oil Prices Surge on Potential US Strikes on Iran",
+      "standfirst": "Oil prices rose sharply as President Trump considers new military actions against Iran.",
       "classification": {
-        "eventType": "monetary-policy",
+        "eventType": "geopolitical",
         "pricedIn": "partly-priced",
-        "pricedInRationale": "The dollar's rise has been gradual, but recent moves suggest some elements are not fully priced.",
+        "pricedInRationale": "The immediate oil price reaction suggests some expectation, but full geopolitical risks are not yet priced.",
         "persistence": "weeks",
         "regionFocus": [
-          "Global"
+          "Global",
+          "US",
+          "Middle East"
         ]
       },
       "whatHappened": {
-        "plain": "The US dollar is trading near its highest level in nearly two years as investors await Federal Reserve meeting minutes. The yen has also strengthened slightly.",
-        "whyItMatters": "A strong dollar affects international trade and investment, impacting profits for multinational companies and emerging markets.",
-        "detail": "The dollar's appreciation is driven by expectations of continued US economic strength and potential Fed policy tightening."
+        "plain": "Oil prices jumped after reports that President Trump may launch new strikes on Iran. This move has heightened geopolitical tensions and impacted global oil markets.",
+        "whyItMatters": "The potential for US military action against Iran could disrupt oil supply and increase market volatility.",
+        "detail": "Increased geopolitical risks from potential US-Iran conflict have led to a 6% rise in oil prices, reflecting concerns over supply disruptions."
       },
       "chains": [
+        {
+          "channel": "supply-shock",
+          "links": [
+            {
+              "plain": "Oil supply may be disrupted if tensions escalate.",
+              "detail": "Potential military strikes could threaten oil transport routes, impacting supply."
+            }
+          ],
+          "endpoint": "Global oil markets",
+          "strength": "strong"
+        },
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Central banks may adjust interest rates in response to oil price changes.",
+              "detail": "Higher oil prices could lead to inflationary pressures, prompting central banks to reassess monetary policy."
+            }
+          ],
+          "endpoint": "Central banks",
+          "strength": "moderate"
+        },
         {
           "channel": "fx-terms-of-trade",
           "links": [
             {
-              "plain": "A stronger dollar makes US exports more expensive.",
-              "detail": "The appreciation of the dollar increases the cost of US goods abroad, reducing their competitiveness."
-            },
-            {
-              "plain": "US companies may see lower overseas sales.",
-              "detail": "Firms with significant international exposure could face revenue headwinds as foreign buyers reduce orders."
+              "plain": "Currency values may shift due to changes in trade balances.",
+              "detail": "Countries reliant on oil imports may see currency depreciation as import costs rise."
             }
           ],
-          "endpoint": "US multinational companies",
+          "endpoint": "Importing countries' currencies",
           "strength": "moderate"
-        },
-        {
-          "channel": "discount-rate",
-          "links": [
-            {
-              "plain": "Higher dollar value pressures emerging market currencies.",
-              "detail": "The rise in the dollar elevates the cost of servicing dollar-denominated debt for emerging markets."
-            },
-            {
-              "plain": "Emerging market bond yields may rise.",
-              "detail": "Investors demand higher yields for holding riskier emerging market debt as currency risks increase."
-            }
-          ],
-          "endpoint": "Emerging market bonds",
-          "strength": "strong"
         }
       ],
       "assetImpacts": [
         {
+          "assetClass": "commodities",
+          "instrument": "Brent crude oil",
+          "direction": "up",
+          "magnitude": "5 to 10%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Brent crude oil prices are likely to rise due to potential supply disruptions.",
+          "detail": "The risk of disrupted oil supply from the Middle East is pushing Brent prices higher as traders price in geopolitical risks."
+        },
+        {
           "assetClass": "fx",
           "instrument": "Emerging market currencies",
           "direction": "down",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
-          "conviction": 4,
-          "order": 2,
-          "plain": "Emerging market currencies may weaken further due to dollar strength.",
-          "detail": "The dollar's rise increases the cost of repaying dollar-denominated debt, pressuring these currencies."
-        },
-        {
-          "assetClass": "equities",
-          "instrument": "US multinational companies",
-          "direction": "down",
-          "magnitude": "3 to 5%",
+          "magnitude": "1 to 2%",
           "horizon": "weeks",
           "conviction": 3,
           "order": 2,
-          "plain": "US multinational companies might see their stock prices fall due to reduced overseas earnings.",
-          "detail": "A stronger dollar can lead to lower foreign revenues, impacting earnings and valuations."
+          "plain": "Emerging market currencies may weaken as oil import costs rise.",
+          "detail": "Higher oil prices increase import bills for emerging markets, leading to currency depreciation pressures."
         },
         {
-          "assetClass": "rates",
-          "instrument": "Emerging market bond yields",
+          "assetClass": "equities",
+          "instrument": "US energy sector stocks",
           "direction": "up",
-          "magnitude": "50 to 75 basis points",
+          "magnitude": "2 to 4%",
           "horizon": "weeks",
-          "conviction": 4,
+          "conviction": 3,
           "order": 2,
-          "plain": "Emerging market bond yields are likely to rise as currency risks increase.",
-          "detail": "Investors require higher yields to compensate for the increased risk of holding these bonds."
+          "plain": "US energy stocks could benefit from higher oil prices.",
+          "detail": "Increased oil prices improve profit margins for US energy companies, boosting their stock performance."
         }
       ],
       "whatMarketMisses": {
-        "plain": "Investors may underestimate the ripple effects of a strong dollar on global trade balances and inflationary pressures in emerging markets.",
-        "detail": "The dollar's strength could exacerbate trade imbalances and lead to imported inflation in economies heavily reliant on US imports."
+        "plain": "Investors may underestimate the broader economic impact of sustained high oil prices, which could lead to inflationary pressures and slower global growth.",
+        "detail": "The market might not fully price in the potential for persistent inflation and its effects on global growth due to prolonged elevated oil prices."
       },
       "falsifiers": [
-        "A dovish tone in the Fed minutes",
-        "Unexpected US economic data weakness",
-        "Geopolitical tensions easing"
+        "If oil prices do not sustain their rise despite escalating tensions",
+        "If central banks do not signal policy changes in response to oil price increases"
       ],
       "tradeExpression": [
         {
-          "idea": "Short Emerging Market Currencies",
-          "plain": "Sell emerging market currency futures to profit from further dollar strength.",
-          "instrument": "Currency futures",
-          "risk": "The trade loses if the dollar weakens unexpectedly."
+          "idea": "Long Brent Crude Futures",
+          "plain": "Buy Brent crude oil futures to benefit from potential further price increases.",
+          "instrument": "Futures",
+          "risk": "Oil prices could fall if geopolitical tensions ease unexpectedly."
         }
       ],
       "watchNext": [
-        "Federal Reserve meeting minutes release",
-        "US economic data releases",
-        "Emerging market central bank actions"
+        "Official statements from the US government on potential military actions",
+        "OPEC's response to oil market volatility",
+        "Central bank meetings discussing inflation"
       ],
       "glossary": [
         {
@@ -206,473 +199,149 @@
       "confidence": 3
     },
     {
-      "id": "2026-12-30-treasury-and-european-yields-rise-on-improved-risk-sentiment",
+      "id": "2026-12-31-10-year-treasury-yield-jumps-above-5-1-as-oil-rallies-on-ira",
       "rank": 2,
-      "editorNote": "Rising yields and oil prices suggest a broader risk sentiment change affecting rates and commodities.",
+      "editorNote": "The rise in the 10-year Treasury yield above 5.1% indicates significant bond market movements due to oil price increases.",
       "materiality": {
-        "score": 65.1,
+        "score": 68.4,
         "components": {
           "corroboration": 13,
           "authority": 13,
           "breadth": 13.5,
           "salience": 20,
-          "recency": 5.6
+          "recency": 8.9
         },
         "distinctSources": 1,
         "salienceTerms": [
+          "rate hike",
+          "inflation",
           "treasury",
-          "strike",
-          "oil",
-          "euro"
+          "repo",
+          "oil"
         ]
       },
       "sources": [
-        "WSJ Markets"
+        "CNBC"
       ],
       "links": [
         {
-          "name": "WSJ Markets",
-          "url": "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main",
-          "title": "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+          "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report"
         }
       ],
       "headlines": [
-        "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains"
+        "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report"
       ],
-      "newestAt": "2026-12-29T21:02:00.000Z",
-      "headline": "Rising Yields Signal Shifts in Risk Sentiment Amid Geopolitical Tensions",
-      "standfirst": "Treasury and European yields rose as geopolitical tensions increased risk appetite.",
+      "newestAt": "2026-12-31T08:59:05.000Z",
+      "headline": "10-year Treasury Yield Surges Amid Oil Price Spike",
+      "standfirst": "The 10-year Treasury yield rose above 5.1% as oil prices increased due to geopolitical tensions.",
       "classification": {
         "eventType": "geopolitical",
         "pricedIn": "partly-priced",
-        "pricedInRationale": "The market had anticipated some geopolitical risk, but the specific events in the Middle East and Cuba added unexpected pressure.",
+        "pricedInRationale": "The market had anticipated some yield increase due to inflation concerns, but the oil-driven spike was unexpected.",
         "persistence": "weeks",
         "regionFocus": [
-          "US",
-          "Europe",
-          "Middle East"
-        ]
-      },
-      "whatHappened": {
-        "plain": "Treasury and European government bond yields increased after new attacks in the Middle East and a U.S. strike in Cuba heightened geopolitical tensions.",
-        "whyItMatters": "Investors are re-evaluating risk, which affects interest rates and commodity prices, impacting financial markets globally.",
-        "detail": "The geopolitical events have led to a reassessment of risk, causing investors to demand higher yields on government bonds, reflecting increased uncertainty and risk premiums."
-      },
-      "chains": [
-        {
-          "channel": "discount-rate",
-          "links": [
-            {
-              "plain": "Investors demand higher returns due to increased geopolitical risks.",
-              "detail": "The geopolitical tensions have increased risk premiums, leading to higher yields as investors seek compensation for heightened uncertainty."
-            }
-          ],
-          "endpoint": "Government bond yields",
-          "strength": "strong"
-        },
-        {
-          "channel": "policy-reaction",
-          "links": [
-            {
-              "plain": "Central banks may delay rate cuts due to inflationary pressure from higher oil prices.",
-              "detail": "The rise in oil prices could lead central banks to maintain or increase rates to combat potential inflation, affecting monetary policy decisions."
-            }
-          ],
-          "endpoint": "Central bank policy",
-          "strength": "moderate"
-        },
-        {
-          "channel": "fx-terms-of-trade",
-          "links": [
-            {
-              "plain": "Higher oil prices affect trade balances, impacting currency values.",
-              "detail": "Rising oil prices can worsen trade deficits for oil-importing countries, leading to currency depreciation as import costs rise."
-            }
-          ],
-          "endpoint": "Currency markets",
-          "strength": "moderate"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "rates",
-          "instrument": "US 10-year Treasury yield",
-          "direction": "up",
-          "magnitude": "5 to 10 basis points",
-          "horizon": "days",
-          "conviction": 4,
-          "order": 1,
-          "plain": "US 10-year Treasury yields are likely to rise as investors demand higher returns due to increased geopolitical risks.",
-          "detail": "The heightened geopolitical tensions are expected to push US 10-year yields higher as risk premiums rise, reflecting increased uncertainty."
-        },
-        {
-          "assetClass": "commodities",
-          "instrument": "Brent crude oil",
-          "direction": "up",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Oil prices are expected to rise further as geopolitical tensions threaten supply.",
-          "detail": "The geopolitical instability in the Middle East may disrupt oil supplies, leading to higher Brent crude prices as markets price in supply risks."
-        },
-        {
-          "assetClass": "fx",
-          "instrument": "GBP/USD",
-          "direction": "down",
-          "magnitude": "0.5 to 1%",
-          "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "The GBP may weaken against the USD as risk sentiment shifts and oil prices rise.",
-          "detail": "The increase in oil prices and geopolitical risks could lead to a weaker GBP as the UK's trade balance is pressured and risk aversion favours the USD."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "The market may underestimate the long-term impact of sustained geopolitical tensions on global growth and inflation, which could lead to more persistent shifts in monetary policy.",
-        "detail": "Investors might not fully appreciate how prolonged geopolitical instability could affect global economic growth and inflation expectations, potentially altering central bank policy trajectories more than currently anticipated."
-      },
-      "falsifiers": [
-        "A rapid de-escalation of geopolitical tensions in the Middle East and Cuba.",
-        "Central banks signaling imminent rate cuts despite rising oil prices.",
-        "A significant drop in oil prices due to unexpected supply increases."
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Long US 10-year Treasury yields",
-          "plain": "Consider selling US 10-year Treasury futures to position for rising yields due to increased geopolitical risk.",
-          "instrument": "Sell US 10-year Treasury futures",
-          "risk": "A sudden de-escalation in geopolitical tensions could lead to a rally in Treasuries, causing losses."
-        }
-      ],
-      "watchNext": [
-        "Upcoming OPEC meetings for potential production changes.",
-        "Statements from central banks regarding policy adjustments.",
-        "Further developments in Middle East and Cuban geopolitical situations."
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        },
-        {
-          "term": "yield",
-          "plain": "The income return on an investment, such as the interest or dividends received from holding a particular security."
-        },
-        {
-          "term": "risk premium",
-          "plain": "The return in excess of the risk-free rate of return that investors demand as compensation for the risk of an investment."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-30-stock-market-today-nasdaq-futures-edge-up-ahead-of-fed-minut",
-      "rank": 3,
-      "editorNote": "Nasdaq futures' movement ahead of Fed minutes highlights investor anticipation and potential volatility.",
-      "materiality": {
-        "score": 60.3,
-        "components": {
-          "corroboration": 21,
-          "authority": 13,
-          "breadth": 9,
-          "salience": 7.7,
-          "recency": 9.7
-        },
-        "distinctSources": 2,
-        "salienceTerms": [
-          "fed"
-        ]
-      },
-      "sources": [
-        "WSJ Markets",
-        "Investing.com Equities"
-      ],
-      "links": [
-        {
-          "name": "WSJ Markets",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
-          "title": "Stock Market Today: Nasdaq Futures Edge Up Ahead of Fed Minutes"
-        },
-        {
-          "name": "Investing.com Equities",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-          "title": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide"
-        }
-      ],
-      "headlines": [
-        "Stock Market Today: Nasdaq Futures Edge Up Ahead of Fed Minutes",
-        "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide"
-      ],
-      "newestAt": "2026-12-30T11:38:45.000Z",
-      "headline": "Nasdaq Futures Rise as Fed Minutes Awaited, Signalling Rate Speculation",
-      "standfirst": "Nasdaq futures increased slightly as investors awaited Federal Reserve minutes for clues on future interest rates.",
-      "classification": {
-        "eventType": "monetary-policy",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "Investors have anticipated some impact from the Fed minutes, but uncertainty about the details leaves room for market movement.",
-        "persistence": "days",
-        "regionFocus": [
-          "US"
-        ]
-      },
-      "whatHappened": {
-        "plain": "Nasdaq futures rose as investors looked forward to the Federal Reserve's meeting minutes. They hope to gain insight into the Fed's plans for interest rates next year.",
-        "whyItMatters": "The Fed's interest rate plans can significantly affect stock prices, especially for tech companies that dominate the Nasdaq.",
-        "detail": "Investors are focused on the Fed's potential rate hike signals in the minutes, as this will influence the discount rate applied to future earnings, particularly impacting growth stocks."
-      },
-      "chains": [
-        {
-          "channel": "policy-reaction",
-          "links": [
-            {
-              "plain": "Investors speculate about Fed's next move on rates.",
-              "detail": "Traders are positioning based on expected signals from the Fed about rate hikes or pauses."
-            },
-            {
-              "plain": "This speculation affects stock prices, especially tech stocks.",
-              "detail": "Tech stocks, sensitive to interest rate changes due to their growth profiles, react to perceived future rate paths."
-            }
-          ],
-          "endpoint": "Nasdaq stocks",
-          "strength": "strong"
-        },
-        {
-          "channel": "discount-rate",
-          "links": [
-            {
-              "plain": "Expected Fed actions influence bond yields.",
-              "detail": "Anticipation of Fed's rate path impacts Treasury yields, affecting the cost of capital."
-            },
-            {
-              "plain": "Higher bond yields can pressure stock valuations.",
-              "detail": "Rising yields increase the discount rate for future earnings, which can lower stock valuations."
-            }
-          ],
-          "endpoint": "US Treasury yields",
-          "strength": "moderate"
-        }
-      ],
-      "assetImpacts": [
-        {
-          "assetClass": "equities",
-          "instrument": "Nasdaq Composite Index",
-          "direction": "up",
-          "magnitude": "1% to 2%",
-          "horizon": "days",
-          "conviction": 3,
-          "order": 1,
-          "plain": "Nasdaq stocks may rise slightly as investors position for potential Fed rate guidance.",
-          "detail": "Investors anticipate dovish signals from the Fed, which could support tech stocks by reducing discount rate pressures."
-        },
-        {
-          "assetClass": "rates",
-          "instrument": "US 10-year Treasury yield",
-          "direction": "up",
-          "magnitude": "5 to 10 basis points",
-          "horizon": "days",
-          "conviction": 3,
-          "order": 2,
-          "plain": "Treasury yields might increase if the Fed hints at higher rates.",
-          "detail": "If the Fed minutes suggest a hawkish stance, yields could rise as markets price in higher future rates."
-        },
-        {
-          "assetClass": "fx",
-          "instrument": "GBP/USD",
-          "direction": "down",
-          "magnitude": "0.5% to 1%",
-          "horizon": "days",
-          "conviction": 2,
-          "order": 2,
-          "plain": "The dollar might strengthen if Fed minutes suggest rate hikes, pressuring GBP/USD lower.",
-          "detail": "A hawkish Fed tone could boost the dollar, leading to a decline in GBP/USD as interest rate differentials widen."
-        }
-      ],
-      "whatMarketMisses": {
-        "plain": "Investors may not fully account for the potential of the Fed to remain more dovish than expected, which would support equities further.",
-        "detail": "Market participants might underestimate the Fed's willingness to pause or slow rate hikes, which could lead to a stronger rally in growth stocks."
-      },
-      "falsifiers": [
-        "Fed minutes reveal a more hawkish tone than expected.",
-        "Nasdaq futures decline despite dovish Fed signals.",
-        "US Treasury yields fall after the Fed minutes release."
-      ],
-      "tradeExpression": [
-        {
-          "idea": "Long Nasdaq Futures",
-          "plain": "Buy Nasdaq futures expecting a dovish Fed stance to support tech stocks.",
-          "instrument": "Nasdaq futures",
-          "risk": "The trade loses if the Fed minutes are more hawkish than anticipated, causing tech stocks to fall."
-        }
-      ],
-      "watchNext": [
-        "Fed Chair's upcoming speech for further rate guidance.",
-        "Next US inflation data release.",
-        "Upcoming earnings reports from major tech companies."
-      ],
-      "glossary": [
-        {
-          "term": "basis point",
-          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
-        }
-      ],
-      "confidence": 3
-    },
-    {
-      "id": "2026-12-30-sterling-today-pound-hits-52-week-low-as-dollar-rallies-on-f",
-      "rank": 4,
-      "editorNote": "Sterling's drop to a 52-week low underscores the dollar's dominance and potential currency market shifts.",
-      "materiality": {
-        "score": 57.1,
-        "components": {
-          "corroboration": 13,
-          "authority": 7,
-          "breadth": 9,
-          "salience": 18.7,
-          "recency": 9.4
-        },
-        "distinctSources": 1,
-        "salienceTerms": [
-          "fed",
-          "dollar",
-          "sterling"
-        ]
-      },
-      "sources": [
-        "Investing.com FX"
-      ],
-      "links": [
-        {
-          "name": "Investing.com FX",
-          "url": "https://www.investing.com/news/forex-news/sterling-today-pound-hits-52week-low-as-dollar-rallies-on-fed-hike-bets-5107186",
-          "title": "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets"
-        }
-      ],
-      "headlines": [
-        "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets"
-      ],
-      "newestAt": "2026-12-30T10:32:09.000Z",
-      "headline": "Pound's Decline Highlights Dollar Strength Amid Fed Rate Expectations",
-      "standfirst": "The British pound hit a 52-week low as the US dollar strengthened on expectations of Federal Reserve rate hikes.",
-      "classification": {
-        "eventType": "monetary-policy",
-        "pricedIn": "partly-priced",
-        "pricedInRationale": "The market had anticipated some dollar strength, but the extent of the Fed's hawkish stance was not fully expected.",
-        "persistence": "weeks",
-        "regionFocus": [
-          "UK",
           "US",
           "Global"
         ]
       },
       "whatHappened": {
-        "plain": "The British pound fell to its lowest level in a year against the US dollar. This drop was driven by increasing expectations that the Federal Reserve will raise interest rates.",
-        "whyItMatters": "A weaker pound makes UK imports more expensive and can lead to inflation, while a stronger dollar impacts global trade and investment flows.",
-        "detail": "The pound's decline reflects the market's reassessment of US interest rate trajectories, with the Fed's hawkish signals prompting a revaluation of currency pairs."
+        "plain": "The yield on the 10-year US Treasury note rose above 5.1% following a report that oil prices surged due to tensions involving Iran. This marks the first time since 2001 that the yield has ended the year above 5%.",
+        "whyItMatters": "Investors are concerned about rising inflation and potential rate hikes, which could increase borrowing costs and affect economic growth.",
+        "detail": "The jump in the 10-year Treasury yield reflects heightened inflation expectations driven by increased oil prices, which are reacting to geopolitical risks surrounding Iran."
       },
       "chains": [
         {
           "channel": "policy-reaction",
           "links": [
             {
-              "plain": "The Fed is more likely to raise rates.",
-              "detail": "Fed rate hike expectations increase as the strong dollar reflects tighter monetary policy prospects."
-            },
-            {
-              "plain": "UK imports become more expensive.",
-              "detail": "A weaker pound raises the cost of goods imported into the UK, potentially stoking inflation."
+              "plain": "Higher yields make it less likely the Fed will cut rates soon.",
+              "detail": "The rise in yields indicates the market expects persistent inflation, reducing the probability of near-term rate cuts by the Federal Reserve."
             }
           ],
-          "endpoint": "UK consumers",
+          "endpoint": "US monetary policy",
           "strength": "strong"
-        },
-        {
-          "channel": "fx-terms-of-trade",
-          "links": [
-            {
-              "plain": "UK exporters earn more in pounds.",
-              "detail": "A weaker pound boosts the local currency value of foreign sales for UK exporters."
-            },
-            {
-              "plain": "UK trade balance may improve.",
-              "detail": "Improved competitiveness of UK exports could lead to a better trade balance."
-            }
-          ],
-          "endpoint": "UK trade balance",
-          "strength": "moderate"
         },
         {
           "channel": "credit",
           "links": [
             {
-              "plain": "Borrowing costs rise for UK companies.",
-              "detail": "A weaker pound can lead to higher interest rates as inflation risks increase, raising borrowing costs."
-            },
-            {
-              "plain": "Heavily indebted UK firms face pressure.",
-              "detail": "Higher interest rates increase the debt servicing burden on companies with significant leverage."
+              "plain": "Rising yields increase borrowing costs for companies.",
+              "detail": "Higher Treasury yields raise the cost of capital for corporates, especially those with high leverage, as their credit spreads widen."
             }
           ],
-          "endpoint": "UK corporate sector",
+          "endpoint": "corporate borrowers",
+          "strength": "moderate"
+        },
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Oil price increase raises costs for transport companies.",
+              "detail": "The spike in oil prices directly impacts input costs for transportation firms, squeezing margins and potentially reducing earnings."
+            }
+          ],
+          "endpoint": "transportation sector",
           "strength": "moderate"
         }
       ],
       "assetImpacts": [
         {
-          "assetClass": "fx",
-          "instrument": "GBP/USD",
-          "direction": "down",
-          "magnitude": "1.0 to 2.0%",
-          "horizon": "weeks",
-          "conviction": 4,
-          "order": 1,
-          "plain": "The pound is likely to continue weakening against the dollar as rate hike expectations firm.",
-          "detail": "The GBP/USD pair could see further declines as the market prices in more aggressive Fed rate hikes."
-        },
-        {
           "assetClass": "rates",
-          "instrument": "UK 10-year Gilt yield",
+          "instrument": "US 10-year Treasury yield",
           "direction": "up",
           "magnitude": "10 to 20 basis points",
           "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "The 10-year Treasury yield is likely to continue rising due to inflation fears.",
+          "detail": "The yield is expected to increase further as markets adjust to higher inflation expectations driven by geopolitical tensions and oil price spikes."
+        },
+        {
+          "assetClass": "credit",
+          "instrument": "US corporate bonds",
+          "direction": "wider",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
           "conviction": 3,
           "order": 2,
-          "plain": "UK government bond yields may rise as inflation expectations increase.",
-          "detail": "Higher inflation expectations due to a weaker pound could push up UK Gilt yields as investors demand higher returns."
+          "plain": "Corporate bond spreads may widen as borrowing costs rise.",
+          "detail": "As Treasury yields rise, corporate bond spreads are likely to widen, reflecting increased risk premiums demanded by investors."
         },
         {
           "assetClass": "equities",
-          "instrument": "FTSE 100",
-          "direction": "mixed",
-          "magnitude": "0.5 to 1.5%",
+          "instrument": "transportation sector stocks",
+          "direction": "down",
+          "magnitude": "2 to 4%",
           "horizon": "weeks",
-          "conviction": 2,
+          "conviction": 3,
           "order": 2,
-          "plain": "UK stocks could see mixed reactions, with exporters benefiting and domestic firms under pressure.",
-          "detail": "Export-oriented firms in the FTSE 100 may gain from a weaker pound, while domestic-focused companies face higher costs."
+          "plain": "Transport stocks could fall as higher oil prices increase costs.",
+          "detail": "The increase in oil prices is expected to pressure margins in the transportation sector, leading to potential declines in stock prices."
         }
       ],
       "whatMarketMisses": {
-        "plain": "Investors may underestimate the impact of a persistently strong dollar on emerging markets, which could face capital outflows and currency pressures.",
-        "detail": "The dollar's strength could lead to tighter financial conditions in emerging markets, exacerbating capital flight and currency depreciation."
+        "plain": "Investors may not fully appreciate the long-term impact of sustained high oil prices on inflation and economic growth, which could lead to a more aggressive monetary tightening than currently expected.",
+        "detail": "The market might be underestimating the persistence of inflationary pressures from prolonged high oil prices, potentially prompting a more hawkish response from central banks."
       },
       "falsifiers": [
-        "The Fed signals a pause or slowdown in rate hikes.",
-        "UK economic data shows unexpected strength, supporting the pound.",
-        "Global risk sentiment shifts, weakening the dollar."
+        "A significant de-escalation in geopolitical tensions involving Iran",
+        "A rapid decline in oil prices",
+        "Unexpected dovish signals from the Federal Reserve"
       ],
       "tradeExpression": [
         {
-          "idea": "Short GBP/USD",
-          "plain": "Sell GBP/USD to profit from further pound weakness as the Fed tightens.",
-          "instrument": "FX spot or futures",
-          "risk": "A reversal in Fed policy or stronger UK data could strengthen the pound."
+          "idea": "Short US Treasuries",
+          "plain": "Sell US Treasury futures to profit from rising yields driven by inflation concerns.",
+          "instrument": "Sell US 10-year Treasury futures",
+          "risk": "The main risk is a sudden decline in yields due to unexpected dovish central bank actions."
         }
       ],
       "watchNext": [
-        "Upcoming Fed meeting minutes",
-        "UK inflation and employment data releases",
-        "US non-farm payrolls report"
+        "Upcoming Federal Reserve meetings",
+        "Developments in Iran-related geopolitical tensions",
+        "US inflation data releases"
       ],
       "glossary": [
         {
@@ -683,155 +352,498 @@
       "confidence": 3
     },
     {
-      "id": "2026-12-30-european-shares-set-for-best-month-since-april-fed-minutes-e",
-      "rank": 5,
-      "editorNote": "European shares' strong performance signals a shift in investor sentiment, with implications for global equities.",
+      "id": "2026-12-31-dollar-holds-near-22-month-high-as-fed-minutes-show-more-rat",
+      "rank": 3,
+      "editorNote": "The Fed's indication of more rate hikes affects multiple asset classes, including the dollar and gold.",
       "materiality": {
-        "score": 55.4,
+        "score": 66.6,
         "components": {
-          "corroboration": 13,
+          "corroboration": 21,
           "authority": 7,
           "breadth": 13.5,
-          "salience": 12.8,
-          "recency": 9.2
+          "salience": 20,
+          "recency": 5.1
         },
-        "distinctSources": 1,
+        "distinctSources": 2,
         "salienceTerms": [
           "fed",
-          "euro"
+          "rate hike",
+          "interest rate",
+          "gold",
+          "dollar"
         ]
       },
       "sources": [
-        "Investing.com Economy"
+        "Investing.com FX",
+        "Investing.com Commodities"
       ],
       "links": [
         {
-          "name": "Investing.com Economy",
-          "url": "https://www.investing.com/news/economy-news/european-shares-set-for-best-month-since-april-fed-minutes-eyed-5107137",
-          "title": "European shares set for best month since April; Fed minutes eyed"
+          "name": "Investing.com FX",
+          "url": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
+          "title": "Dollar holds near 22-month high as Fed minutes show more rate hikes likely"
+        },
+        {
+          "name": "Investing.com Commodities",
+          "url": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
+          "title": "Gold holds losses after Fed minutes show more interest rate hikes likely"
         }
       ],
       "headlines": [
-        "European shares set for best month since April; Fed minutes eyed"
+        "Dollar holds near 22-month high as Fed minutes show more rate hikes likely",
+        "Gold holds losses after Fed minutes show more interest rate hikes likely"
       ],
-      "newestAt": "2026-12-30T09:42:19.000Z",
-      "headline": "European Shares Surge as Investor Sentiment Shifts",
-      "standfirst": "European shares are experiencing their strongest monthly performance since April.",
+      "newestAt": "2026-12-30T19:26:06.000Z",
+      "headline": "Fed's Rate Hike Signal Boosts Dollar, Pressures Gold Prices",
+      "standfirst": "The Federal Reserve's minutes suggest more interest rate hikes, strengthening the dollar and weighing on gold.",
       "classification": {
-        "eventType": "macro-data",
+        "eventType": "monetary-policy",
         "pricedIn": "partly-priced",
-        "pricedInRationale": "European shares' recent gains suggest some positive sentiment was already expected, but the magnitude of the rally was not fully anticipated.",
+        "pricedInRationale": "The market had expected some hawkishness from the Fed, but the extent of future hikes was underestimated.",
         "persistence": "weeks",
         "regionFocus": [
-          "Europe",
+          "US",
           "Global"
         ]
       },
       "whatHappened": {
-        "plain": "European shares are on track for their best month since April, driven by a shift in investor sentiment. This is happening as markets await the release of the Federal Reserve's minutes.",
-        "whyItMatters": "The strong performance of European shares indicates increased investor confidence, which could influence global equity markets.",
-        "detail": "European equities have rallied significantly, reflecting improved sentiment as investors anticipate the Fed's minutes for guidance on future monetary policy."
+        "plain": "The Federal Reserve released minutes indicating more interest rate hikes are likely. This news pushed the dollar to a 22-month high and kept pressure on gold prices.",
+        "whyItMatters": "A stronger dollar and higher interest rates can affect global trade, investment flows, and commodity prices.",
+        "detail": "The Fed's minutes revealed a consensus for further tightening, which reinforced the dollar's strength and maintained downward pressure on gold, as higher rates make non-yielding assets less attractive."
       },
       "chains": [
         {
           "channel": "policy-reaction",
           "links": [
             {
-              "plain": "Investors expect the Fed to maintain a cautious approach.",
-              "detail": "Market participants anticipate that the Fed will remain cautious in its policy stance, potentially delaying rate hikes."
-            },
-            {
-              "plain": "This expectation supports equity markets globally.",
-              "detail": "A dovish Fed outlook is supportive for global equities, as lower rates enhance the attractiveness of stocks."
+              "plain": "Central banks in other countries may keep rates higher to support their currencies.",
+              "detail": "To prevent their currencies from weakening against the dollar, other central banks might delay rate cuts or even consider hikes."
             }
           ],
-          "endpoint": "global equity investors",
+          "endpoint": "Emerging market currencies",
+          "strength": "moderate"
+        },
+        {
+          "channel": "discount-rate",
+          "links": [
+            {
+              "plain": "Higher US rates can push up global bond yields.",
+              "detail": "As US Treasury yields rise, global bond yields may follow suit due to interconnected capital markets."
+            }
+          ],
+          "endpoint": "Global bond markets",
           "strength": "strong"
         },
         {
           "channel": "fx-terms-of-trade",
           "links": [
             {
-              "plain": "A stronger euro impacts European exporters negatively.",
-              "detail": "The rally in European shares strengthens the euro, which could hurt export competitiveness for European companies."
-            },
-            {
-              "plain": "This could pressure European corporate earnings.",
-              "detail": "A stronger euro reduces the earnings of European exporters when converted from foreign currencies, potentially impacting profit margins."
+              "plain": "A stronger dollar makes US exports more expensive.",
+              "detail": "As the dollar appreciates, US goods become pricier abroad, potentially reducing export competitiveness."
             }
           ],
-          "endpoint": "European exporters",
+          "endpoint": "US exporters",
           "strength": "moderate"
         }
       ],
       "assetImpacts": [
         {
-          "assetClass": "equities",
-          "instrument": "European equities",
-          "direction": "up",
-          "magnitude": "2 to 4%",
-          "horizon": "weeks",
-          "conviction": 4,
-          "order": 1,
-          "plain": "European stocks are likely to continue rising as investor sentiment improves.",
-          "detail": "The rally in European shares is expected to persist, driven by positive sentiment and anticipation of supportive monetary policy."
-        },
-        {
           "assetClass": "fx",
-          "instrument": "EUR/USD",
+          "instrument": "US Dollar Index",
           "direction": "up",
           "magnitude": "1 to 2%",
           "horizon": "weeks",
-          "conviction": 3,
-          "order": 2,
-          "plain": "The euro is likely to strengthen against the dollar as European equities rally.",
-          "detail": "The euro gains as improved sentiment in European stocks attracts capital inflows, supporting the currency against the dollar."
+          "conviction": 4,
+          "order": 1,
+          "plain": "The dollar is likely to continue its upward trend as the Fed signals more rate hikes.",
+          "detail": "The Fed's hawkish stance supports further dollar appreciation, with the index potentially gaining 1 to 2% over the coming weeks."
         },
         {
-          "assetClass": "credit",
-          "instrument": "European corporate bonds",
-          "direction": "tighter",
-          "magnitude": "5 to 10 basis points",
+          "assetClass": "commodities",
+          "instrument": "Gold",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 1,
+          "plain": "Gold prices may decline further as higher rates make it less attractive.",
+          "detail": "With rising interest rates, the opportunity cost of holding non-yielding assets like gold increases, likely driving prices 2 to 4% lower."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US Exporters",
+          "direction": "down",
+          "magnitude": "1 to 3%",
           "horizon": "weeks",
           "conviction": 3,
           "order": 2,
-          "plain": "Credit spreads for European corporate bonds may tighten as investor confidence grows.",
-          "detail": "Improved investor sentiment and a stronger equity market reduce perceived credit risk, leading to tighter spreads in European corporate bonds."
+          "plain": "US exporters could face headwinds due to a stronger dollar making their products more expensive abroad.",
+          "detail": "As the dollar strengthens, US exporters may see reduced demand, leading to potential declines in stock prices by 1 to 3%."
         }
       ],
       "whatMarketMisses": {
-        "plain": "Investors might underestimate the potential impact of a stronger euro on European exporters' earnings, which could dampen the equity rally if it persists.",
-        "detail": "The market may not fully appreciate the negative effects of a sustained euro appreciation on the earnings of European exporters, which could cap equity gains."
+        "plain": "Investors might underestimate the speed at which other central banks could respond to the Fed's move, potentially leading to a more synchronized global rate hike cycle.",
+        "detail": "The market may not fully appreciate the likelihood of other central banks accelerating their rate hikes to maintain currency stability, which could amplify global tightening effects."
       },
       "falsifiers": [
-        "The Fed minutes indicate a more hawkish stance than expected",
-        "A sudden geopolitical event disrupts European markets",
-        "Unexpected weak economic data from Europe"
+        "The Fed signals a pause or reversal in rate hikes.",
+        "Other central banks do not follow the Fed's lead, keeping their rates unchanged.",
+        "US economic data weakens significantly, reducing the need for further hikes."
       ],
       "tradeExpression": [
         {
-          "idea": "Buy European equities",
-          "plain": "Buy European stocks to benefit from the ongoing rally and improved investor sentiment.",
-          "instrument": "Cash equities or equity index futures",
-          "risk": "The main risk is a reversal in sentiment if the Fed minutes are more hawkish than expected."
+          "idea": "Long Dollar Index",
+          "plain": "Buy the US Dollar Index to benefit from expected further dollar strength.",
+          "instrument": "Dollar Index Futures",
+          "risk": "The trade loses if the Fed unexpectedly pauses or reverses its rate hike plans."
         }
       ],
       "watchNext": [
-        "Release of the Federal Reserve minutes",
-        "Upcoming European economic data releases",
-        "Major geopolitical developments"
+        "Upcoming US inflation data releases.",
+        "Statements from other major central banks.",
+        "US employment reports."
       ],
       "glossary": [
         {
           "term": "basis point",
           "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "hawkish",
+          "plain": "A term used to describe a central bank's approach when it is inclined to raise interest rates to curb inflation."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-31-copper-prices-surge-as-trump-puts-15-tariff-on-refined-produ",
+      "rank": 4,
+      "editorNote": "The new tariff on refined copper imports impacts industrial metals and could influence related sectors.",
+      "materiality": {
+        "score": 62.1,
+        "components": {
+          "corroboration": 21,
+          "authority": 13,
+          "breadth": 4.5,
+          "salience": 13.6,
+          "recency": 10
+        },
+        "distinctSources": 2,
+        "salienceTerms": [
+          "tariff",
+          "copper"
+        ]
+      },
+      "sources": [
+        "CNBC",
+        "Investing.com FX"
+      ],
+      "links": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+          "title": "Copper prices surge as Trump puts 15% tariff on refined product"
+        },
+        {
+          "name": "Investing.com FX",
+          "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+          "title": "Trump hits refined copper imports with 15% tariff"
+        }
+      ],
+      "headlines": [
+        "Copper prices surge as Trump puts 15% tariff on refined product",
+        "Trump hits refined copper imports with 15% tariff"
+      ],
+      "newestAt": "2026-12-31T12:52:18.000Z",
+      "headline": "Copper Prices Surge as US Tariff Sparks Supply Concerns",
+      "standfirst": "Trump imposes a 15% tariff on refined copper imports, effective January 1.",
+      "classification": {
+        "eventType": "regulatory",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some policy action but not the specific tariff rate or timing.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US",
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The US government announced a 15% tariff on refined copper imports starting January 1, with plans to increase it to 30% by 2028. This decision is expected to impact the cost of copper and related industries.",
+        "whyItMatters": "Copper is a critical industrial metal, and changes in its price can affect manufacturing costs and economic growth.",
+        "detail": "The tariff aims to reduce dependency on foreign copper, potentially increasing domestic copper production costs and affecting global supply chains."
+      },
+      "chains": [
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "US manufacturers face higher copper costs.",
+              "detail": "The tariff directly increases the cost of imported refined copper, raising input costs for US manufacturers."
+            },
+            {
+              "plain": "Higher costs may reduce profit margins.",
+              "detail": "Manufacturers may struggle to pass on higher costs to consumers, compressing margins."
+            }
+          ],
+          "endpoint": "US manufacturing companies",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "The US dollar may strengthen.",
+              "detail": "A stronger dollar could result from reduced import demand, as tariffs make foreign goods more expensive."
+            },
+            {
+              "plain": "Emerging market currencies may weaken.",
+              "detail": "Countries exporting copper to the US could see their currencies weaken due to reduced demand."
+            }
+          ],
+          "endpoint": "emerging market currencies",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "commodities",
+          "instrument": "Copper futures",
+          "direction": "up",
+          "magnitude": "5 to 10%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Copper prices are likely to rise due to higher import costs and potential supply constraints.",
+          "detail": "The tariff increases costs for US importers, pushing copper prices higher as demand remains steady."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US manufacturing sector",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "US manufacturers may see stock prices fall due to increased input costs and squeezed margins.",
+          "detail": "Higher copper costs could pressure profit margins, leading to a negative outlook for earnings and stock performance."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "Emerging market currencies",
+          "direction": "down",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Emerging market currencies might weaken as copper export revenues decline.",
+          "detail": "Reduced US demand for imported copper could lower export revenues for emerging markets, pressuring their currencies."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "The market may underestimate the long-term impact on global supply chains and the potential for retaliatory tariffs from copper-exporting countries.",
+        "detail": "Investors might not fully price in the risk of supply chain disruptions and retaliatory measures that could exacerbate trade tensions."
+      },
+      "falsifiers": [
+        "Copper prices remain stable despite the tariff",
+        "US manufacturers successfully pass on higher costs",
+        "Emerging market currencies strengthen"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long Copper Futures",
+          "plain": "Buy copper futures to benefit from expected price increases due to the tariff.",
+          "instrument": "futures",
+          "risk": "Copper prices could fall if global demand weakens or tariffs are rolled back."
+        }
+      ],
+      "watchNext": [
+        "US manufacturing PMI data",
+        "Emerging market trade balances",
+        "Any announcements of retaliatory tariffs"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "futures",
+          "plain": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
+        },
+        {
+          "term": "PMI",
+          "plain": "Purchasing Managers' Index, an indicator of the economic health of the manufacturing sector."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2026-12-31-pipelines-bypassing-strait-of-hormuz-provide-critical-outlet",
+      "rank": 5,
+      "editorNote": "The bypassing of the Strait of Hormuz for Middle East crude oil has implications for global oil supply chains.",
+      "materiality": {
+        "score": 70.1,
+        "components": {
+          "corroboration": 13,
+          "authority": 20,
+          "breadth": 13.5,
+          "salience": 20,
+          "recency": 3.6
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "strait",
+          "oil",
+          "crude",
+          "pipeline"
+        ]
+      },
+      "sources": [
+        "US EIA"
+      ],
+      "links": [
+        {
+          "name": "US EIA",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+          "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil"
+        }
+      ],
+      "headlines": [
+        "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil"
+      ],
+      "newestAt": "2026-12-30T14:00:00.000Z",
+      "headline": "Middle East Oil Pipelines Shift Global Supply Dynamics",
+      "standfirst": "New pipelines bypassing the Strait of Hormuz have reshaped oil transport routes.",
+      "classification": {
+        "eventType": "supply-shock",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some impact from these pipelines, but the scale of shipments was underestimated.",
+        "persistence": "lasting",
+        "regionFocus": [
+          "Global",
+          "Middle East"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Pipelines from Saudi Arabia, UAE, and Iraq now transport oil to ports bypassing the Strait of Hormuz. This has increased shipments from these ports to 5.5 million barrels per day since March 2026.",
+        "whyItMatters": "This shift reduces reliance on the Strait of Hormuz, a critical chokepoint, thus altering global oil supply routes.",
+        "detail": "The increased capacity and alternative routing reduce geopolitical risk premiums associated with the Strait of Hormuz, impacting global oil logistics and pricing."
+      },
+      "chains": [
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "Middle Eastern countries export more oil without Hormuz risks.",
+              "detail": "Bypassing Hormuz lowers geopolitical risks, stabilizing Middle Eastern oil exports."
+            },
+            {
+              "plain": "Stable exports strengthen Middle Eastern currencies.",
+              "detail": "Reduced risk premiums and steady revenue flows support local currencies."
+            }
+          ],
+          "endpoint": "Middle Eastern currencies",
+          "strength": "moderate"
+        },
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Oil companies benefit from lower transport risks.",
+              "detail": "Reduced geopolitical risk lowers insurance and transport costs for oil companies."
+            },
+            {
+              "plain": "Lower costs improve profit margins for oil exporters.",
+              "detail": "Cost savings from bypassing Hormuz enhance net margins for oil firms."
+            }
+          ],
+          "endpoint": "Middle Eastern oil companies",
+          "strength": "strong"
+        },
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Stable oil supply reduces pressure on central banks.",
+              "detail": "Less volatility in oil prices may lead central banks to maintain current interest rates."
+            }
+          ],
+          "endpoint": "Central bank policies",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "fx",
+          "instrument": "Saudi Riyal",
+          "direction": "up",
+          "magnitude": "0.5 to 1%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The Saudi Riyal is likely to strengthen due to stable oil revenues.",
+          "detail": "Increased oil exports and reduced geopolitical risks support the Riyal, enhancing its value."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "Middle Eastern oil companies",
+          "direction": "up",
+          "magnitude": "3 to 5%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Shares in Middle Eastern oil companies are expected to rise due to improved margins.",
+          "detail": "Cost savings from bypassing Hormuz enhance profitability, boosting share prices."
+        },
+        {
+          "assetClass": "commodities",
+          "instrument": "Brent Crude Oil",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "days",
+          "conviction": 2,
+          "order": 2,
+          "plain": "Brent crude prices may decrease as supply routes stabilize.",
+          "detail": "Increased exports and reduced risk premiums could exert downward pressure on Brent prices."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may not fully appreciate how these pipelines reduce long-term geopolitical risks, potentially leading to more stable oil prices and less volatility.",
+        "detail": "The market may underestimate the long-term impact of reduced geopolitical risk premiums on oil price stability."
+      },
+      "falsifiers": [
+        "Increased geopolitical tensions in the Middle East.",
+        "Disruptions in pipeline operations.",
+        "Unexpected changes in global oil demand."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long Middle Eastern Oil Equities",
+          "plain": "Buy shares in Middle Eastern oil companies to benefit from improved profitability.",
+          "instrument": "Cash equities or equity futures",
+          "risk": "A sharp drop in global oil demand could negate the benefits of cost savings."
+        }
+      ],
+      "watchNext": [
+        "OPEC meetings for policy changes.",
+        "Geopolitical developments in the Middle East.",
+        "Global oil demand forecasts."
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "geopolitical risk premium",
+          "plain": "The additional cost or price increase due to potential political instability or conflict in a region."
         }
       ],
       "confidence": 3
     }
   ],
   "diagnostics": {
-    "articlesIngested": 146,
+    "articlesIngested": 158,
     "clustersConsidered": 25,
     "feeds": [
       {
@@ -840,7 +852,7 @@
         "ok": true,
         "parsed": 20,
         "fresh": 1,
-        "ms": 244,
+        "ms": 130,
         "error": null
       },
       {
@@ -848,8 +860,8 @@
         "name": "Federal Reserve (Monetary)",
         "ok": true,
         "parsed": 15,
-        "fresh": 0,
-        "ms": 94,
+        "fresh": 1,
+        "ms": 91,
         "error": null
       },
       {
@@ -858,7 +870,7 @@
         "ok": true,
         "parsed": 15,
         "fresh": 0,
-        "ms": 849,
+        "ms": 850,
         "error": null
       },
       {
@@ -867,7 +879,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 387,
+        "ms": 655,
         "error": "HTTP 404"
       },
       {
@@ -876,7 +888,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 650,
+        "ms": 597,
         "error": "HTTP 404"
       },
       {
@@ -885,16 +897,16 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 440,
+        "ms": 601,
         "error": "HTTP 403"
       },
       {
         "id": "eia",
         "name": "US EIA",
         "ok": true,
-        "parsed": 22,
+        "parsed": 23,
         "fresh": 1,
-        "ms": 614,
+        "ms": 617,
         "error": null
       },
       {
@@ -903,7 +915,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 576,
+        "ms": 593,
         "error": null
       },
       {
@@ -912,7 +924,7 @@
         "ok": true,
         "parsed": 30,
         "fresh": 0,
-        "ms": 574,
+        "ms": 591,
         "error": null
       },
       {
@@ -921,7 +933,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 0,
-        "ms": 594,
+        "ms": 619,
         "error": null
       },
       {
@@ -929,17 +941,17 @@
         "name": "WSJ Markets",
         "ok": true,
         "parsed": 61,
-        "fresh": 27,
-        "ms": 591,
+        "fresh": 29,
+        "ms": 621,
         "error": null
       },
       {
         "id": "wsj-world",
         "name": "WSJ World",
         "ok": true,
-        "parsed": 75,
-        "fresh": 25,
-        "ms": 586,
+        "parsed": 73,
+        "fresh": 23,
+        "ms": 669,
         "error": null
       },
       {
@@ -948,7 +960,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 638,
+        "ms": 654,
         "error": "HTTP 404"
       },
       {
@@ -956,8 +968,8 @@
         "name": "CNBC",
         "ok": true,
         "parsed": 30,
-        "fresh": 27,
-        "ms": 762,
+        "fresh": 30,
+        "ms": 935,
         "error": null
       },
       {
@@ -965,17 +977,17 @@
         "name": "CNBC Economy",
         "ok": true,
         "parsed": 30,
-        "fresh": 0,
-        "ms": 859,
+        "fresh": 1,
+        "ms": 904,
         "error": null
       },
       {
         "id": "ft",
         "name": "Financial Times",
         "ok": true,
-        "parsed": 11,
-        "fresh": 11,
-        "ms": 1309,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 1455,
         "error": null
       },
       {
@@ -983,8 +995,8 @@
         "name": "BBC Business",
         "ok": true,
         "parsed": 49,
-        "fresh": 7,
-        "ms": 657,
+        "fresh": 13,
+        "ms": 960,
         "error": null
       },
       {
@@ -993,7 +1005,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 658,
+        "ms": 855,
         "error": "HTTP 403"
       },
       {
@@ -1001,8 +1013,8 @@
         "name": "Investing.com FX",
         "ok": true,
         "parsed": 10,
-        "fresh": 7,
-        "ms": 776,
+        "fresh": 9,
+        "ms": 941,
         "error": null
       },
       {
@@ -1011,7 +1023,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 775,
+        "ms": 937,
         "error": null
       },
       {
@@ -1020,7 +1032,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 775,
+        "ms": 946,
         "error": null
       },
       {
@@ -1029,7 +1041,7 @@
         "ok": false,
         "parsed": 0,
         "fresh": 0,
-        "ms": 5120,
+        "ms": 1096,
         "error": "HTTP 404"
       },
       {
@@ -1038,7 +1050,7 @@
         "ok": true,
         "parsed": 10,
         "fresh": 10,
-        "ms": 776,
+        "ms": 934,
         "error": null
       }
     ],
@@ -1047,15 +1059,15 @@
         "provider": "stooq",
         "ok": false,
         "count": 0,
-        "ms": 733,
+        "ms": 729,
         "error": "Error: HTTP 404"
       },
       {
         "provider": "yahoo",
-        "ok": true,
-        "count": 1,
-        "ms": 126,
-        "error": null
+        "ok": false,
+        "count": 0,
+        "ms": 210,
+        "error": "no rows"
       },
       {
         "provider": "fred",
@@ -1067,11 +1079,11 @@
     ],
     "usage": {
       "calls": 6,
-      "inputTokens": 12428,
-      "outputTokens": 5945,
-      "estimatedCostUsd": 0.0905
+      "inputTokens": 12737,
+      "outputTokens": 5913,
+      "estimatedCostUsd": 0.091
     },
-    "runtimeMs": 26368
+    "runtimeMs": 22271
   },
   "scorecardSummary": {
     "total": 65,
