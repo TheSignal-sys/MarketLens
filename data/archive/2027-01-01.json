@@ -1,0 +1,1123 @@
+{
+  "version": 1,
+  "date": "2027-01-01",
+  "dateLabel": "Friday, 1 January 2027",
+  "generatedAt": "2027-01-01T13:34:24.260Z",
+  "model": "openai/gpt-4o",
+  "marketRead": {
+    "headline": "Geopolitical tensions and trade tariffs dominate",
+    "body": "Rising tensions between the US and Iran are driving oil prices higher, which could impact inflation and interest rates. Increased US tariffs on Canadian autos and copper imports suggest escalating trade tensions, potentially affecting equities and commodities. Investors should brace for volatility as these geopolitical and trade developments unfold.",
+    "regime": "geopolitical and trade uncertainty"
+  },
+  "snapshot": {
+    "quotes": [],
+    "report": [
+      {
+        "provider": "stooq",
+        "ok": false,
+        "count": 0,
+        "ms": 589,
+        "error": "Error: HTTP 404"
+      },
+      {
+        "provider": "yahoo",
+        "ok": false,
+        "count": 0,
+        "ms": 500,
+        "error": "no rows"
+      },
+      {
+        "provider": "fred",
+        "ok": false,
+        "count": 0,
+        "ms": 0,
+        "error": "no rows"
+      }
+    ],
+    "fetchedAt": "2027-01-01T13:34:06.964Z"
+  },
+  "stories": [
+    {
+      "id": "2027-01-01-oil-futures-bounce-as-trump-said-mulling-new-strikes-on-iran",
+      "rank": 1,
+      "editorNote": "US-Iran tensions are causing significant oil price movements, affecting multiple asset classes.",
+      "materiality": {
+        "score": 68.9,
+        "components": {
+          "corroboration": 26,
+          "authority": 13,
+          "breadth": 4.5,
+          "salience": 20,
+          "recency": 5.4
+        },
+        "distinctSources": 3,
+        "salienceTerms": [
+          "strait",
+          "strike",
+          "repo",
+          "oil"
+        ]
+      },
+      "sources": [
+        "WSJ Markets",
+        "WSJ World",
+        "Investing.com Commodities"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
+          "title": "Oil Futures Bounce as Trump Said Mulling New Strikes on Iran"
+        },
+        {
+          "name": "WSJ World",
+          "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews",
+          "title": "Trump Is Considering New Strikes on Iran"
+        },
+        {
+          "name": "Investing.com Commodities",
+          "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
+          "title": "Oil surges 7% as Trump weighs resuming Iran strikes"
+        }
+      ],
+      "headlines": [
+        "Oil Futures Bounce as Trump Said Mulling New Strikes on Iran",
+        "Trump Is Considering New Strikes on Iran",
+        "Oil surges 7% as Trump weighs resuming Iran strikes"
+      ],
+      "newestAt": "2026-12-31T20:58:00.000Z",
+      "headline": "Oil Prices Surge as US-Iran Tensions Escalate",
+      "standfirst": "Oil futures jumped after reports that President Trump is considering new strikes on Iran.",
+      "classification": {
+        "eventType": "geopolitical",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some geopolitical risk, but the scale of the potential conflict was underestimated.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "Global",
+          "US",
+          "Middle East"
+        ]
+      },
+      "whatHappened": {
+        "plain": "Oil prices rose sharply after news that President Trump is considering resuming military strikes on Iran. This development has heightened geopolitical tensions, particularly in the Middle East.",
+        "whyItMatters": "Rising oil prices can increase costs for businesses and consumers, affecting global economic growth and inflation.",
+        "detail": "The geopolitical risk premium in oil prices has increased as markets react to potential disruptions in Middle Eastern oil supply, a critical region for global energy markets."
+      },
+      "chains": [
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Higher oil prices increase costs for transportation companies.",
+              "detail": "Rising fuel costs squeeze margins for logistics and airline companies, impacting their earnings."
+            },
+            {
+              "plain": "Increased costs may lead to higher prices for consumers.",
+              "detail": "Companies may pass on higher fuel costs to consumers, potentially leading to inflationary pressures."
+            }
+          ],
+          "endpoint": "transportation companies",
+          "strength": "strong"
+        },
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Central banks may delay interest rate cuts due to inflation fears.",
+              "detail": "Rising oil prices could lead central banks to hold off on easing monetary policy, as inflation risks become more pronounced."
+            }
+          ],
+          "endpoint": "central banks",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "commodities",
+          "instrument": "Brent crude oil",
+          "direction": "up",
+          "magnitude": "5 to 10%",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Oil prices are likely to remain elevated in the short term due to geopolitical tensions.",
+          "detail": "The risk of supply disruptions in the Middle East is pushing Brent crude prices higher, reflecting increased geopolitical risk premiums."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "Airlines",
+          "direction": "down",
+          "magnitude": "3 to 5%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Airline stocks may fall as higher fuel costs squeeze profit margins.",
+          "detail": "With fuel being a significant cost component, rising oil prices are likely to negatively impact airline earnings, leading to a sell-off in the sector."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
+          "conviction": 2,
+          "order": 2,
+          "plain": "Bond yields may rise as inflation concerns grow due to higher oil prices.",
+          "detail": "The potential for increased inflation pressures from higher energy costs could lead to a repricing of interest rate expectations, pushing yields higher."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may not fully appreciate the potential for prolonged geopolitical tensions to disrupt global supply chains, leading to sustained inflationary pressures beyond just oil prices.",
+        "detail": "The market might be underestimating the secondary effects of prolonged US-Iran tensions, such as broader disruptions in trade and supply chains that could lead to more persistent inflation."
+      },
+      "falsifiers": [
+        "A de-escalation in US-Iran tensions",
+        "A significant drop in oil prices due to increased supply from other regions",
+        "Central banks deciding to cut rates despite inflation concerns"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long Brent Crude Futures",
+          "plain": "Buy Brent crude futures to benefit from rising oil prices due to geopolitical tensions.",
+          "instrument": "futures",
+          "risk": "The main risk is a sudden de-escalation in tensions, leading to a drop in oil prices."
+        }
+      ],
+      "watchNext": [
+        "Official statements from the US government regarding military actions",
+        "OPEC's response to potential supply disruptions",
+        "Central bank meetings and inflation reports"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2027-01-01-trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalati",
+      "rank": 2,
+      "editorNote": "The new tariffs on Canadian autos could have lasting effects on trade relations and the auto industry.",
+      "materiality": {
+        "score": 65.9,
+        "components": {
+          "corroboration": 21,
+          "authority": 13,
+          "breadth": 4.5,
+          "salience": 20,
+          "recency": 7.4
+        },
+        "distinctSources": 2,
+        "salienceTerms": [
+          "tariff",
+          "trade war",
+          "war"
+        ]
+      },
+      "sources": [
+        "CNBC",
+        "BBC Business"
+      ],
+      "links": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+          "title": "Trump hikes Canada auto tariffs to 35%"
+        },
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation"
+        }
+      ],
+      "headlines": [
+        "Trump hikes Canada auto tariffs to 35%",
+        "Trump raises US auto tariffs on Canada in trade war escalation"
+      ],
+      "newestAt": "2027-01-01T04:10:27.000Z",
+      "headline": "US Auto Tariffs on Canada Threaten North American Trade",
+      "standfirst": "Trump raises US auto tariffs on Canada to 35%, impacting trade relations.",
+      "classification": {
+        "eventType": "geopolitical",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market had anticipated some trade tensions but not the extent of the tariff hike.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US",
+          "Canada",
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The US has increased tariffs on Canadian automobiles to 35%, escalating trade tensions. This move is part of a broader trade conflict between the US and Canada.",
+        "whyItMatters": "The tariffs could disrupt the North American automotive sector, affecting supply chains and pricing.",
+        "detail": "The tariff hike is a significant escalation in the US-Canada trade dispute, likely impacting auto manufacturers' costs and supply chain logistics."
+      },
+      "chains": [
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Higher tariffs raise costs for US auto manufacturers importing from Canada.",
+              "detail": "The 35% tariff increases the cost base for US companies importing Canadian vehicles, squeezing profit margins."
+            },
+            {
+              "plain": "US manufacturers may raise car prices to offset increased costs.",
+              "detail": "To maintain margins, US automakers might pass on the tariff costs to consumers through higher vehicle prices."
+            }
+          ],
+          "endpoint": "US consumers",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "The Canadian dollar weakens as trade tensions rise.",
+              "detail": "Increased tariffs reduce demand for Canadian exports, exerting downward pressure on the CAD/USD exchange rate."
+            },
+            {
+              "plain": "Weaker Canadian dollar makes other Canadian exports more competitive globally.",
+              "detail": "A depreciated CAD boosts the competitiveness of non-auto Canadian exports, potentially offsetting some negative impacts."
+            }
+          ],
+          "endpoint": "Canadian exporters",
+          "strength": "moderate"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "equities",
+          "instrument": "US auto manufacturers",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "US auto stocks may fall as higher tariffs increase costs.",
+          "detail": "The cost increase from tariffs directly impacts profit margins for US auto companies, leading to a sell-off in their stocks."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "CAD/USD",
+          "direction": "down",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The Canadian dollar could weaken due to reduced export demand.",
+          "detail": "Tariffs dampen demand for Canadian goods, leading to a depreciation of the CAD against the USD."
+        },
+        {
+          "assetClass": "credit",
+          "instrument": "Canadian corporate bonds",
+          "direction": "wider",
+          "magnitude": "10 to 20 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Credit spreads for Canadian companies might widen due to increased economic uncertainty.",
+          "detail": "Trade tensions raise economic risks, leading investors to demand higher yields on Canadian corporate debt."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the long-term impact on supply chains and the potential for retaliatory tariffs from Canada.",
+        "detail": "The market might not fully price in prolonged supply chain disruptions and potential Canadian countermeasures, which could further escalate trade tensions."
+      },
+      "falsifiers": [
+        "Canada announces retaliatory tariffs on US goods.",
+        "US auto manufacturers absorb costs without raising prices.",
+        "The Canadian dollar strengthens despite tariffs."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short US Auto Stocks",
+          "plain": "Sell shares of US auto manufacturers to profit from expected cost increases.",
+          "instrument": "equity short",
+          "risk": "If tariffs are rolled back or absorbed, auto stocks could rebound."
+        }
+      ],
+      "watchNext": [
+        "Canadian government response to US tariffs.",
+        "Earnings reports from major US auto manufacturers.",
+        "US-Canada trade negotiations."
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        },
+        {
+          "term": "credit spreads",
+          "plain": "The difference in yield between a corporate bond and a government bond of the same maturity, reflecting credit risk."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2027-01-01-copper-prices-jump-the-most-since-july-2025-after-trump-s-15",
+      "rank": 3,
+      "editorNote": "The tariff on copper imports impacts commodity prices and has broader implications for trade.",
+      "materiality": {
+        "score": 57,
+        "components": {
+          "corroboration": 21,
+          "authority": 13,
+          "breadth": 4.5,
+          "salience": 13.6,
+          "recency": 4.9
+        },
+        "distinctSources": 2,
+        "salienceTerms": [
+          "tariff",
+          "copper"
+        ]
+      },
+      "sources": [
+        "CNBC",
+        "Investing.com FX"
+      ],
+      "links": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+          "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff"
+        },
+        {
+          "name": "Investing.com FX",
+          "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+          "title": "Trump hits refined copper imports with 15% tariff"
+        }
+      ],
+      "headlines": [
+        "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+        "Trump hits refined copper imports with 15% tariff"
+      ],
+      "newestAt": "2026-12-31T19:21:31.000Z",
+      "headline": "Copper Prices Surge as Trump Imposes Tariff on Imports",
+      "standfirst": "Copper futures spiked after Trump announced a 15% tariff on refined copper imports.",
+      "classification": {
+        "eventType": "geopolitical",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "The market anticipated some trade tensions but not the specific tariff details, leading to partial repricing.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US",
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "President Trump imposed a 15% tariff on refined copper imports starting January 1. This tariff will increase to 30% in 2028.",
+        "whyItMatters": "The tariff affects copper prices, impacting industries relying on copper and potentially altering global trade dynamics.",
+        "detail": "The imposition of a 15% tariff on refined copper imports by the US is a significant trade policy shift that affects commodity markets and has broader economic implications."
+      },
+      "chains": [
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "US manufacturers face higher costs for copper.",
+              "detail": "The tariff increases input costs for US manufacturers reliant on imported copper, squeezing profit margins."
+            },
+            {
+              "plain": "Manufacturers may pass costs to consumers.",
+              "detail": "To maintain margins, manufacturers might raise prices, leading to higher consumer costs."
+            }
+          ],
+          "endpoint": "US consumers",
+          "strength": "strong"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "US dollar might strengthen as copper imports decline.",
+              "detail": "Reduced copper imports could improve the US trade balance, supporting the dollar."
+            }
+          ],
+          "endpoint": "US dollar",
+          "strength": "moderate"
+        },
+        {
+          "channel": "substitution",
+          "links": [
+            {
+              "plain": "Industries may seek alternative materials.",
+              "detail": "Higher copper costs drive industries to explore cheaper substitutes, affecting demand for related commodities."
+            }
+          ],
+          "endpoint": "Alternative materials",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "commodities",
+          "instrument": "Copper futures",
+          "direction": "up",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Copper prices are likely to rise due to the tariff, increasing costs for industries.",
+          "detail": "The tariff directly raises the cost of imported copper, pushing futures prices higher as markets adjust."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "US manufacturing stocks",
+          "direction": "down",
+          "magnitude": "1 to 2%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Manufacturing stocks may fall as higher copper costs squeeze margins.",
+          "detail": "Increased input costs from tariffs could reduce profitability for manufacturers, pressuring stock prices."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "US dollar",
+          "direction": "up",
+          "magnitude": "0.5 to 1%",
+          "horizon": "weeks",
+          "conviction": 2,
+          "order": 2,
+          "plain": "The dollar might strengthen as reduced imports improve the trade balance.",
+          "detail": "The tariff could lead to a lower trade deficit, supporting the dollar through improved terms of trade."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the long-term impact on supply chains as industries adjust to higher copper costs.",
+        "detail": "The market might not fully price in the extended adjustments required in supply chains to cope with sustained higher copper costs."
+      },
+      "falsifiers": [
+        "A rollback of the tariff",
+        "Increased domestic copper production",
+        "Substantial currency interventions"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long Copper Futures",
+          "plain": "Buy copper futures to benefit from rising prices due to the tariff.",
+          "instrument": "Futures",
+          "risk": "The main risk is a policy reversal or increased domestic supply that caps price gains."
+        }
+      ],
+      "watchNext": [
+        "US manufacturing data releases",
+        "Statements from the US Trade Representative",
+        "Copper inventory reports"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2027-01-01-u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-no",
+      "rank": 4,
+      "editorNote": "US stock market reactions to Iran tensions indicate broader market sentiment shifts.",
+      "materiality": {
+        "score": 63.7,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 13.5,
+          "salience": 18.7,
+          "recency": 5.5
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "rate hike",
+          "strike",
+          "oil"
+        ]
+      },
+      "sources": [
+        "WSJ Markets"
+      ],
+      "links": [
+        {
+          "name": "WSJ Markets",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main",
+          "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note"
+        }
+      ],
+      "headlines": [
+        "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note"
+      ],
+      "newestAt": "2026-12-31T21:26:00.000Z",
+      "headline": "US Stocks Drop as Iran Tensions Raise Oil Prices and Rate Fears",
+      "standfirst": "US stocks fell due to rising tensions with Iran, pushing oil prices higher and increasing concerns about interest rate hikes.",
+      "classification": {
+        "eventType": "geopolitical",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "Investors had anticipated some geopolitical risk, but the potential for new strikes added unexpected pressure.",
+        "persistence": "weeks",
+        "regionFocus": [
+          "US",
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "US stocks declined on the last trading day of the year as tensions with Iran escalated. The possibility of new military strikes raised oil prices and concerns about further interest rate hikes.",
+        "whyItMatters": "Rising oil prices can lead to higher inflation, prompting central banks to consider interest rate hikes, which can negatively impact stock markets.",
+        "detail": "The geopolitical tension with Iran has led to a spike in oil prices, increasing inflationary pressures. This has raised the likelihood of the Federal Reserve maintaining or even increasing interest rates."
+      },
+      "chains": [
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Higher oil prices increase inflation expectations.",
+              "detail": "The rise in oil prices directly feeds into higher headline inflation, which central banks monitor closely."
+            },
+            {
+              "plain": "The Fed may delay rate cuts or consider hikes.",
+              "detail": "With inflation pressures mounting, the Federal Reserve might hold off on easing monetary policy or even consider additional rate hikes."
+            }
+          ],
+          "endpoint": "US monetary policy",
+          "strength": "strong"
+        },
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Higher oil prices increase costs for companies.",
+              "detail": "Companies face higher input costs due to rising oil prices, which can squeeze profit margins."
+            },
+            {
+              "plain": "Reduced profit margins may lead to lower stock prices.",
+              "detail": "As companies report lower earnings due to increased costs, stock prices could decline further."
+            }
+          ],
+          "endpoint": "US equities",
+          "strength": "moderate"
+        },
+        {
+          "channel": "fx-terms-of-trade",
+          "links": [
+            {
+              "plain": "Higher oil prices strengthen the US dollar.",
+              "detail": "As oil prices rise, the US dollar typically strengthens due to increased demand for oil priced in dollars."
+            },
+            {
+              "plain": "A stronger dollar impacts US exporters negatively.",
+              "detail": "US exporters face headwinds as a stronger dollar makes their goods more expensive abroad."
+            }
+          ],
+          "endpoint": "US exporters",
+          "strength": "speculative"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "equities",
+          "instrument": "S&P 500",
+          "direction": "down",
+          "magnitude": "1.5 to 2.5%",
+          "horizon": "days",
+          "conviction": 4,
+          "order": 1,
+          "plain": "The S&P 500 is likely to fall as investors react to geopolitical tensions and potential rate hikes.",
+          "detail": "With rising oil prices and inflation concerns, investors are selling equities, expecting tighter monetary policy."
+        },
+        {
+          "assetClass": "commodities",
+          "instrument": "Crude oil",
+          "direction": "up",
+          "magnitude": "3 to 5%",
+          "horizon": "intraday",
+          "conviction": 5,
+          "order": 1,
+          "plain": "Crude oil prices are expected to rise sharply due to fears of supply disruptions.",
+          "detail": "Geopolitical tensions with Iran are driving oil prices higher as markets price in potential supply constraints."
+        },
+        {
+          "assetClass": "fx",
+          "instrument": "US Dollar Index",
+          "direction": "up",
+          "magnitude": "0.5 to 1%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "The US dollar is likely to strengthen as oil prices rise and inflation concerns grow.",
+          "detail": "As oil prices climb, the dollar benefits from safe-haven flows and increased demand for oil transactions."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "Investors may underestimate the long-term impact of sustained high oil prices on global growth and inflation, which could lead to prolonged monetary tightening.",
+        "detail": "The market might not fully price in the potential for sustained high oil prices to dampen global economic growth and keep inflation elevated, forcing central banks to maintain tighter policies longer than expected."
+      },
+      "falsifiers": [
+        "A rapid de-escalation of tensions with Iran",
+        "A significant drop in oil prices",
+        "A dovish shift in Fed communication"
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Short US equities",
+          "plain": "Sell US equities to hedge against potential further declines due to geopolitical tensions and rate hike fears.",
+          "instrument": "Short S&P 500 futures",
+          "risk": "The main risk is a quick resolution to the Iran tensions, leading to a market rebound."
+        }
+      ],
+      "watchNext": [
+        "Upcoming Federal Reserve meeting",
+        "Developments in US-Iran relations",
+        "Next US inflation report"
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    },
+    {
+      "id": "2027-01-01-the-strongest-el-ni-o-in-decades-is-set-to-push-up-shipping-",
+      "rank": 5,
+      "editorNote": "The El Niño event could have persistent effects on shipping and food prices, influencing inflation.",
+      "materiality": {
+        "score": 50.9,
+        "components": {
+          "corroboration": 13,
+          "authority": 13,
+          "breadth": 4.5,
+          "salience": 12.8,
+          "recency": 7.6
+        },
+        "distinctSources": 1,
+        "salienceTerms": [
+          "ppi",
+          "rout"
+        ]
+      },
+      "sources": [
+        "CNBC"
+      ],
+      "links": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+          "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027"
+        }
+      ],
+      "headlines": [
+        "The strongest El Niño in decades is set to push up shipping and food prices in 2027"
+      ],
+      "newestAt": "2027-01-01T05:01:01.000Z",
+      "headline": "El Niño Drives Up Food and Shipping Costs, Pressuring Inflation",
+      "standfirst": "The strongest El Niño since 1950 is expected to increase food and shipping prices in 2027.",
+      "classification": {
+        "eventType": "supply-shock",
+        "pricedIn": "partly-priced",
+        "pricedInRationale": "Markets have started to adjust for potential supply disruptions, but full impacts are not yet reflected.",
+        "persistence": "lasting",
+        "regionFocus": [
+          "Global"
+        ]
+      },
+      "whatHappened": {
+        "plain": "The strongest El Niño in decades is disrupting weather patterns, affecting crop yields and shipping routes globally.",
+        "whyItMatters": "These disruptions could lead to higher food and shipping costs, impacting inflation and economic growth.",
+        "detail": "El Niño's impact on weather can severely disrupt agricultural output and complicate logistics, leading to increased costs across these sectors."
+      },
+      "chains": [
+        {
+          "channel": "earnings",
+          "links": [
+            {
+              "plain": "Higher food prices reduce consumer spending on other goods.",
+              "detail": "Increased food costs squeeze household budgets, reducing disposable income for non-essential purchases."
+            },
+            {
+              "plain": "Retailers face lower sales volumes and reduced profit margins.",
+              "detail": "As consumers cut back on discretionary spending, retailers may see a decline in sales and profit margins."
+            }
+          ],
+          "endpoint": "consumer goods companies",
+          "strength": "moderate"
+        },
+        {
+          "channel": "policy-reaction",
+          "links": [
+            {
+              "plain": "Central banks may delay interest rate cuts due to inflation concerns.",
+              "detail": "Persistently high inflation from increased food and shipping costs could lead central banks to maintain higher interest rates longer."
+            }
+          ],
+          "endpoint": "central banks",
+          "strength": "strong"
+        }
+      ],
+      "assetImpacts": [
+        {
+          "assetClass": "commodities",
+          "instrument": "agricultural commodities",
+          "direction": "up",
+          "magnitude": "5 to 10%",
+          "horizon": "weeks",
+          "conviction": 4,
+          "order": 1,
+          "plain": "Agricultural commodity prices are likely to rise as crop yields fall due to adverse weather.",
+          "detail": "Reduced supply from key agricultural regions will likely push prices higher as demand remains stable."
+        },
+        {
+          "assetClass": "equities",
+          "instrument": "consumer goods companies",
+          "direction": "down",
+          "magnitude": "2 to 4%",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "Shares in consumer goods companies might fall as higher food prices squeeze consumer budgets.",
+          "detail": "With less disposable income, consumers may reduce spending on non-essential goods, impacting company revenues."
+        },
+        {
+          "assetClass": "rates",
+          "instrument": "US 10-year Treasury yield",
+          "direction": "up",
+          "magnitude": "5 to 10 basis points",
+          "horizon": "weeks",
+          "conviction": 3,
+          "order": 2,
+          "plain": "US Treasury yields may rise as inflation concerns delay rate cuts.",
+          "detail": "Increased inflation expectations could lead to a repricing of rate cut probabilities, pushing yields higher."
+        }
+      ],
+      "whatMarketMisses": {
+        "plain": "The market may underestimate the persistence of El Niño's impact on inflation, leading to prolonged higher interest rates.",
+        "detail": "Investors may not fully account for the extended duration of inflationary pressures from El Niño, affecting rate expectations."
+      },
+      "falsifiers": [
+        "El Niño's impact on weather patterns proves less severe than expected.",
+        "Central banks prioritize growth over inflation, cutting rates despite rising prices.",
+        "Improved agricultural technology mitigates crop yield losses."
+      ],
+      "tradeExpression": [
+        {
+          "idea": "Long Agricultural Commodities",
+          "plain": "Buy agricultural commodity futures to benefit from expected price increases due to supply disruptions.",
+          "instrument": "futures",
+          "risk": "Weather conditions improve unexpectedly, stabilizing supply and prices."
+        }
+      ],
+      "watchNext": [
+        "Monthly inflation reports to gauge the impact of rising food prices.",
+        "Central bank meetings for policy updates on interest rates.",
+        "Weather forecasts for updates on El Niño's progression."
+      ],
+      "glossary": [
+        {
+          "term": "basis point",
+          "plain": "One hundredth of a percentage point. A move from 4.00% to 4.10% is ten basis points."
+        }
+      ],
+      "confidence": 3
+    }
+  ],
+  "diagnostics": {
+    "articlesIngested": 141,
+    "clustersConsidered": 25,
+    "feeds": [
+      {
+        "id": "fed",
+        "name": "Federal Reserve",
+        "ok": true,
+        "parsed": 20,
+        "fresh": 0,
+        "ms": 123,
+        "error": null
+      },
+      {
+        "id": "fed-fomc",
+        "name": "Federal Reserve (Monetary)",
+        "ok": true,
+        "parsed": 15,
+        "fresh": 0,
+        "ms": 95,
+        "error": null
+      },
+      {
+        "id": "ecb",
+        "name": "European Central Bank",
+        "ok": true,
+        "parsed": 15,
+        "fresh": 0,
+        "ms": 648,
+        "error": null
+      },
+      {
+        "id": "boe",
+        "name": "Bank of England",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 803,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "imf",
+        "name": "IMF",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 458,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "bls",
+        "name": "US Bureau of Labor Statistics",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 464,
+        "error": "HTTP 403"
+      },
+      {
+        "id": "eia",
+        "name": "US EIA",
+        "ok": true,
+        "parsed": 23,
+        "fresh": 0,
+        "ms": 570,
+        "error": null
+      },
+      {
+        "id": "mw-top",
+        "name": "MarketWatch",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 591,
+        "error": null
+      },
+      {
+        "id": "mw-pulse",
+        "name": "MarketWatch Market Pulse",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 0,
+        "ms": 586,
+        "error": null
+      },
+      {
+        "id": "mw-rt",
+        "name": "MarketWatch Real-time",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 0,
+        "ms": 694,
+        "error": null
+      },
+      {
+        "id": "wsj-markets",
+        "name": "WSJ Markets",
+        "ok": true,
+        "parsed": 60,
+        "fresh": 23,
+        "ms": 685,
+        "error": null
+      },
+      {
+        "id": "wsj-world",
+        "name": "WSJ World",
+        "ok": true,
+        "parsed": 72,
+        "fresh": 22,
+        "ms": 867,
+        "error": null
+      },
+      {
+        "id": "yahoo-fin",
+        "name": "Yahoo Finance",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 953,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "cnbc-top",
+        "name": "CNBC",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 25,
+        "ms": 976,
+        "error": null
+      },
+      {
+        "id": "cnbc-econ",
+        "name": "CNBC Economy",
+        "ok": true,
+        "parsed": 30,
+        "fresh": 1,
+        "ms": 1079,
+        "error": null
+      },
+      {
+        "id": "ft",
+        "name": "Financial Times",
+        "ok": true,
+        "parsed": 11,
+        "fresh": 11,
+        "ms": 2004,
+        "error": null
+      },
+      {
+        "id": "bbc-biz",
+        "name": "BBC Business",
+        "ok": true,
+        "parsed": 51,
+        "fresh": 15,
+        "ms": 1018,
+        "error": null
+      },
+      {
+        "id": "guardian-biz",
+        "name": "Guardian Business",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 1014,
+        "error": "HTTP 403"
+      },
+      {
+        "id": "inv-fx",
+        "name": "Investing.com FX",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 7,
+        "ms": 1091,
+        "error": null
+      },
+      {
+        "id": "inv-cmdty",
+        "name": "Investing.com Commodities",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 7,
+        "ms": 1090,
+        "error": null
+      },
+      {
+        "id": "inv-econ",
+        "name": "Investing.com Economy",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 1171,
+        "error": null
+      },
+      {
+        "id": "inv-bonds",
+        "name": "Investing.com Bonds",
+        "ok": false,
+        "parsed": 0,
+        "fresh": 0,
+        "ms": 1199,
+        "error": "HTTP 404"
+      },
+      {
+        "id": "inv-stock",
+        "name": "Investing.com Equities",
+        "ok": true,
+        "parsed": 10,
+        "fresh": 10,
+        "ms": 1091,
+        "error": null
+      }
+    ],
+    "marketProviders": [
+      {
+        "provider": "stooq",
+        "ok": false,
+        "count": 0,
+        "ms": 589,
+        "error": "Error: HTTP 404"
+      },
+      {
+        "provider": "yahoo",
+        "ok": false,
+        "count": 0,
+        "ms": 500,
+        "error": "no rows"
+      },
+      {
+        "provider": "fred",
+        "ok": false,
+        "count": 0,
+        "ms": 0,
+        "error": "no rows"
+      }
+    ],
+    "usage": {
+      "calls": 6,
+      "inputTokens": 12553,
+      "outputTokens": 5766,
+      "estimatedCostUsd": 0.089
+    },
+    "runtimeMs": 20468
+  },
+  "scorecardSummary": {
+    "total": 65,
+    "open": 21,
+    "flat": 2,
+    "hits": 16,
+    "misses": 26,
+    "settled": 42,
+    "hitRate": 38.1,
+    "byClass": {
+      "rates": {
+        "hits": 4,
+        "total": 10,
+        "rate": 40
+      },
+      "commodities": {
+        "hits": 2,
+        "total": 8,
+        "rate": 25
+      },
+      "fx": {
+        "hits": 2,
+        "total": 3,
+        "rate": 66.7
+      },
+      "vol": {
+        "hits": 4,
+        "total": 8,
+        "rate": 50
+      },
+      "credit": {
+        "hits": 1,
+        "total": 1,
+        "rate": 100
+      },
+      "equities": {
+        "hits": 3,
+        "total": 12,
+        "rate": 25
+      }
+    },
+    "byConviction": {
+      "3": {
+        "hits": 12,
+        "total": 30,
+        "rate": 40
+      },
+      "4": {
+        "hits": 4,
+        "total": 12,
+        "rate": 33.3
+      }
+    }
+  }
+}
